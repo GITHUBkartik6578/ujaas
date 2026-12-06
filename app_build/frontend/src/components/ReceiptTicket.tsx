@@ -44,7 +44,6 @@ export function ReceiptTicket({ mark }: { mark: React.ReactNode }) {
         </div>
         <div className="kg-stub">
           {mark}
-          <p className="kg-stub-word">उजास</p>
           <p className="kg-stub-status">स्थिति: <strong>समीक्षा की प्रतीक्षा</strong></p>
         </div>
       </div>

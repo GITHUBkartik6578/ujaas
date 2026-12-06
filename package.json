@@ -2,7 +2,7 @@
   "name": "ujaas",
   "private": true,
   "version": "0.0.0",
-  "description": "UJAAS (उजास) — Hindi literary publishing platform",
+  "description": "शब्दलोक (Shabdlok, formerly UJAAS) — Hindi literary publishing platform",
   "engines": { "node": ">=22" },
   "workspaces": ["app_build/backend", "app_build/frontend"],
   "scripts": {

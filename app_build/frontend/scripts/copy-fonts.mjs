@@ -13,7 +13,7 @@ const here = (p) => new URL(p, import.meta.url).pathname.replace(/^\/([A-Za-z]:)
 const PUBLIC = here('../public/fonts/');
 mkdirSync(PUBLIC, { recursive: true });
 
-// Yatra One is the display face for the उजास wordmark and hero heading; it ships in one weight only.
+// Yatra One is the display face for the शब्दलोक hero heading; it ships in one weight only.
 const packages = [
   ['@fontsource/noto-sans-devanagari', [400, 700]],
   ['@fontsource/noto-serif-devanagari', [400, 700]],

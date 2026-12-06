@@ -39,7 +39,7 @@ export async function generateMetadata({ params }: { params: Promise<{ category:
   const { c } = r;
   return {
     title: c.name,
-    description: c.description ?? `उजास पर ${c.name} ${r.kind === 'genre' ? 'विधा' : 'श्रेणी'} की रचनाएँ।`,
+    description: c.description ?? `शब्दलोक पर ${c.name} ${r.kind === 'genre' ? 'विधा' : 'श्रेणी'} की रचनाएँ।`,
     alternates: { canonical: absUrl(`/sahitya/${c.slug}`) },
   };
 }
@@ -66,7 +66,7 @@ export default async function CategoryPage({
       <PageHero
         art="category" id="ct-h1" size="md" title={c.name} eyebrow={`साहित्यिक ${word}`} tagline={note}
         crumbs={[{ label: 'मुख्य पृष्ठ', href: '/' }, { label: 'साहित्य', href: '/sahitya' }, { label: c.name }]}
-        lead={c.description ?? `उजास पर प्रकाशित ${c.name} ${word} की रचनाएँ।`}
+        lead={c.description ?? `शब्दलोक पर प्रकाशित ${c.name} ${word} की रचनाएँ।`}
       >
         <div className="ph-ctas ct-count">
           <span className="ct-badge"><strong>{dev(c.works_count)}</strong> प्रकाशित रचनाएँ</span>

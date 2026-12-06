@@ -8,11 +8,11 @@ import { Arrow, BookIcon } from '@/components/home/Ornament';
 import { dev, EmptyBox, InviteBand, SectionHead, SendIcon } from '@/components/page/Blocks';
 import { IssueCover } from '@/components/page/IssueCover';
 import { GoldBand, PageHero } from '@/components/page/PageHero';
-import { ArtSvg } from '@/components/ArtSvg';
+import { ShabdlokLogo } from '@/components/ShabdlokLogo';
 
 export const metadata: Metadata = {
   title: 'ई-पत्रिका',
-  description: 'उजास के सभी अंक: ऑनलाइन पढ़ें।',
+  description: 'शब्दलोक के सभी अंक: ऑनलाइन पढ़ें।',
   alternates: { canonical: absUrl('/e-patrika') },
 };
 const PAGE_SIZE = 12;
@@ -32,9 +32,9 @@ export default async function MagazinePage({ searchParams }: { searchParams: Pro
   return (
     <>
       <PageHero
-        art="epatrika" id="kp-h1" title="ई-पत्रिका" eyebrow="अंक दर अंक, शब्दों का उजास"
+        art="epatrika" id="kp-h1" title="ई-पत्रिका" eyebrow="अंक दर अंक, शब्दों का संसार"
         crumbs={[{ label: 'मुख्य पृष्ठ', href: '/' }, { label: 'ई-पत्रिका' }]}
-        lead="उजास के सभी अंक, एक ही जगह — नवीनतम अंक से लेकर पूरे संग्रह तक, ऑनलाइन पढ़ें।"
+        lead="शब्दलोक के सभी अंक, एक ही जगह — नवीनतम अंक से लेकर पूरे संग्रह तक, ऑनलाइन पढ़ें।"
       >
         <div className="ph-ctas">
           {none ? (
@@ -53,9 +53,9 @@ export default async function MagazinePage({ searchParams }: { searchParams: Pro
         <section className="pg-sec" aria-labelledby="kp-empty-h">
           <div className="pg-wrap">
             <div className="pg-empty" role="status">
-              <ArtSvg file="ujaas-mark.svg" scope="kp-empty" className="kp-empty-mark" />
+              <ShabdlokLogo scope="kp-empty" className="kp-empty-logo" />
               <h2 id="kp-empty-h" className="pg-empty-title">पहला अंक जल्द आ रहा है</h2>
-              <p>अभी कोई अंक प्रकाशित नहीं हुआ है। तब तक उजास पर प्रकाशित साहित्य पढ़िए।</p>
+              <p>अभी कोई अंक प्रकाशित नहीं हुआ है। तब तक शब्दलोक पर प्रकाशित साहित्य पढ़िए।</p>
               <div className="cta-row"><Link className="cta-btn cta-primary" href="/sahitya">साहित्य पढ़ें</Link></div>
             </div>
           </div>

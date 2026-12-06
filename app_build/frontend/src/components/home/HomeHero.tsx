@@ -21,7 +21,7 @@ export function HomeHero({ submitOpen }: { submitOpen: boolean }) {
         <div className="hero-copy">
           <p className="hero-eyebrow">हिंदी साहित्य की समकालीन डिजिटल पत्रिका</p>
           <div className="hero-title">
-            <h1 id="hero-h">उजास</h1>
+            <h1 id="hero-h">शब्दलोक</h1>
             <svg className="hero-swash" viewBox="0 0 640 70" aria-hidden="true">
               <defs>
                 <linearGradient id="heroSwash" x1="0" y1="0" x2="1" y2="0">

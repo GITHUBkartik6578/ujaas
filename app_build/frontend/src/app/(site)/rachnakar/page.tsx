@@ -11,7 +11,7 @@ import { GoldBand, PageHero } from '@/components/page/PageHero';
 
 export const metadata: Metadata = {
   title: 'रचनाकार',
-  description: 'उजास के रचनाकारों की सूची।',
+  description: 'शब्दलोक के रचनाकारों की सूची।',
   alternates: { canonical: absUrl('/rachnakar') },
 };
 const PAGE_SIZE = 24;
@@ -43,7 +43,7 @@ export default async function AuthorsPage({
       <PageHero
         art="writers" id="rk-h1" title="रचनाकार" eyebrow="शब्दों के शिल्पी" tagline="रचनाकारों की छाँव"
         crumbs={[{ label: 'मुख्य पृष्ठ', href: '/' }, { label: 'रचनाकार' }]}
-        lead="उजास पर प्रकाशित रचनाकारों से मिलिए — नाम के पहले अक्षर या विधा से खोजिए और उनकी रचनाएँ पढ़िए।"
+        lead="शब्दलोक पर प्रकाशित रचनाकारों से मिलिए — नाम के पहले अक्षर या विधा से खोजिए और उनकी रचनाएँ पढ़िए।"
       >
         <form className="pg-searchbar" action="/rachnakar" method="get" role="search">
           <label htmlFor="rk-name" className="visually-hidden">रचनाकार का नाम</label>

@@ -8,7 +8,7 @@ import { GoldBand, PageHero } from '@/components/page/PageHero';
 
 export const metadata: Metadata = {
   title: 'संग्रह',
-  description: 'उजास के चुने हुए संग्रह।',
+  description: 'शब्दलोक के चुने हुए संग्रह।',
   alternates: { canonical: absUrl('/sangrah') },
 };
 interface Row { slug: string; title: string; description: string | null; works_count: number }
