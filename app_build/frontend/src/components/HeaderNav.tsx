@@ -67,9 +67,6 @@ export function HeaderNav({ items }: { items: NavItem[] }) {
                 </>
               ) : (
                 <Link className={current(n.href) ? 'nav-link nav-current' : 'nav-link'} href={n.href} aria-current={current(n.href) ? 'page' : undefined}>
-                  {n.href === '/' && (
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3 2 11.5h3V21h5.5v-6h3v6H19v-9.5h3z" /></svg>
-                  )}
                   {n.label}
                 </Link>
               )}
