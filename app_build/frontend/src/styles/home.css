@@ -58,10 +58,7 @@
 
 .header-row { display: flex; align-items: center; justify-content: space-between; gap: 1.25rem; min-height: 6.5rem; padding-block: 0.5rem; }
 .site-header .brand { display: flex; align-items: center; gap: 0.35rem; text-decoration: none; flex-shrink: 0; }
-.brand-mark { width: clamp(68px, 7vw, 104px); height: auto; }
-.brand-text { display: flex; flex-direction: column; line-height: 1; }
-.brand-word { font-family: var(--font-display); font-size: clamp(2.4rem, 3.6vw, 3.5rem); line-height: 1.12; color: var(--color-wine); }
-.brand-tag { font-size: 0.9rem; font-weight: 700; line-height: 1.4; color: var(--color-wine); padding-inline-start: 0.6rem; }
+.site-header .brand .sl-logo { width: clamp(124px, 15vw, 168px); }
 
 .main-nav { display: flex; }
 .nav-list { display: flex; align-items: center; gap: 0.125rem; font-size: 1.0625rem; }
@@ -293,7 +290,7 @@
   padding: 1.75rem 1.4rem; border: 1.5px solid var(--color-gold-soft); border-radius: 3px;
   outline: 1px solid color-mix(in srgb, var(--color-gold-soft) 50%, transparent); outline-offset: -8px;
 }
-.latest-cover-word { font-family: var(--font-display); font-size: 3.4rem; line-height: 1.2; color: var(--color-linen); }
+.latest-cover-logo { width: min(100%, 250px); }
 .latest-cover-sub { font-size: var(--text-sm); font-weight: 700; color: var(--color-gold-pale); }
 .latest-text { max-width: 40rem; }
 .latest-text h2 { margin: 0; font-size: clamp(2rem, 3.2vw, 2.875rem); color: var(--color-wine-deep); }
@@ -403,9 +400,8 @@
   padding-block: clamp(3.5rem, 6vw, 5rem) 1.75rem;
 }
 .footer-grid { display: grid; gap: 2.5rem; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr) minmax(0, 1fr); }
-.footer-logo { display: inline-flex; align-items: center; gap: 0.4rem; text-decoration: none; }
-.footer-word { display: block; font-family: var(--font-display); font-size: 2.75rem; line-height: 1.15; color: var(--color-paper); }
-.footer-tag { display: block; font-size: var(--text-sm); font-weight: 700; color: var(--color-saffron-warm); }
+.footer-logo { display: inline-block; text-decoration: none; }
+.footer-logo .sl-logo { width: clamp(180px, 22vw, 230px); }
 .footer-brand p { margin: 1.25rem 0 0; max-width: 26em; line-height: 1.85; color: var(--color-sandstone); }
 .footer-h { margin: 0 0 1rem; font-size: 1.2rem; color: var(--color-paper); }
 .footer-links { display: grid; gap: 0.25rem; }
@@ -428,13 +424,20 @@
  * and the breeze in the leaves. The global reduced-motion rule stops all of them; anything that would hang
  * mid-air when stopped (falling petals and leaf) starts hidden.
  */
-.brand-mark, .latest-cover-mark, .footer-mark { display: block; aspect-ratio: 120 / 96; height: auto; overflow: visible; }
-.latest-cover-mark { width: 110px; }
-.footer-mark { width: 84px; }
 .hero-leaves { aspect-ratio: 230 / 300; overflow: visible; }
 .hero-leaves-low { aspect-ratio: 150 / 250; }
 
-.uj-flame { transform-box: view-box; transform-origin: 60px 56px; animation: ujFlicker 2.6s ease-in-out infinite; }
+/* The शब्दलोक logo (components/ShabdlokLogo.tsx): the lockup picture, with its vector flame laid exactly over the lamp.
+ * The flame's transform origin (its base) is set inside public/art/shabdlok-flame.svg, in the picture's own units. */
+.sl-logo { position: relative; display: block; aspect-ratio: 1025 / 604; }
+.sl-img { display: block; width: 100%; height: 100%; }
+/* The flame is inline in the page but the picture arrives a moment later, so the flame fades in after a short delay
+ * instead of showing alone first. `backwards` keeps it hidden only during the delay: with motion off it is simply visible. */
+.sl-flame-art { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; animation: slReveal 0.4s ease-out 0.3s backwards; }
+@keyframes slReveal { from { opacity: 0; } to { opacity: 1; } }
+.sl-flame { transform-box: view-box; animation: ujFlicker 2.6s ease-in-out infinite; }
+.sl-flame-glow { animation: slGlow 2.6s ease-in-out infinite; }
+@keyframes slGlow { 0%, 100% { opacity: 0.5; } 45% { opacity: 1; } }
 @keyframes ujFlicker {
   0%, 100% { transform: scale(1, 1) skewX(0deg); }
   18% { transform: scale(0.95, 1.08) skewX(-2.5deg); }
@@ -442,10 +445,6 @@
   62% { transform: scale(0.97, 1.05) skewX(-1deg); }
   82% { transform: scale(1.02, 0.98) skewX(1deg); }
 }
-.uj-flame-glow { animation: ujGlowPulse 2.6s ease-in-out infinite; }
-@keyframes ujGlowPulse { 0%, 100% { opacity: 0.2; } 45% { opacity: 0.6; } }
-.uj-rays { transform-box: view-box; transform-origin: 60px 54px; animation: ujRays 7s ease-in-out infinite; }
-@keyframes ujRays { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.8; transform: scale(1.05); } }
 
 .uj-bird-fly { animation: ujDrift 16s ease-in-out infinite alternate; }
 .uj-b2 .uj-bird-fly { animation-duration: 19s; animation-delay: -5s; }

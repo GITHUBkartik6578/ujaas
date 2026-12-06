@@ -59,14 +59,14 @@
 <!-- top shelf covers -->
 <g>
 <rect x="512" y="258" width="88" height="124" rx="3" fill="url(#kpCovC)" transform="rotate(-3 556 382)"></rect>
-<g transform="rotate(-3 556 382)"><rect x="518" y="264" width="76" height="112" fill="none" stroke="#C99A52" stroke-width="1.2"></rect><text x="556" y="292" text-anchor="middle" font-family="Yatra One, serif" font-size="17" fill="#F3D9A8">उजास</text><circle cx="556" cy="330" r="14" fill="none" stroke="#E7A64D" stroke-width="1.6"></circle><path d="M556 320 Q563 330 556 340 Q549 330 556 320Z" fill="#E7A64D"></path></g>
+<g transform="rotate(-3 556 382)"><rect x="518" y="264" width="76" height="112" fill="none" stroke="#C99A52" stroke-width="1.2"></rect><text x="556" y="292" text-anchor="middle" font-family="Yatra One, serif" font-size="12.6" fill="#F3D9A8">शब्दलोक</text><circle cx="556" cy="330" r="14" fill="none" stroke="#E7A64D" stroke-width="1.6"></circle><path d="M556 320 Q563 330 556 340 Q549 330 556 320Z" fill="#E7A64D"></path></g>
 <rect x="720" y="258" width="88" height="124" rx="3" fill="url(#kpCovB)" transform="rotate(3 764 382)"></rect>
-<g transform="rotate(3 764 382)"><rect x="726" y="264" width="76" height="112" fill="none" stroke="#B9853D" stroke-width="1.2"></rect><text x="764" y="292" text-anchor="middle" font-family="Yatra One, serif" font-size="17" fill="#7A1424">उजास</text><g fill="#B9853D"><path d="M764 316 Q770 328 764 340 Q758 328 764 316Z"></path><path d="M752 330 Q762 326 764 340 Q754 340 752 330Z"></path><path d="M776 330 Q766 326 764 340 Q774 340 776 330Z"></path></g></g>
+<g transform="rotate(3 764 382)"><rect x="726" y="264" width="76" height="112" fill="none" stroke="#B9853D" stroke-width="1.2"></rect><text x="764" y="292" text-anchor="middle" font-family="Yatra One, serif" font-size="12.6" fill="#7A1424">शब्दलोक</text><g fill="#B9853D"><path d="M764 316 Q770 328 764 340 Q758 328 764 316Z"></path><path d="M752 330 Q762 326 764 340 Q754 340 752 330Z"></path><path d="M776 330 Q766 326 764 340 Q774 340 776 330Z"></path></g></g>
 <!-- new issue (centre) -->
 <rect x="610" y="238" width="108" height="150" rx="3" fill="#2B0A0F" opacity=".35"></rect>
 <rect x="606" y="232" width="108" height="150" rx="3" fill="url(#kpCovA)"></rect>
 <rect x="613" y="239" width="94" height="136" fill="none" stroke="#E7A64D" stroke-width="1.4"></rect>
-<text x="660" y="270" text-anchor="middle" font-family="Yatra One, serif" font-size="21" fill="#F3D9A8">उजास</text>
+<text x="660" y="270" text-anchor="middle" font-family="Yatra One, serif" font-size="15.5" fill="#F3D9A8">शब्दलोक</text>
 <g fill="#E7A64D"><path d="M660 290 L662 298 L658 298Z"></path><path d="M646 296 L652 302 L649 304Z"></path><path d="M674 296 L668 302 L671 304Z"></path><path d="M638 308 L646 310 L645 313Z"></path><path d="M682 308 L674 310 L675 313Z"></path></g>
 <path d="M644 318 A16 16 0 0 1 676 318Z" fill="#F2B04A"></path>
 <path d="M642 324 Q660 318 678 324 L678 336 Q660 330 642 336Z" fill="#FFF6E2"></path>
@@ -86,7 +86,7 @@
 <rect x="588" y="420" width="76" height="120" rx="3" fill="url(#kpCovA)" transform="rotate(2 626 540)"></rect>
 <rect x="666" y="424" width="76" height="116" rx="3" fill="url(#kpCovC)" transform="rotate(-2 704 540)"></rect>
 <rect x="744" y="428" width="76" height="112" rx="3" fill="url(#kpCovB)" transform="rotate(4 782 540)"></rect>
-<g font-family="Yatra One, serif" font-size="14" text-anchor="middle"><text x="544" y="452" fill="#7A1424" transform="rotate(-4 544 540)">उजास</text><text x="626" y="446" fill="#F3D9A8" transform="rotate(2 626 540)">उजास</text><text x="704" y="450" fill="#F3D9A8" transform="rotate(-2 704 540)">उजास</text><text x="782" y="454" fill="#7A1424" transform="rotate(4 782 540)">उजास</text></g>
+<g font-family="Yatra One, serif" font-size="10.4" text-anchor="middle"><text x="544" y="452" fill="#7A1424" transform="rotate(-4 544 540)">शब्दलोक</text><text x="626" y="446" fill="#F3D9A8" transform="rotate(2 626 540)">शब्दलोक</text><text x="704" y="450" fill="#F3D9A8" transform="rotate(-2 704 540)">शब्दलोक</text><text x="782" y="454" fill="#7A1424" transform="rotate(4 782 540)">शब्दलोक</text></g>
 <g fill="none" stroke="#C99A52" stroke-width="1.2"><circle cx="626" cy="490" r="12"></circle><circle cx="704" cy="492" r="12"></circle></g>
 <g fill="#B9853D"><path d="M544 478 Q550 490 544 502 Q538 490 544 478Z"></path><path d="M782 482 Q788 494 782 506 Q776 494 782 482Z"></path></g>
 </g>

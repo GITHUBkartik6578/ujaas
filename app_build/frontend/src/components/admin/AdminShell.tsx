@@ -48,7 +48,7 @@ function Frame({ children }: { children: React.ReactNode }) {
       <a className="skip-link" href="#admin-main">Skip to main content</a>
       <aside className="sidebar">
         <p className="brand-line">
-          <span className="brand-name">Ujaas</span> <span className="brand-scope">Admin</span>
+          <span className="brand-name">Shabdlok</span> <span className="brand-scope">Admin</span>
         </p>
         <nav aria-label="Admin">
           <ul>

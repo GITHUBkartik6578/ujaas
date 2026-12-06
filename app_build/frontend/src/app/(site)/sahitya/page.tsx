@@ -12,7 +12,7 @@ import { PageHero } from '@/components/page/PageHero';
 
 export const metadata: Metadata = {
   title: 'साहित्य',
-  description: 'उजास पर प्रकाशित कविता, कहानी, ग़ज़ल, विचार और अन्य रचनाएँ।',
+  description: 'शब्दलोक पर प्रकाशित कविता, कहानी, ग़ज़ल, विचार और अन्य रचनाएँ।',
   alternates: { canonical: absUrl('/sahitya') },
 };
 
@@ -34,7 +34,7 @@ export default async function LiteraturePage({ searchParams }: { searchParams: P
       <PageHero
         art="literature" id="sh-h1" title="साहित्य" eyebrow="रचनाओं का संसार" tagline="कविता से निबंध तक"
         crumbs={[{ label: 'मुख्य पृष्ठ', href: '/' }, { label: 'साहित्य' }]}
-        lead="उजास पर प्रकाशित कविता, ग़ज़ल, गीत, कहानी, विचार और अन्य रचनाएँ — विधा चुनिए और पढ़ना शुरू कीजिए।"
+        lead="शब्दलोक पर प्रकाशित कविता, ग़ज़ल, गीत, कहानी, विचार और अन्य रचनाएँ — विधा चुनिए और पढ़ना शुरू कीजिए।"
       />
       <LiteraryCategories current={type ? `/sahitya/${type}` : undefined} title="विधा के अनुसार चुनें" />
 
@@ -70,7 +70,7 @@ export default async function LiteraturePage({ searchParams }: { searchParams: P
       </section>
 
       {submit.open && (
-        <InviteBand id="sh-join" title="क्या आप भी लिखते हैं?" text="अपनी मौलिक रचना उजास को भेजिए — संपादकीय समीक्षा के बाद वह भी इसी संसार का हिस्सा बन सकती है।">
+        <InviteBand id="sh-join" title="क्या आप भी लिखते हैं?" text="अपनी मौलिक रचना शब्दलोक को भेजिए — संपादकीय समीक्षा के बाद वह भी इसी संसार का हिस्सा बन सकती है।">
           <Link className="cta-btn cta-light" href="/rachna-bhejein"><PenIcon /> रचना भेजें</Link>
         </InviteBand>
       )}

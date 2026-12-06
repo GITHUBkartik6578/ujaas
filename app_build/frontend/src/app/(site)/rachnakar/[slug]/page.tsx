@@ -17,7 +17,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!a) return { title: 'पृष्ठ नहीं मिला' };
   return {
     title: a.name,
-    description: a.bio ?? `${a.name} की रचनाएँ उजास पर।`,
+    description: a.bio ?? `${a.name} की रचनाएँ शब्दलोक पर।`,
     alternates: { canonical: absUrl(`/rachnakar/${a.slug}`) },
   };
 }

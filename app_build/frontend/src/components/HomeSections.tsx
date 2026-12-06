@@ -1,10 +1,10 @@
-import { ArtSvg } from './ArtSvg';
 import Link from 'next/link';
 import type { AuthorCard, IssueCard } from '@/lib/api';
 import { Picture } from './parts';
 import { DESIGN_REVIEW, isBuilt } from '@/lib/routes';
 import { getSubmissionConfig } from '@/lib/submission';
 import { SafeLink } from './SafeLink';
+import { ShabdlokLogo } from './ShabdlokLogo';
 import { Arrow, BookIcon, LotusRule, Mandala, PenIcon } from './home/Ornament';
 
 export type IssueSummary = IssueCard & { editorial_intro: string | null };
@@ -32,8 +32,7 @@ export function IssueShowcase({ issue }: { issue: IssueSummary }) {
         ) : (
           <div className="latest-cover" aria-hidden="true">
             <div className="latest-cover-frame">
-              <ArtSvg file="ujaas-mark-cover.svg" scope="cov" className="latest-cover-mark" />
-              <span className="latest-cover-word">उजास</span>
+              <ShabdlokLogo tone="light" scope="cov" className="latest-cover-logo" />
               <span className="latest-cover-sub">ई-पत्रिका · अंक {issue.issue_number}</span>
             </div>
           </div>
@@ -127,7 +126,7 @@ export function DiscourseBand() {
       <div className="frame discourse-inner">
         <p className="section-kicker">विचार</p>
         <h2 id="discourse-h">विचार और साहित्यिक विमर्श</h2>
-        <p>विचारशील निबंध, सांस्कृतिक चर्चाएँ और साहित्यिक दृष्टिकोण — गंभीर संवाद के लिए उजास का खुला मंच।</p>
+        <p>विचारशील निबंध, सांस्कृतिक चर्चाएँ और साहित्यिक दृष्टिकोण — गंभीर संवाद के लिए शब्दलोक का खुला मंच।</p>
         <SafeLink className="cta-btn cta-gold" href="/sahitya/vichar">विमर्श पढ़ें <Arrow /></SafeLink>
       </div>
     </section>
@@ -148,7 +147,7 @@ export async function SubmitCta() {
           <div className="submit-top">
             <div>
               <h2 id="cta-h">अपनी रचना भेजें</h2>
-              <p>उजास हर रचनाकार का स्वागत करता है। भेजी गई प्रत्येक रचना संपादकीय समीक्षा से गुज़रती है — कोई भी रचना स्वतः प्रकाशित नहीं की जाती।</p>
+              <p>शब्दलोक हर रचनाकार का स्वागत करता है। भेजी गई प्रत्येक रचना संपादकीय समीक्षा से गुज़रती है — कोई भी रचना स्वतः प्रकाशित नहीं की जाती।</p>
             </div>
             <SafeLink className="cta-btn cta-light" href="/rachna-bhejein"><PenIcon /> रचना भेजें</SafeLink>
           </div>
@@ -199,11 +198,8 @@ export function SiteFooter() {
     <footer className="site-footer">
       <div className="frame footer-grid">
         <div className="footer-brand">
-          <Link className="footer-logo" href="/" aria-label="उजास — मुख्य पृष्ठ">
-            <ArtSvg file="ujaas-mark-light.svg" scope="ftr" className="footer-mark" />
-            <span>
-              <span className="footer-word">उजास</span>
-            </span>
+          <Link className="footer-logo" href="/" aria-label="शब्दलोक — मुख्य पृष्ठ">
+            <ShabdlokLogo tone="light" scope="ftr" />
           </Link>
           <p>हिंदी साहित्य, रचनात्मक अभिव्यक्ति, संस्कृति और सार्थक संवाद का एक विचारशील डिजिटल घर।</p>
         </div>

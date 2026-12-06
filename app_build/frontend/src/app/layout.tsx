@@ -4,8 +4,8 @@ import './globals.css';
 import { ALLOW_INDEXING, SITE_URL } from '@/lib/site';
 
 export const metadata: Metadata = {
-  title: { default: 'उजास', template: '%s | उजास' },
-  description: 'उजास: हिंदी साहित्य का मंच।',
+  title: { default: 'शब्दलोक', template: '%s | शब्दलोक' },
+  description: 'शब्दलोक: हिंदी साहित्य का मंच।',
   metadataBase: new URL(SITE_URL),
   // Indexing stays off in development and staging; only production with ALLOW_INDEXING=1 is indexed.
   robots: ALLOW_INDEXING ? { index: true, follow: true } : { index: false, follow: false },

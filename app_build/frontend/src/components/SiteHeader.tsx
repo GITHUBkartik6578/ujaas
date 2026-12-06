@@ -1,8 +1,8 @@
-import { ArtSvg } from './ArtSvg';
 import Link from 'next/link';
 import { DESIGN_REVIEW, isBuilt } from '@/lib/routes';
 import { getSubmissionConfig } from '@/lib/submission';
 import { HeaderNav, type NavItem } from './HeaderNav';
+import { ShabdlokLogo } from './ShabdlokLogo';
 import { GENRES } from './home/LiteraryCategories';
 
 // Header order from the approved canvas design (owner instruction 2026-11-04: गतिविधियाँ is shown, D-25 set aside).
@@ -43,11 +43,8 @@ export async function SiteHeader() {
         </div>
       </div>
       <div className="frame header-row">
-        <Link className="brand" href="/" aria-label="उजास — मुख्य पृष्ठ">
-          <ArtSvg file="ujaas-mark.svg" scope="hdr" className="brand-mark" />
-          <span className="brand-text">
-            <span className="brand-word">उजास</span>
-          </span>
+        <Link className="brand" href="/" aria-label="शब्दलोक — मुख्य पृष्ठ">
+          <ShabdlokLogo scope="hdr" />
         </Link>
         <HeaderNav items={items} />
       </div>

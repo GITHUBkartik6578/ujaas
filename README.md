@@ -1,4 +1,4 @@
-# UJAAS (उजास) — अपनी बात, अपना मंच
+# शब्दलोक (Shabdlok) — formerly UJAAS (उजास)
 
 Professional Hindi literary publishing platform: public reading site, editorial CMS, public writer submissions, and a readable digital e-magazine.It is very famous magazine.
 

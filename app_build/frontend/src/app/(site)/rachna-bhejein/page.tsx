@@ -9,7 +9,7 @@ import { GoldBand, PageHero } from '@/components/page/PageHero';
 
 export const metadata: Metadata = {
   title: 'अपनी रचना भेजें',
-  description: 'अपनी मौलिक रचना उजास को भेजें। हर रचना संपादकीय समीक्षा के बाद ही प्रकाशित होती है।',
+  description: 'अपनी मौलिक रचना शब्दलोक को भेजें। हर रचना संपादकीय समीक्षा के बाद ही प्रकाशित होती है।',
   alternates: { canonical: absUrl('/rachna-bhejein') },
 };
 
@@ -40,7 +40,7 @@ export default async function SubmitPage() {
   return (
     <>
       <PageHero
-        art="submit" id="kr-h1" size="sm" title="अपनी रचना भेजें" eyebrow="आपकी कलम, उजास का मंच"
+        art="submit" id="kr-h1" size="sm" title="अपनी रचना भेजें" eyebrow="आपकी कलम, शब्दलोक का मंच"
         crumbs={[{ label: 'मुख्य पृष्ठ', href: '/' }, { label: 'अपनी रचना भेजें' }]}
         lead="रचनाकार खाता नहीं चाहिए। भेजने के बाद आपको एक संदर्भ क्रमांक मिलेगा, और हर रचना की संपादकीय समीक्षा होगी।"
       >

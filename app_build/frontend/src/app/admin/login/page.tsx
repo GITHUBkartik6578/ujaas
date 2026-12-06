@@ -36,7 +36,7 @@ export default function AdminLoginPage() {
           }
         }}
       >
-        <p className="brand-line"><span className="brand-name">Ujaas</span> <span className="brand-scope">Admin</span></p>
+        <p className="brand-line"><span className="brand-name">Shabdlok</span> <span className="brand-scope">Admin</span></p>
         <h1>Log in</h1>
         <div className="field">
           <label htmlFor="email">Email</label>

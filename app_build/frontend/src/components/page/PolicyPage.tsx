@@ -8,7 +8,7 @@ type PolicyKey = 'privacy' | 'terms' | 'copyright';
 
 const POLICIES: Record<PolicyKey, { title: string; href: string; text: string }> = {
   privacy: { title: 'गोपनीयता नीति', href: '/niti/gopniyata', text: 'हम आपकी जानकारी कैसे लेते, उपयोग करते और सुरक्षित रखते हैं।' },
-  terms: { title: 'उपयोग की शर्तें', href: '/niti/upyog-ki-sharten', text: 'उजास की साइट और उसकी सामग्री के उपयोग के नियम।' },
+  terms: { title: 'उपयोग की शर्तें', href: '/niti/upyog-ki-sharten', text: 'शब्दलोक की साइट और उसकी सामग्री के उपयोग के नियम।' },
   copyright: { title: 'कॉपीराइट और रचना नीति', href: '/niti/copyright-aur-rachna-niti', text: 'रचनाओं के अधिकार, मौलिकता और प्रकाशन की शर्तें।' },
 };
 

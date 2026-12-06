@@ -6,7 +6,7 @@ import { PolicyPage } from '@/components/page/PolicyPage';
 
 export const metadata: Metadata = {
   title: 'उपयोग की शर्तें',
-  description: 'उजास का उपयोग करने से पहले कृपया ये शर्तें ध्यान से पढ़ें — ये पाठकों, रचनाकारों और पत्रिका, तीनों के हितों की रक्षा करती हैं।',
+  description: 'शब्दलोक का उपयोग करने से पहले कृपया ये शर्तें ध्यान से पढ़ें — ये पाठकों, रचनाकारों और पत्रिका, तीनों के हितों की रक्षा करती हैं।',
   alternates: { canonical: absUrl('/niti/upyog-ki-sharten') },
 };
 
@@ -16,7 +16,7 @@ export default async function TermsPage() {
     <PolicyPage
       policy="terms" prefix="tm" noun="शर्तें" readTime="लगभग ७ मिनट" submitOpen={open}
       eyebrow="साफ़ नियम, सुंदर संवाद"
-      lead="उजास का उपयोग करने से पहले कृपया ये शर्तें ध्यान से पढ़ें — ये पाठकों, रचनाकारों और पत्रिका, तीनों के हितों की रक्षा करती हैं।"
+      lead="शब्दलोक का उपयोग करने से पहले कृपया ये शर्तें ध्यान से पढ़ें — ये पाठकों, रचनाकारों और पत्रिका, तीनों के हितों की रक्षा करती हैं।"
       sections={TERMS.sections}
     />
   );

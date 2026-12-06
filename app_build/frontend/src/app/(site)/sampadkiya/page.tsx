@@ -9,7 +9,7 @@ import { GoldBand, PageHero } from '@/components/page/PageHero';
 
 export const metadata: Metadata = {
   title: 'संपादकीय',
-  description: 'उजास की संपादकीय दृष्टि, उसके सरोकार और पाठकों व रचनाकारों से एक आत्मीय संवाद।',
+  description: 'शब्दलोक की संपादकीय दृष्टि, उसके सरोकार और पाठकों व रचनाकारों से एक आत्मीय संवाद।',
   alternates: { canonical: absUrl('/sampadkiya') },
 };
 
@@ -20,7 +20,7 @@ export default async function EditorialPage() {
       <PageHero
         art="editorial" id="ed-h1" title="संपादकीय" eyebrow="संपादक की कलम से"
         crumbs={[{ label: 'मुख्य पृष्ठ', href: '/' }, { label: 'हमारे बारे में', href: '/hamare-bare-mein' }, { label: 'संपादकीय' }]}
-        lead="हर अंक के साथ एक नई बातचीत — उजास की संपादकीय दृष्टि, उसके सरोकार और पाठकों व रचनाकारों से एक आत्मीय संवाद।"
+        lead="हर अंक के साथ एक नई बातचीत — शब्दलोक की संपादकीय दृष्टि, उसके सरोकार और पाठकों व रचनाकारों से एक आत्मीय संवाद।"
       >
         <div className="ph-ctas">
           <a className="cta-btn cta-primary" href="#ed-letter">संपादकीय पढ़ें <Arrow /></a>
@@ -35,12 +35,12 @@ export default async function EditorialPage() {
             <h2 id="ed-letter-h">उजाले की ओर एक यात्रा</h2>
             <div className="ed-body">
               <p>प्रिय पाठकों और रचनाकारों,</p>
-              <p><span className="ed-drop" aria-hidden="true">उ</span><span className="visually-hidden">उ</span>जास का अर्थ है — रोशनी, उजाला। साहित्य भी वही उजाला है जो मन के अँधेरे कोनों तक पहुँचता है, प्रश्न जगाता है और संवेदना को जीवित रखता है। इसी विश्वास के साथ उजास आपके सामने है।</p>
+              <p><span className="ed-drop" aria-hidden="true">श</span><span className="visually-hidden">श</span>ब्दलोक का अर्थ है — शब्दों का संसार। साहित्य वही उजाला है जो मन के अँधेरे कोनों तक पहुँचता है, प्रश्न जगाता है और संवेदना को जीवित रखता है। इसी विश्वास के साथ शब्दलोक आपके सामने है।</p>
               <p>हमारा प्रयास है कि यह पत्रिका हर उस आवाज़ का मंच बने जो सच्चाई और संवेदना से लिखी गई है — चाहे वह किसी प्रतिष्ठित रचनाकार की हो या किसी नए लेखक की पहली रचना। यहाँ रचना का मूल्य उसके शब्दों से तय होगा, नाम से नहीं।</p>
               <p>हर रचना को हम ध्यान, सम्मान और धैर्य से पढ़ते हैं। भाषा-संपादन और प्रूफरीडिंग के बाद ही कोई रचना प्रकाशित होती है, ताकि पाठकों तक हिंदी का सुंदर और शुद्ध रूप पहुँचे और रचनाकार की मूल आवाज़ भी बनी रहे।</p>
-              <p>आइए, इस यात्रा में साथ चलें — पढ़ें, लिखें, सोचें और संवाद करें। आपकी अपनी बात के लिए उजास का मंच सदा खुला है।</p>
+              <p>आइए, इस यात्रा में साथ चलें — पढ़ें, लिखें, सोचें और संवाद करें। आपकी अपनी बात के लिए शब्दलोक का मंच सदा खुला है।</p>
             </div>
-            <p className="ed-sign"><span>सादर,</span><strong>विनय मिश्र</strong><span>प्रधान संपादक, उजास</span></p>
+            <p className="ed-sign"><span>सादर,</span><strong>विनय मिश्र</strong><span>प्रधान संपादक, शब्दलोक</span></p>
           </article>
           <aside className="pg-panel ed-aside" aria-label="प्रधान संपादक">
             <div className="ed-who">
@@ -85,7 +85,7 @@ export default async function EditorialPage() {
         </div>
       </section>
 
-      <InviteBand id="ed-join" title="संपादक से संवाद" text="कोई सुझाव, प्रश्न या प्रतिक्रिया? या कोई रचना जो आप उजास के पाठकों तक पहुँचाना चाहते हैं? हमें लिखिए — हम हर पत्र ध्यान से पढ़ते हैं।">
+      <InviteBand id="ed-join" title="संपादक से संवाद" text="कोई सुझाव, प्रश्न या प्रतिक्रिया? या कोई रचना जो आप शब्दलोक के पाठकों तक पहुँचाना चाहते हैं? हमें लिखिए — हम हर पत्र ध्यान से पढ़ते हैं।">
         {open && <Link className="cta-btn cta-light" href="/rachna-bhejein"><PenIcon /> रचना भेजें</Link>}
         <Link className="cta-btn cta-gold" href="/sampark">संपर्क करें</Link>
       </InviteBand>

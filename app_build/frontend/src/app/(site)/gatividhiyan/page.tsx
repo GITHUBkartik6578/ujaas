@@ -9,7 +9,7 @@ import { GoldBand, PageHero } from '@/components/page/PageHero';
 
 export const metadata: Metadata = {
   title: 'गतिविधियाँ',
-  description: 'काव्य-गोष्ठियाँ, कथा-पाठ, पुस्तक-चर्चाएँ और साहित्यिक संवाद — उजास के आयोजनों की सूचना और घोषणाएँ।',
+  description: 'काव्य-गोष्ठियाँ, कथा-पाठ, पुस्तक-चर्चाएँ और साहित्यिक संवाद — शब्दलोक के आयोजनों की सूचना और घोषणाएँ।',
   alternates: { canonical: absUrl('/gatividhiyan') },
 };
 
@@ -19,7 +19,7 @@ export default function EventsPage() {
       <PageHero
         art="events" id="ev-h1" size="md" title="गतिविधियाँ" eyebrow="साहित्य का उत्सव" tagline="आयोजन एवं घोषणाएँ"
         crumbs={[{ label: 'मुख्य पृष्ठ', href: '/' }, { label: 'गतिविधियाँ' }]}
-        lead="काव्य-गोष्ठियाँ, कथा-पाठ, पुस्तक-चर्चाएँ और साहित्यिक संवाद — उजास के आयोजनों की सूचना और घोषणाएँ यहाँ मिलेंगी।"
+        lead="काव्य-गोष्ठियाँ, कथा-पाठ, पुस्तक-चर्चाएँ और साहित्यिक संवाद — शब्दलोक के आयोजनों की सूचना और घोषणाएँ यहाँ मिलेंगी।"
       >
         <div className="ph-ctas">
           <a className="cta-btn cta-primary" href="#ev-list">आयोजन देखें <Arrow /></a>

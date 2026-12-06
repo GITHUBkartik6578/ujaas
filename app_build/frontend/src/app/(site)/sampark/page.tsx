@@ -10,7 +10,7 @@ import { GoldBand, PageHero } from '@/components/page/PageHero';
 
 export const metadata: Metadata = {
   title: 'संपर्क',
-  description: 'उजास के संपादकों को संदेश भेजें।',
+  description: 'शब्दलोक के संपादकों को संदेश भेजें।',
   alternates: { canonical: absUrl('/sampark') },
 };
 
@@ -35,7 +35,7 @@ export default async function ContactPage() {
       <PageHero
         art="contact" id="ks-h1" size="xl" title="संपर्क" eyebrow="द्वार खुला है, बात कीजिए"
         crumbs={[{ label: 'मुख्य पृष्ठ', href: '/' }, { label: 'संपर्क' }]}
-        lead="सुझाव, प्रश्न या सहयोग के लिए संदेश भेजें — उजास के संपादक आपकी बात पढ़ते हैं।"
+        lead="सुझाव, प्रश्न या सहयोग के लिए संदेश भेजें — शब्दलोक के संपादक आपकी बात पढ़ते हैं।"
       >
         <div className="ph-ctas">
           <a className="cta-btn cta-primary" href="#ks-form">संदेश लिखें <Arrow /></a>

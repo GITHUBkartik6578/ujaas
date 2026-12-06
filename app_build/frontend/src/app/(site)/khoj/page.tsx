@@ -49,7 +49,7 @@ export default async function SearchPage({
       <PageHero
         art="search" id="kj-h1" size="xl" title="खोज" eyebrow="शब्द से रचना तक"
         crumbs={[{ label: 'मुख्य पृष्ठ', href: '/' }, { label: 'खोज' }]}
-        lead="रचना का शीर्षक, कोई पंक्ति, रचनाकार का नाम या विषय लिखिए — उजास का साहित्य आपके सामने होगा।"
+        lead="रचना का शीर्षक, कोई पंक्ति, रचनाकार का नाम या विषय लिखिए — शब्दलोक का साहित्य आपके सामने होगा।"
       >
         <form className="pg-searchbar" action="/khoj" method="get" role="search">
           <label htmlFor="q" className="visually-hidden">रचना, रचनाकार या विषय खोजें</label>

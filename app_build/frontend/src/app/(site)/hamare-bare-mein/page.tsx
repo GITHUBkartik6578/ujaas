@@ -10,7 +10,7 @@ import { GoldBand, PageHero } from '@/components/page/PageHero';
 
 export const metadata: Metadata = {
   title: 'हमारे बारे में',
-  description: 'उजास हिंदी साहित्य, रचनात्मक अभिव्यक्ति, संस्कृति और सार्थक संवाद का एक विचारशील डिजिटल घर है।',
+  description: 'शब्दलोक हिंदी साहित्य, रचनात्मक अभिव्यक्ति, संस्कृति और सार्थक संवाद का एक विचारशील डिजिटल घर है।',
   alternates: { canonical: absUrl('/hamare-bare-mein') },
 };
 
@@ -21,9 +21,9 @@ export default async function AboutPage() {
   return (
     <>
       <PageHero
-        art="about" id="ab-h1" size="md" title="हमारे बारे में" eyebrow="उजास का परिचय"
+        art="about" id="ab-h1" size="md" title="हमारे बारे में" eyebrow="शब्दलोक का परिचय"
         crumbs={[{ label: 'मुख्य पृष्ठ', href: '/' }, { label: 'हमारे बारे में' }]}
-        lead="उजास हिंदी साहित्य, रचनात्मक अभिव्यक्ति, संस्कृति और सार्थक संवाद का एक विचारशील डिजिटल घर है — जहाँ हर रचनाकार की आवाज़ को सम्मान मिलता है और हर पाठक को अच्छा साहित्य।"
+        lead="शब्दलोक हिंदी साहित्य, रचनात्मक अभिव्यक्ति, संस्कृति और सार्थक संवाद का एक विचारशील डिजिटल घर है — जहाँ हर रचनाकार की आवाज़ को सम्मान मिलता है और हर पाठक को अच्छा साहित्य।"
       >
         <div className="ph-ctas">
           <Link className="cta-btn cta-primary" href="/e-patrika"><BookIcon /> ई-पत्रिका पढ़ें <Arrow /></Link>
@@ -35,14 +35,14 @@ export default async function AboutPage() {
       <section className="pg-sec" aria-labelledby="ab-what">
         <div className="pg-wrap ab-what">
           <div>
-            <p className="pg-kick-line">उजास क्या है</p>
+            <p className="pg-kick-line">शब्दलोक क्या है</p>
             <h2 id="ab-what" className="pg-h2">शब्दों का उजाला, विचारों का मंच</h2>
-            <p className="ab-p">उजास हिंदी साहित्य की एक समकालीन डिजिटल पत्रिका है। यहाँ कविता, ग़ज़ल, गीत, कहानी, लघुकथा, संस्मरण, निबंध और साहित्यिक लेख एक ही मंच पर पढ़े और सराहे जाते हैं।</p>
-            <p className="ab-p pg-muted">हमारा विश्वास है कि हर रचनाकार के पास कहने को अपनी बात होती है। उजास उस बात को स्वतंत्र, सम्मानजनक और सुंदर ढंग से पाठकों तक पहुँचाने का प्रयास है — एक ऐसी जगह जो समकालीन साहित्यिक संस्था जैसी गरिमा रखे, पर हर नए रचनाकार के लिए खुली रहे।</p>
+            <p className="ab-p">शब्दलोक हिंदी साहित्य की एक समकालीन डिजिटल पत्रिका है। यहाँ कविता, ग़ज़ल, गीत, कहानी, लघुकथा, संस्मरण, निबंध और साहित्यिक लेख एक ही मंच पर पढ़े और सराहे जाते हैं।</p>
+            <p className="ab-p pg-muted">हमारा विश्वास है कि हर रचनाकार के पास कहने को अपनी बात होती है। शब्दलोक उस बात को स्वतंत्र, सम्मानजनक और सुंदर ढंग से पाठकों तक पहुँचाने का प्रयास है — एक ऐसी जगह जो समकालीन साहित्यिक संस्था जैसी गरिमा रखे, पर हर नए रचनाकार के लिए खुली रहे।</p>
           </div>
           <figure className="pg-panel ab-quote">
             <blockquote>विचार, संवेदना और सृजन की वह साहित्यिक जगह, जहाँ हर रचनाकार को अपनी बात कहने का स्वतंत्र और सम्मानजनक मंच मिलता है।</blockquote>
-            <figcaption>उजास का संकल्प</figcaption>
+            <figcaption>शब्दलोक का संकल्प</figcaption>
           </figure>
         </div>
       </section>
@@ -82,8 +82,8 @@ export default async function AboutPage() {
           <div>
             <p className="pg-kick-line ab-lead-kick">संपादकीय नेतृत्व</p>
             <h2 id="ab-lead">श्री विनय मिश्र</h2>
-            <p className="ab-lead-role">प्रधान संपादक, उजास</p>
-            <p className="ab-lead-text">उजास की संपादकीय दिशा और साहित्यिक दृष्टि श्री विनय मिश्र के नेतृत्व में आकार लेती है। हर अंक और हर रचना उसी गरिमा और सावधानी से पाठकों तक पहुँचती है, जिसकी हिंदी साहित्य हक़दार है।</p>
+            <p className="ab-lead-role">प्रधान संपादक, शब्दलोक</p>
+            <p className="ab-lead-text">शब्दलोक की संपादकीय दिशा और साहित्यिक दृष्टि श्री विनय मिश्र के नेतृत्व में आकार लेती है। हर अंक और हर रचना उसी गरिमा और सावधानी से पाठकों तक पहुँचती है, जिसकी हिंदी साहित्य हक़दार है।</p>
             <Link className="cta-btn cta-gold" href="/sampadkiya">संपादकीय पढ़ें <Arrow /></Link>
           </div>
         </div>
@@ -92,7 +92,7 @@ export default async function AboutPage() {
       <section className="pg-sec" aria-labelledby="ab-steps">
         <div className="pg-wrap">
           <SectionHead kicker="संपादकीय प्रक्रिया" title="रचना से प्रकाशन तक" id="ab-steps">
-            <p>उजास पर कोई भी रचना स्वतः प्रकाशित नहीं होती। हर रचना इन सात चरणों से होकर पाठकों तक पहुँचती है।</p>
+            <p>शब्दलोक पर कोई भी रचना स्वतः प्रकाशित नहीं होती। हर रचना इन सात चरणों से होकर पाठकों तक पहुँचती है।</p>
           </SectionHead>
           <ol className="pg-steps" aria-label="संपादकीय प्रक्रिया के चरण">
             {ABOUT.steps.map((s, i) => (
@@ -106,7 +106,7 @@ export default async function AboutPage() {
         </div>
       </section>
 
-      <InviteBand id="ab-join" title="आइए, इस उजाले का हिस्सा बनिए" text="पढ़िए, लिखिए और अपनी रचना भेजिए — उजास हर संवेदनशील पाठक और हर सच्चे रचनाकार का स्वागत करता है।">
+      <InviteBand id="ab-join" title="आइए, इस उजाले का हिस्सा बनिए" text="पढ़िए, लिखिए और अपनी रचना भेजिए — शब्दलोक हर संवेदनशील पाठक और हर सच्चे रचनाकार का स्वागत करता है।">
         {open && <Link className="cta-btn cta-light" href="/rachna-bhejein"><PenIcon /> रचना भेजें</Link>}
         <Link className="cta-btn cta-gold" href="/e-patrika">ई-पत्रिका पढ़ें</Link>
       </InviteBand>

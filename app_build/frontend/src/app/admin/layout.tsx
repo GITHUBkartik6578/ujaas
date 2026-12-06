@@ -3,7 +3,7 @@ import '@/styles/admin.css';
 
 // The admin is never indexed, whatever the site setting (FR-034, sitemap §3).
 export const metadata: Metadata = {
-  title: { absolute: 'Ujaas Admin', template: '%s | Ujaas Admin' },
+  title: { absolute: 'Shabdlok Admin', template: '%s | Shabdlok Admin' },
   robots: { index: false, follow: false },
 };
 

@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { ArtSvg } from '@/components/ArtSvg';
+import { ShabdlokLogo } from '@/components/ShabdlokLogo';
 import { ReceiptTicket } from '@/components/ReceiptTicket';
 import { CheckIcon, dev, SectionHead } from '@/components/page/Blocks';
 import { GoldBand, PageHero } from '@/components/page/PageHero';
@@ -20,13 +20,13 @@ export default function ReceiptPage() {
         art="receipt" id="kg-h1" size="sm" title="आपकी रचना प्राप्त हुई" eyebrow="धन्यवाद"
         crumbs={[{ label: 'मुख्य पृष्ठ', href: '/' }, { label: 'अपनी रचना भेजें', href: '/rachna-bhejein' }, { label: 'प्राप्ति' }]}
         badge={<span className="kg-badge" aria-hidden="true"><CheckIcon size={36} /></span>}
-        lead="आपकी रचना उजास तक पहुँच गई है। नीचे अपना संदर्भ क्रमांक देखें और उसे सुरक्षित रखें।"
+        lead="आपकी रचना शब्दलोक तक पहुँच गई है। नीचे अपना संदर्भ क्रमांक देखें और उसे सुरक्षित रखें।"
       />
       <GoldBand />
 
       <section className="pg-sec pg-glow" aria-labelledby="kg-ref-h">
         <div className="pg-wrap pg-narrow">
-          <ReceiptTicket mark={<ArtSvg file="ujaas-mark-light.svg" scope="kg" className="kg-mark" />} />
+          <ReceiptTicket mark={<ShabdlokLogo tone="light" scope="kg" className="kg-logo" />} />
 
           <div className="kg-next">
             <SectionHead title="आगे क्या होगा" id="kg-next-h" />

@@ -15,7 +15,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const i = await apiOrNull<IssueFull>(`/issues/${encodeURIComponent(slug)}`);
   if (!i) return { title: 'पृष्ठ नहीं मिला' };
-  const description = i.editorial_intro?.slice(0, 200) ?? `उजास अंक ${i.issue_number}: ${i.period_label}`;
+  const description = i.editorial_intro?.slice(0, 200) ?? `शब्दलोक अंक ${i.issue_number}: ${i.period_label}`;
   const url = absUrl(`/e-patrika/${i.slug}`);
   return {
     title: `${i.title} (अंक ${i.issue_number})`, description, alternates: { canonical: url },
@@ -119,7 +119,7 @@ export default async function IssuePage({ params }: { params: Promise<{ slug: st
         </div>
       </section>
 
-      <InviteBand id="ki-cta-h" title="और अंक पढ़ें, या अगले अंक के लिए लिखें" text="उजास के सभी अंक ई-पत्रिका में हैं; आपकी मौलिक रचना संपादकीय समीक्षा के बाद अगले अंक का हिस्सा बन सकती है।">
+      <InviteBand id="ki-cta-h" title="और अंक पढ़ें, या अगले अंक के लिए लिखें" text="शब्दलोक के सभी अंक ई-पत्रिका में हैं; आपकी मौलिक रचना संपादकीय समीक्षा के बाद अगले अंक का हिस्सा बन सकती है।">
         <Link className="cta-btn cta-gold" href="/e-patrika">सभी अंक <Arrow /></Link>
         {submit.open && <Link className="cta-btn cta-light" href="/rachna-bhejein"><PenIcon /> अपनी रचना भेजें</Link>}
       </InviteBand>
