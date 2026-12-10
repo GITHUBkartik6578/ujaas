@@ -2,6 +2,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import type { AuthorCard, AuthorRef, Card, Cover } from '@/lib/api';
 import { formatDate, typeLabel, typeLetter } from '@/lib/format';
+import { AuthorFace } from './AuthorFace';
 
 export function Breadcrumbs({ items }: { items: Array<{ label: string; href?: string }> }) {
   return (
@@ -82,14 +83,10 @@ export function AuthorTile({ a }: { a: AuthorCard }) {
   return (
     <li>
       <article className="pg-card wr">
-        {a.photo ? (
-          <span className="wr-photo"><Picture cover={a.photo} sizes="96px" /></span>
-        ) : (
-          <span className="pg-medal wr-initial" aria-hidden="true">{[...a.name][0]}</span>
-        )}
+        <AuthorFace a={a} sizes="96px" photoClass="wr-photo" initialClass="pg-medal wr-initial" />
         <h3 className="wr-name"><Link href={`/rachnakar/${a.slug}`}>{a.name}</Link></h3>
         {a.bio && <p className="wr-bio">{a.bio}</p>}
-        {a.works_count !== undefined && <p className="wr-count"><strong>{a.works_count}</strong> रचनाएँ</p>}
+        {a.works_count !== undefined && <p className="wr-count"><strong>{a.works_count}</strong> {a.works_count === 1 ? 'रचना' : 'रचनाएँ'}</p>}
         <Link className="wr-link" href={`/rachnakar/${a.slug}`} aria-label={`${a.name} की प्रोफ़ाइल`}>प्रोफ़ाइल देखें <span aria-hidden="true">→</span></Link>
       </article>
     </li>
