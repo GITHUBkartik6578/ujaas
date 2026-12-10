@@ -93,7 +93,7 @@
 
 <circle class="ev-glow" cx="856" cy="262" r="190" fill="url(#evLamp)"></circle>
 
-<g transform="translate(250 530)">
+<g transform="translate(268 462) scale(.9)">
 <ellipse rx="120" ry="34" fill="#F6E3D6" opacity=".9"></ellipse>
 <ellipse rx="100" ry="28" fill="none" stroke="#7A1424" stroke-width="3"></ellipse>
 <g fill="#E7A64D"><ellipse cx="0" cy="-20" rx="12" ry="5"></ellipse><ellipse cx="0" cy="20" rx="12" ry="5"></ellipse><ellipse cx="-66" cy="0" rx="14" ry="6"></ellipse><ellipse cx="66" cy="0" rx="14" ry="6"></ellipse><ellipse cx="-46" cy="-15" rx="11" ry="4.5"></ellipse><ellipse cx="46" cy="-15" rx="11" ry="4.5"></ellipse><ellipse cx="-46" cy="15" rx="11" ry="4.5"></ellipse><ellipse cx="46" cy="15" rx="11" ry="4.5"></ellipse></g>
