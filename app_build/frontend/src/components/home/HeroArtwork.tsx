@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useRef, type ReactNode } from 'react';
-import { LINES, QuillController } from './quill';
+import { LINES, QUILL_SCALE_ABOUT_NIB, QuillController } from './quill';
 
 const linePath = (l: (typeof LINES)[number]) => `M${l[0]} ${l[1]} Q${l[2]} ${l[3]} ${l[4]} ${l[5]}`;
 const RACHIS = 'M548 350 C572 240 640 140 762 18';
@@ -73,20 +73,22 @@ export function HeroArtwork({ back, front }: { back: ReactNode; front: ReactNode
         <path data-part="spark" className="q-spark" d="M424 412 L426.5 421.5 L436 424 L426.5 426.5 L424 436 L421.5 426.5 L412 424 L421.5 421.5Z" opacity="0" />
 
         <g clipPath="url(#qSurface)">
-          <path data-part="shadow" className="q-shadow" d="M547 384 Q640 393 734 406" opacity="0" />
+          <path data-part="shadow" className="q-shadow" d="M547 384 Q607 390 668 398" opacity="0" />
         </g>
         <g data-part="quill">
-          <path className="q-vane" d="M548 350 C556 268 604 170 680 92 C712 60 742 34 762 18 C768 70 752 132 722 192 C688 258 626 318 562 346Z" />
-          <path className="q-rachis" d="M547 384 L548 350 C572 240 640 140 762 18" />
-          <g className="q-barbs">
-            <path d="M566 290 Q560 268 562 246" /><path d="M586 252 Q578 228 582 204" /><path d="M608 216 Q600 192 606 168" />
-            <path d="M634 182 Q628 160 636 138" /><path d="M662 150 Q658 128 668 108" /><path d="M694 118 Q692 98 704 80" />
-            <path d="M572 300 Q604 296 628 276" /><path d="M594 262 Q628 256 656 232" /><path d="M618 226 Q654 218 680 192" />
-            <path d="M646 190 Q680 180 704 152" /><path d="M676 156 Q708 144 728 114" /><path d="M708 120 Q734 104 748 76" />
+          <g transform={QUILL_SCALE_ABOUT_NIB}>
+            <path className="q-vane" d="M548 350 C556 268 604 170 680 92 C712 60 742 34 762 18 C768 70 752 132 722 192 C688 258 626 318 562 346Z" />
+            <path className="q-rachis" d="M547 384 L548 350 C572 240 640 140 762 18" />
+            <g className="q-barbs">
+              <path d="M566 290 Q560 268 562 246" /><path d="M586 252 Q578 228 582 204" /><path d="M608 216 Q600 192 606 168" />
+              <path d="M634 182 Q628 160 636 138" /><path d="M662 150 Q658 128 668 108" /><path d="M694 118 Q692 98 704 80" />
+              <path d="M572 300 Q604 296 628 276" /><path d="M594 262 Q628 256 656 232" /><path d="M618 226 Q654 218 680 192" />
+              <path d="M646 190 Q680 180 704 152" /><path d="M676 156 Q708 144 728 114" /><path d="M708 120 Q734 104 748 76" />
+            </g>
+            <path className="q-notch" d="M640 186 L652 176" />
+            <path className="q-nib" d="M546.7 366 L547 386" />
+            <path data-part="sheen" className="q-sheen" pathLength={1} d={RACHIS} strokeDasharray=".14 2" strokeDashoffset="-1.2" />
           </g>
-          <path className="q-notch" d="M640 186 L652 176" />
-          <path className="q-nib" d="M546.7 366 L547 386" />
-          <path data-part="sheen" className="q-sheen" pathLength={1} d={RACHIS} strokeDasharray=".14 2" strokeDashoffset="-1.2" />
         </g>
         <g data-part="lip">
           <rect className="q-pot" x="500" y="352" width="66" height="34" rx="4" />
