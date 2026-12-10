@@ -4,13 +4,13 @@
  */
 
 /* About */
-.art-about .ab-flame{transform-box:view-box;transform-origin:738px 298px;animation:ujFlicker-about 2.2s ease-in-out infinite}
+.art-about .ab-flame{transform-box:fill-box;transform-origin:50% 100%;animation:ujFlicker-about 2.2s ease-in-out infinite}
 .art-about .ab-flame-glow{animation:abGlow-about 2.2s ease-in-out infinite}
 @keyframes ujFlicker-about{0%,100%{transform:scale(1,1) skewX(0deg)}18%{transform:scale(.95,1.08) skewX(-2.5deg)}40%{transform:scale(1.04,.94) skewX(1.5deg)}62%{transform:scale(.97,1.05) skewX(-1deg)}82%{transform:scale(1.02,.98) skewX(1deg)}}
 @keyframes abGlow-about{0%,100%{opacity:.75}45%{opacity:1}}
 
 /* Editorial */
-.art-editorial .ed-flame{transform-box:view-box;transform-origin:792px 330px;animation:ujFlicker-editorial 2.4s ease-in-out infinite}
+.art-editorial .ed-flame{transform-box:fill-box;transform-origin:50% 100%;animation:ujFlicker-editorial 2.4s ease-in-out infinite}
 .art-editorial .ed-flame-glow{animation:edGlow-editorial 2.4s ease-in-out infinite}
 @keyframes ujFlicker-editorial{0%,100%{transform:scale(1,1) skewX(0deg)}18%{transform:scale(.95,1.08) skewX(-2.5deg)}40%{transform:scale(1.04,.94) skewX(1.5deg)}62%{transform:scale(.97,1.05) skewX(-1deg)}82%{transform:scale(1.02,.98) skewX(1deg)}}
 @keyframes edGlow-editorial{0%,100%{opacity:.7}45%{opacity:1}}
@@ -63,7 +63,7 @@
 .art-category .ct-star:nth-child(3n){animation-duration:2.7s;animation-delay:-2.1s}
 .art-category .ct-star:nth-child(5n){animation-duration:4.8s;animation-delay:-.7s}
 .art-category .ct-moon{animation:ctMoon-category 8s ease-in-out infinite}
-.art-category .ct-diya{transform-box:view-box;transform-origin:884px 418px;animation:ujFlicker-category 2.3s ease-in-out infinite}
+.art-category .ct-diya{transform-box:fill-box;transform-origin:50% 100%;animation:ujFlicker-category 2.3s ease-in-out infinite}
 .art-category .ct-garland{transform-box:view-box;transform-origin:700px 456px;animation:ctSway-category 5s ease-in-out infinite}
 @keyframes ctTwinkle-category{0%,100%{opacity:.95}50%{opacity:.2}}
 @keyframes ctMoon-category{0%,100%{opacity:.75}50%{opacity:1}}
@@ -104,7 +104,7 @@
 
 /* Collections */
 .art-collections .sg-pull{transform-box:view-box;transform-origin:724px 440px;animation:sgPull-collections 6s ease-in-out 1s infinite}
-.art-collections .sg-diya{transform-box:view-box;transform-origin:440px 432px;animation:ujFlicker-collections 2.3s ease-in-out infinite}
+.art-collections .sg-diya{transform-box:fill-box;transform-origin:50% 100%;animation:ujFlicker-collections 2.3s ease-in-out infinite}
 .art-collections .sg-glow{animation:sgGlow-collections 2.3s ease-in-out infinite}
 @keyframes sgPull-collections{0%,55%,100%{transform:rotate(0deg) translateY(0px)}70%,82%{transform:rotate(-9deg) translateY(-10px)}}
 @keyframes ujFlicker-collections{0%,100%{transform:scale(1,1) skewX(0deg)}18%{transform:scale(.95,1.08) skewX(-2.5deg)}40%{transform:scale(1.04,.94) skewX(1.5deg)}62%{transform:scale(.97,1.05) skewX(-1deg)}82%{transform:scale(1.02,.98) skewX(1deg)}}
@@ -113,7 +113,7 @@
 /* Search */
 .art-search .kj-lens{animation:kjLens-search 9s ease-in-out infinite}
 .art-search .kj-glint{animation:kjGlint-search 3s ease-in-out infinite}
-.art-search .kj-diya{transform-box:view-box;transform-origin:150px 470px;animation:ujFlicker-search 2.3s ease-in-out infinite}
+.art-search .kj-diya{transform-box:fill-box;transform-origin:50% 100%;animation:ujFlicker-search 2.3s ease-in-out infinite}
 @keyframes kjLens-search{0%,100%{transform:translate(-120px,-8px) rotate(-4deg)}25%{transform:translate(-30px,6px) rotate(0deg)}50%{transform:translate(60px,-4px) rotate(3deg)}75%{transform:translate(-10px,14px) rotate(-1deg)}}
 @keyframes kjGlint-search{0%,100%{opacity:.35}50%{opacity:.8}}
 @keyframes ujFlicker-search{0%,100%{transform:scale(1,1) skewX(0deg)}18%{transform:scale(.95,1.08) skewX(-2.5deg)}40%{transform:scale(1.04,.94) skewX(1.5deg)}62%{transform:scale(.97,1.05) skewX(-1deg)}82%{transform:scale(1.02,.98) skewX(1deg)}}
