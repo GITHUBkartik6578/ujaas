@@ -12,6 +12,33 @@
 <linearGradient id="sgV2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4A2616"></stop><stop offset=".5" stop-color="#7A4528"></stop><stop offset="1" stop-color="#3A1E11"></stop></linearGradient>
 <linearGradient id="sgV3" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8A5A1E"></stop><stop offset=".5" stop-color="#C99A52"></stop><stop offset="1" stop-color="#7A4E18"></stop></linearGradient>
 <linearGradient id="sgVelvet" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9A1F33"></stop><stop offset=".5" stop-color="#741226"></stop><stop offset="1" stop-color="#480812"></stop></linearGradient>
+<linearGradient id="sgBGilt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8A6328"></stop><stop offset=".22" stop-color="#FFE7A8"></stop><stop offset=".45" stop-color="#D9AE5C"></stop><stop offset=".8" stop-color="#9C7232"></stop><stop offset="1" stop-color="#5E4219"></stop></linearGradient>
+<linearGradient id="sgBGiltH" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7A5522"></stop><stop offset=".28" stop-color="#FFE7A8"></stop><stop offset=".55" stop-color="#D9AE5C"></stop><stop offset="1" stop-color="#6A4A1C"></stop></linearGradient>
+<linearGradient id="sgBBand" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000000" stop-opacity=".45"></stop><stop offset=".35" stop-color="#FFFFFF" stop-opacity=".22"></stop><stop offset=".6" stop-color="#FFFFFF" stop-opacity=".06"></stop><stop offset="1" stop-color="#000000" stop-opacity=".5"></stop></linearGradient>
+<linearGradient id="sgBBandV" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE9C8" stop-opacity=".16"></stop><stop offset=".45" stop-color="#000000" stop-opacity="0"></stop><stop offset="1" stop-color="#000000" stop-opacity=".55"></stop></linearGradient>
+<linearGradient id="sgBCream" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#B89A6C"></stop><stop offset=".35" stop-color="#EBDDBE"></stop><stop offset="1" stop-color="#D9C39A"></stop></linearGradient>
+<linearGradient id="sgBGiltEdge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8A6328"></stop><stop offset=".4" stop-color="#F1CF83"></stop><stop offset="1" stop-color="#B98C42"></stop></linearGradient>
+<pattern id="sgBLeaves" width="4" height="2.2" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#5A3E1E" opacity=".28"></rect></pattern>
+<pattern id="sgBLeavesV" width="2.2" height="4" patternUnits="userSpaceOnUse"><rect width="1" height="4" fill="#5A3E1E" opacity=".28"></rect></pattern>
+<pattern id="sgBEdges" width="8" height="2.4" patternUnits="userSpaceOnUse"><rect width="8" height="2.4" fill="#E6D2AA"></rect><rect y="1.5" width="8" height=".9" fill="#B39466" opacity=".7"></rect></pattern>
+<linearGradient id="sgBContact" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000000" stop-opacity=".6"></stop><stop offset="1" stop-color="#000000" stop-opacity="0"></stop></linearGradient>
+<radialGradient id="sgBRub" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE9C8" stop-opacity=".22"></stop><stop offset="1" stop-color="#FFE9C8" stop-opacity="0"></stop></radialGradient>
+<linearGradient id="sgBGutL" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5A3A1E" stop-opacity=".16"></stop><stop offset=".14" stop-color="#5A3A1E" stop-opacity="0"></stop><stop offset=".6" stop-color="#FFFFFF" stop-opacity=".2"></stop><stop offset=".8" stop-color="#5A3A1E" stop-opacity="0"></stop><stop offset=".93" stop-color="#5A3A1E" stop-opacity=".2"></stop><stop offset="1" stop-color="#3A2412" stop-opacity=".42"></stop></linearGradient>
+<linearGradient id="sgBGutR" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#5A3A1E" stop-opacity=".16"></stop><stop offset=".14" stop-color="#5A3A1E" stop-opacity="0"></stop><stop offset=".6" stop-color="#FFFFFF" stop-opacity=".2"></stop><stop offset=".8" stop-color="#5A3A1E" stop-opacity="0"></stop><stop offset=".93" stop-color="#5A3A1E" stop-opacity=".2"></stop><stop offset="1" stop-color="#3A2412" stop-opacity=".42"></stop></linearGradient>
+<filter id="sgBSoft" x="-10%" y="-200%" width="120%" height="500%"><feGaussianBlur stdDeviation="4"></feGaussianBlur></filter>
+<filter id="sgBGrain" x="0" y="0" width="1" height="1"><feTurbulence type="fractalNoise" baseFrequency="1.1 .45" numOctaves="3" seed="7"></feTurbulence><feColorMatrix type="matrix" values="0 0 0 0 .08  0 0 0 0 .04  0 0 0 0 .02  1.5 0 0 0 -.62"></feColorMatrix></filter>
+<filter id="sgBGrainV" x="0" y="0" width="1" height="1"><feTurbulence type="fractalNoise" baseFrequency=".45 1.1" numOctaves="3" seed="5"></feTurbulence><feColorMatrix type="matrix" values="0 0 0 0 .08  0 0 0 0 .04  0 0 0 0 .02  1.5 0 0 0 -.62"></feColorMatrix></filter>
+<filter id="sgBCrease" x="0" y="0" width="1" height="1"><feTurbulence type="fractalNoise" baseFrequency=".05 .7" numOctaves="2" seed="3"></feTurbulence><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 .92  0 0 0 0 .8  1.6 0 0 0 -1.02"></feColorMatrix></filter>
+<filter id="sgBCreaseV" x="0" y="0" width="1" height="1"><feTurbulence type="fractalNoise" baseFrequency=".7 .05" numOctaves="2" seed="9"></feTurbulence><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 .92  0 0 0 0 .8  1.6 0 0 0 -1.02"></feColorMatrix></filter>
+<linearGradient id="sgBHideH7A1626" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2E080E"></stop><stop offset=".12" stop-color="#5F111E"></stop><stop offset=".3" stop-color="#9F5763"></stop><stop offset=".5" stop-color="#7A1626"></stop><stop offset=".84" stop-color="#4C0E18"></stop><stop offset="1" stop-color="#27070C"></stop></linearGradient>
+<linearGradient id="sgBHideH64381F" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#26150C"></stop><stop offset=".12" stop-color="#4E2C18"></stop><stop offset=".3" stop-color="#8F705E"></stop><stop offset=".5" stop-color="#64381F"></stop><stop offset=".84" stop-color="#3E2313"></stop><stop offset="1" stop-color="#20120A"></stop></linearGradient>
+<linearGradient id="sgBHideHB07F3A" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#433016"></stop><stop offset=".12" stop-color="#89632D"></stop><stop offset=".3" stop-color="#C6A371"></stop><stop offset=".5" stop-color="#B07F3A"></stop><stop offset=".84" stop-color="#6D4F24"></stop><stop offset="1" stop-color="#382913"></stop></linearGradient>
+<clipPath id="sgBClip1"><path d="M608 301.7 Q608 296.3 613.3 295.3 Q628 293.7 642.7 295.3 Q648 296.3 648 301.7 V440 H608Z"></path></clipPath>
+<clipPath id="sgBClip2"><path d="M650 314.4 Q650 308.7 655.7 307.6 Q673 305.8 690.3 307.6 Q696 308.7 696 314.4 V440 H650Z"></path></clipPath>
+<clipPath id="sgBClip3"><path d="M698 295.9 Q698 289.3 704.6 288.1 Q724 286.1 743.4 288.1 Q750 289.3 750 295.9 V440 H698Z"></path></clipPath>
+<clipPath id="sgBClip4"><path d="M752 308.2 Q752 302.6 757.6 301.5 Q773 299.8 788.4 301.5 Q794 302.6 794 308.2 V440 H752Z"></path></clipPath>
+<clipPath id="sgBClip5"><path d="M796 319.9 Q796 314.4 801.5 313.4 Q820 311.7 838.5 313.4 Q844 314.4 844 319.9 V440 H796Z"></path></clipPath>
+<clipPath id="sgBClip6"><path d="M846 299.7 Q846 294.3 851.3 293.3 Q866 291.7 880.7 293.3 Q886 294.3 886 299.7 V440 H846Z"></path></clipPath>
 </defs>
 <rect width="960" height="600" fill="url(#sgSky)"></rect>
 <circle class="uj-sunglow" cx="360" cy="190" r="300" fill="url(#sgSkyGlow)"></circle>
@@ -45,18 +72,153 @@
 </g>
 
 <g>
-<rect x="608" y="292" width="40" height="148" rx="4" fill="url(#sgV1)"></rect>
-<rect x="650" y="304" width="46" height="136" rx="4" fill="url(#sgV2)"></rect>
-<g class="sg-pull"><rect x="698" y="284" width="52" height="156" rx="4" fill="url(#sgV1)"></rect>
-<g stroke="#E2B866" stroke-width="2"><line x1="698" y1="306" x2="750" y2="306"></line><line x1="698" y1="418" x2="750" y2="418"></line></g>
-<rect x="708" y="330" width="32" height="70" rx="3" fill="none" stroke="#E2B866" stroke-width="1.4"></rect>
-<text x="724" y="372" text-anchor="middle" font-family="Yatra One, serif" font-size="18" fill="#F3D9A8">सं</text></g>
-<rect x="752" y="298" width="42" height="142" rx="4" fill="url(#sgV3)"></rect>
-<rect x="796" y="310" width="48" height="130" rx="4" fill="url(#sgV2)"></rect>
-<rect x="846" y="290" width="40" height="150" rx="4" fill="url(#sgV1)"></rect>
-<g stroke="#E2B866" stroke-width="2"><line x1="608" y1="312" x2="648" y2="312"></line><line x1="608" y1="420" x2="648" y2="420"></line><line x1="650" y1="322" x2="696" y2="322"></line><line x1="650" y1="422" x2="696" y2="422"></line><line x1="796" y1="328" x2="844" y2="328"></line><line x1="796" y1="422" x2="844" y2="422"></line><line x1="846" y1="310" x2="886" y2="310"></line><line x1="846" y1="420" x2="886" y2="420"></line></g>
-<g stroke="#7A1424" stroke-width="2"><line x1="752" y1="318" x2="794" y2="318"></line><line x1="752" y1="420" x2="794" y2="420"></line></g>
-<g fill="#E2B866"><path d="M628 360 l6 6 -6 6 -6 -6z"></path><path d="M673 368 l6 6 -6 6 -6 -6z"></path><path d="M773 364 l6 6 -6 6 -6 -6z" fill="#7A1424"></path><path d="M820 370 l6 6 -6 6 -6 -6z"></path><path d="M866 360 l6 6 -6 6 -6 -6z"></path></g>
+<ellipse cx="747" cy="442" rx="150" ry="4" fill="#2A1408" opacity="0.55" filter="url(#sgBSoft)"></ellipse>
+<rect x="608" y="292" width="40" height="6.7" rx="2" fill="#25070B"></rect>
+<rect x="610.7" y="292.7" width="34.7" height="4.3" fill="url(#sgBCream)"></rect>
+<rect x="610.7" y="292.7" width="34.7" height="4.3" fill="url(#sgBLeavesV)"></rect>
+<path d="M608 301.7 Q608 296.3 613.3 295.3 Q628 293.7 642.7 295.3 Q648 296.3 648 301.7 V440 H608Z" fill="url(#sgBHideH7A1626)"></path>
+<g clip-path="url(#sgBClip1)"><rect x="608" y="292" width="40" height="148" filter="url(#sgBGrainV)" opacity=".7"></rect><rect x="608" y="292" width="40" height="148" filter="url(#sgBCreaseV)" opacity=".3"></rect></g>
+<path d="M612.3 301.7 V440" stroke="#000000" stroke-width="1.8" opacity=".35"></path>
+<path d="M643.7 301.7 V440" stroke="#000000" stroke-width="1.8" opacity=".35"></path>
+<rect x="608" y="303.5" width="40" height="6.7" fill="url(#sgBHideH7A1626)"></rect>
+<rect x="608" y="303.5" width="40" height="6.7" fill="url(#sgBBandV)"></rect>
+<rect x="608" y="312" width="40" height="1.8" fill="url(#sgBGiltH)"></rect>
+<rect x="608" y="318.3" width="40" height="6.7" fill="url(#sgBHideH7A1626)"></rect>
+<rect x="608" y="318.3" width="40" height="6.7" fill="url(#sgBBandV)"></rect>
+<rect x="608" y="326.8" width="40" height="1.8" fill="url(#sgBGiltH)"></rect>
+<rect x="608" y="415.9" width="40" height="6.7" fill="url(#sgBHideH7A1626)"></rect>
+<rect x="608" y="415.9" width="40" height="6.7" fill="url(#sgBBandV)"></rect>
+<rect x="608" y="412.3" width="40" height="1.8" fill="url(#sgBGiltH)"></rect>
+<rect x="613.7" y="332" width="28.7" height="69.6" rx="2" fill="#1C1210"></rect>
+<rect x="613.7" y="332" width="28.7" height="69.6" rx="2" fill="url(#sgBHideH7A1626)" opacity=".35"></rect>
+<rect x="616" y="334.3" width="24" height="64.9" rx="1.3" fill="none" stroke="url(#sgBGiltH)" stroke-width="1.3"></rect>
+<text x="628" y="371.8" text-anchor="middle" font-size="17.8" fill="#000000" opacity=".55" transform="rotate(-90 628 366.7)" style="font-family: var(--font-display)">कविता</text>
+<text x="628" y="372.8" text-anchor="middle" font-size="17.8" fill="url(#sgBGiltH)" transform="rotate(-90 628 366.7)" style="font-family: var(--font-display)">कविता</text>
+<circle cx="628" cy="428.2" r="2.7" fill="url(#sgBGiltH)"></circle>
+<ellipse cx="620" cy="309.7" rx="12" ry="16.7" fill="url(#sgBRub)"></ellipse>
+<path d="M609.2 301.7 V440" stroke="#FFE2BC" stroke-width="1.3" opacity=".18"></path>
+<rect x="650" y="304" width="46" height="7.2" rx="2.1" fill="#1E1109"></rect>
+<rect x="652.9" y="304.7" width="40.3" height="4.7" fill="url(#sgBCream)"></rect>
+<rect x="652.9" y="304.7" width="40.3" height="4.7" fill="url(#sgBLeavesV)"></rect>
+<path d="M650 314.4 Q650 308.7 655.7 307.6 Q673 305.8 690.3 307.6 Q696 308.7 696 314.4 V440 H650Z" fill="url(#sgBHideH64381F)"></path>
+<g clip-path="url(#sgBClip2)"><rect x="650" y="304" width="46" height="136" filter="url(#sgBGrainV)" opacity=".7"></rect><rect x="650" y="304" width="46" height="136" filter="url(#sgBCreaseV)" opacity=".3"></rect></g>
+<path d="M654.7 314.4 V440" stroke="#000000" stroke-width="2" opacity=".35"></path>
+<path d="M691.3 314.4 V440" stroke="#000000" stroke-width="2" opacity=".35"></path>
+<rect x="650" y="314" width="46" height="7.2" fill="url(#sgBHideH64381F)"></rect>
+<rect x="650" y="314" width="46" height="7.2" fill="url(#sgBBandV)"></rect>
+<rect x="650" y="323.1" width="46" height="2" fill="url(#sgBGiltH)"></rect>
+<rect x="650" y="327.6" width="46" height="7.2" fill="url(#sgBHideH64381F)"></rect>
+<rect x="650" y="327.6" width="46" height="7.2" fill="url(#sgBBandV)"></rect>
+<rect x="650" y="336.7" width="46" height="2" fill="url(#sgBGiltH)"></rect>
+<rect x="650" y="417.4" width="46" height="7.2" fill="url(#sgBHideH64381F)"></rect>
+<rect x="650" y="417.4" width="46" height="7.2" fill="url(#sgBBandV)"></rect>
+<rect x="650" y="413.4" width="46" height="2" fill="url(#sgBGiltH)"></rect>
+<rect x="656.1" y="340.7" width="33.8" height="63.9" rx="2.1" fill="#1C1210"></rect>
+<rect x="656.1" y="340.7" width="33.8" height="63.9" rx="2.1" fill="url(#sgBHideH64381F)" opacity=".35"></rect>
+<rect x="658.6" y="343.2" width="28.8" height="58.9" rx="1.4" fill="none" stroke="url(#sgBGiltH)" stroke-width="1.4"></rect>
+<text x="673" y="378.7" text-anchor="middle" font-size="21" fill="#000000" opacity=".55" transform="rotate(-90 673 372.7)" style="font-family: var(--font-display)">कहानी</text>
+<text x="673" y="379.8" text-anchor="middle" font-size="21" fill="url(#sgBGiltH)" transform="rotate(-90 673 372.7)" style="font-family: var(--font-display)">कहानी</text>
+<circle cx="673" cy="429.1" r="2.9" fill="url(#sgBGiltH)"></circle>
+<ellipse cx="663.8" cy="323" rx="13.8" ry="17.9" fill="url(#sgBRub)"></ellipse>
+<path d="M651.3 314.4 V440" stroke="#FFE2BC" stroke-width="1.4" opacity=".18"></path>
+<g class="sg-pull">
+<rect x="698" y="284" width="52" height="8.2" rx="2.5" fill="#25070B"></rect>
+<rect x="701.3" y="284.8" width="45.4" height="5.3" fill="url(#sgBCream)"></rect>
+<rect x="701.3" y="284.8" width="45.4" height="5.3" fill="url(#sgBLeavesV)"></rect>
+<path d="M698 295.9 Q698 289.3 704.6 288.1 Q724 286.1 743.4 288.1 Q750 289.3 750 295.9 V440 H698Z" fill="url(#sgBHideH7A1626)"></path>
+<g clip-path="url(#sgBClip3)"><rect x="698" y="284" width="52" height="156" filter="url(#sgBGrainV)" opacity=".7"></rect><rect x="698" y="284" width="52" height="156" filter="url(#sgBCreaseV)" opacity=".3"></rect></g>
+<path d="M703.3 295.9 V440" stroke="#000000" stroke-width="2.3" opacity=".35"></path>
+<path d="M744.7 295.9 V440" stroke="#000000" stroke-width="2.3" opacity=".35"></path>
+<rect x="698" y="295.5" width="52" height="8.2" fill="url(#sgBHideH7A1626)"></rect>
+<rect x="698" y="295.5" width="52" height="8.2" fill="url(#sgBBandV)"></rect>
+<rect x="698" y="306" width="52" height="2.3" fill="url(#sgBGiltH)"></rect>
+<rect x="698" y="311.1" width="52" height="8.2" fill="url(#sgBHideH7A1626)"></rect>
+<rect x="698" y="311.1" width="52" height="8.2" fill="url(#sgBBandV)"></rect>
+<rect x="698" y="321.6" width="52" height="2.3" fill="url(#sgBGiltH)"></rect>
+<rect x="698" y="414.1" width="52" height="8.2" fill="url(#sgBHideH7A1626)"></rect>
+<rect x="698" y="414.1" width="52" height="8.2" fill="url(#sgBBandV)"></rect>
+<rect x="698" y="409.5" width="52" height="2.3" fill="url(#sgBGiltH)"></rect>
+<rect x="705" y="326.1" width="38" height="73.3" rx="2.5" fill="#3A0A12"></rect>
+<rect x="705" y="326.1" width="38" height="73.3" rx="2.5" fill="url(#sgBHideH7A1626)" opacity=".35"></rect>
+<rect x="707.9" y="329" width="32.3" height="67.6" rx="1.6" fill="none" stroke="url(#sgBGiltH)" stroke-width="1.6"></rect>
+<text x="724" y="369.6" text-anchor="middle" font-size="23.6" fill="#000000" opacity=".55" transform="rotate(-90 724 362.8)" style="font-family: var(--font-display)">संग्रह</text>
+<text x="724" y="370.8" text-anchor="middle" font-size="23.6" fill="url(#sgBGiltH)" transform="rotate(-90 724 362.8)" style="font-family: var(--font-display)">संग्रह</text>
+<circle cx="724" cy="427.5" r="3.3" fill="url(#sgBGiltH)"></circle>
+<ellipse cx="713.6" cy="305.8" rx="15.6" ry="20.5" fill="url(#sgBRub)"></ellipse>
+<path d="M699.4 295.9 V440" stroke="#FFE2BC" stroke-width="1.6" opacity=".18"></path>
+</g>
+<rect x="752" y="298" width="42" height="7" rx="2.1" fill="#352611"></rect>
+<rect x="754.8" y="298.7" width="36.4" height="4.5" fill="url(#sgBCream)"></rect>
+<rect x="754.8" y="298.7" width="36.4" height="4.5" fill="url(#sgBLeavesV)"></rect>
+<path d="M752 308.2 Q752 302.6 757.6 301.5 Q773 299.8 788.4 301.5 Q794 302.6 794 308.2 V440 H752Z" fill="url(#sgBHideHB07F3A)"></path>
+<g clip-path="url(#sgBClip4)"><rect x="752" y="298" width="42" height="142" filter="url(#sgBGrainV)" opacity=".7"></rect><rect x="752" y="298" width="42" height="142" filter="url(#sgBCreaseV)" opacity=".3"></rect></g>
+<path d="M756.5 308.2 V440" stroke="#000000" stroke-width="1.9" opacity=".35"></path>
+<path d="M789.5 308.2 V440" stroke="#000000" stroke-width="1.9" opacity=".35"></path>
+<rect x="752" y="308.7" width="42" height="7" fill="url(#sgBHideHB07F3A)"></rect>
+<rect x="752" y="308.7" width="42" height="7" fill="url(#sgBBandV)"></rect>
+<rect x="752" y="317.6" width="42" height="1.9" fill="url(#sgBGiltH)"></rect>
+<rect x="752" y="322.9" width="42" height="7" fill="url(#sgBHideHB07F3A)"></rect>
+<rect x="752" y="322.9" width="42" height="7" fill="url(#sgBBandV)"></rect>
+<rect x="752" y="331.8" width="42" height="1.9" fill="url(#sgBGiltH)"></rect>
+<rect x="752" y="416.6" width="42" height="7" fill="url(#sgBHideHB07F3A)"></rect>
+<rect x="752" y="416.6" width="42" height="7" fill="url(#sgBBandV)"></rect>
+<rect x="752" y="412.8" width="42" height="1.9" fill="url(#sgBGiltH)"></rect>
+<rect x="758" y="336.3" width="30.1" height="66.7" rx="2.1" fill="#4A1016"></rect>
+<rect x="758" y="336.3" width="30.1" height="66.7" rx="2.1" fill="url(#sgBHideHB07F3A)" opacity=".35"></rect>
+<rect x="760.4" y="338.8" width="25.2" height="61.8" rx="1.4" fill="none" stroke="url(#sgBGiltH)" stroke-width="1.4"></rect>
+<text x="773" y="375" text-anchor="middle" font-size="18.7" fill="#000000" opacity=".55" transform="rotate(-90 773 369.7)" style="font-family: var(--font-display)">निबंध</text>
+<text x="773" y="376.1" text-anchor="middle" font-size="18.7" fill="url(#sgBGiltH)" transform="rotate(-90 773 369.7)" style="font-family: var(--font-display)">निबंध</text>
+<circle cx="773" cy="428.6" r="2.8" fill="url(#sgBGiltH)"></circle>
+<ellipse cx="764.6" cy="316.6" rx="12.6" ry="17.5" fill="url(#sgBRub)"></ellipse>
+<path d="M753.2 308.2 V440" stroke="#FFE2BC" stroke-width="1.4" opacity=".18"></path>
+<rect x="796" y="310" width="48" height="6.8" rx="2.1" fill="#1E1109"></rect>
+<rect x="798.7" y="310.7" width="42.5" height="4.4" fill="url(#sgBCream)"></rect>
+<rect x="798.7" y="310.7" width="42.5" height="4.4" fill="url(#sgBLeavesV)"></rect>
+<path d="M796 319.9 Q796 314.4 801.5 313.4 Q820 311.7 838.5 313.4 Q844 314.4 844 319.9 V440 H796Z" fill="url(#sgBHideH64381F)"></path>
+<g clip-path="url(#sgBClip5)"><rect x="796" y="310" width="48" height="130" filter="url(#sgBGrainV)" opacity=".7"></rect><rect x="796" y="310" width="48" height="130" filter="url(#sgBCreaseV)" opacity=".3"></rect></g>
+<path d="M800.4 319.9 V440" stroke="#000000" stroke-width="1.9" opacity=".35"></path>
+<path d="M839.6 319.9 V440" stroke="#000000" stroke-width="1.9" opacity=".35"></path>
+<rect x="796" y="319.6" width="48" height="6.8" fill="url(#sgBHideH64381F)"></rect>
+<rect x="796" y="319.6" width="48" height="6.8" fill="url(#sgBBandV)"></rect>
+<rect x="796" y="328.3" width="48" height="1.9" fill="url(#sgBGiltH)"></rect>
+<rect x="796" y="332.6" width="48" height="6.8" fill="url(#sgBHideH64381F)"></rect>
+<rect x="796" y="332.6" width="48" height="6.8" fill="url(#sgBBandV)"></rect>
+<rect x="796" y="341.3" width="48" height="1.9" fill="url(#sgBGiltH)"></rect>
+<rect x="796" y="418.4" width="48" height="6.8" fill="url(#sgBHideH64381F)"></rect>
+<rect x="796" y="418.4" width="48" height="6.8" fill="url(#sgBBandV)"></rect>
+<rect x="796" y="414.6" width="48" height="1.9" fill="url(#sgBGiltH)"></rect>
+<rect x="801.8" y="345.1" width="36.4" height="61.1" rx="2.1" fill="#1C1210"></rect>
+<rect x="801.8" y="345.1" width="36.4" height="61.1" rx="2.1" fill="url(#sgBHideH64381F)" opacity=".35"></rect>
+<rect x="804.2" y="347.5" width="31.6" height="56.3" rx="1.4" fill="none" stroke="url(#sgBGiltH)" stroke-width="1.4"></rect>
+<text x="820" y="382.3" text-anchor="middle" font-size="22.5" fill="#000000" opacity=".55" transform="rotate(-90 820 375.6)" style="font-family: var(--font-display)">गीत</text>
+<text x="820" y="383.3" text-anchor="middle" font-size="22.5" fill="url(#sgBGiltH)" transform="rotate(-90 820 375.6)" style="font-family: var(--font-display)">गीत</text>
+<circle cx="820" cy="429.6" r="2.7" fill="url(#sgBGiltH)"></circle>
+<ellipse cx="810.4" cy="328.1" rx="14.4" ry="17.1" fill="url(#sgBRub)"></ellipse>
+<path d="M797.2 319.9 V440" stroke="#FFE2BC" stroke-width="1.4" opacity=".18"></path>
+<rect x="846" y="290" width="40" height="6.7" rx="2" fill="#25070B"></rect>
+<rect x="848.7" y="290.7" width="34.7" height="4.3" fill="url(#sgBCream)"></rect>
+<rect x="848.7" y="290.7" width="34.7" height="4.3" fill="url(#sgBLeavesV)"></rect>
+<path d="M846 299.7 Q846 294.3 851.3 293.3 Q866 291.7 880.7 293.3 Q886 294.3 886 299.7 V440 H846Z" fill="url(#sgBHideH7A1626)"></path>
+<g clip-path="url(#sgBClip6)"><rect x="846" y="290" width="40" height="150" filter="url(#sgBGrainV)" opacity=".7"></rect><rect x="846" y="290" width="40" height="150" filter="url(#sgBCreaseV)" opacity=".3"></rect></g>
+<path d="M850.3 299.7 V440" stroke="#000000" stroke-width="1.8" opacity=".35"></path>
+<path d="M881.7 299.7 V440" stroke="#000000" stroke-width="1.8" opacity=".35"></path>
+<rect x="846" y="301.7" width="40" height="6.7" fill="url(#sgBHideH7A1626)"></rect>
+<rect x="846" y="301.7" width="40" height="6.7" fill="url(#sgBBandV)"></rect>
+<rect x="846" y="310.2" width="40" height="1.8" fill="url(#sgBGiltH)"></rect>
+<rect x="846" y="316.7" width="40" height="6.7" fill="url(#sgBHideH7A1626)"></rect>
+<rect x="846" y="316.7" width="40" height="6.7" fill="url(#sgBBandV)"></rect>
+<rect x="846" y="325.2" width="40" height="1.8" fill="url(#sgBGiltH)"></rect>
+<rect x="846" y="415.7" width="40" height="6.7" fill="url(#sgBHideH7A1626)"></rect>
+<rect x="846" y="415.7" width="40" height="6.7" fill="url(#sgBBandV)"></rect>
+<rect x="846" y="412" width="40" height="1.8" fill="url(#sgBGiltH)"></rect>
+<rect x="851.7" y="330.5" width="28.7" height="70.5" rx="2" fill="#1C1210"></rect>
+<rect x="851.7" y="330.5" width="28.7" height="70.5" rx="2" fill="url(#sgBHideH7A1626)" opacity=".35"></rect>
+<rect x="854" y="332.8" width="24" height="65.8" rx="1.3" fill="none" stroke="url(#sgBGiltH)" stroke-width="1.3"></rect>
+<text x="866" y="370.8" text-anchor="middle" font-size="17.8" fill="#000000" opacity=".55" transform="rotate(-90 866 365.8)" style="font-family: var(--font-display)">ग़ज़ल</text>
+<text x="866" y="371.8" text-anchor="middle" font-size="17.8" fill="url(#sgBGiltH)" transform="rotate(-90 866 365.8)" style="font-family: var(--font-display)">ग़ज़ल</text>
+<circle cx="866" cy="428" r="2.7" fill="url(#sgBGiltH)"></circle>
+<ellipse cx="858" cy="307.7" rx="12" ry="16.7" fill="url(#sgBRub)"></ellipse>
+<path d="M847.2 299.7 V440" stroke="#FFE2BC" stroke-width="1.3" opacity=".18"></path>
 </g>
 
 <g transform="translate(1494 0) scale(-1 1)">
