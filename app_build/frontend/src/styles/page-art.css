@@ -195,9 +195,9 @@
 .art-contact .ks-leaf-shade{opacity:.4;animation:ksShade-contact 2.6s ease-in .6s both}
 .art-contact .ks-spill{opacity:1;animation:ksSpill-contact 2.6s ease-in .6s both}
 .art-contact .ks-flame{transform-box:fill-box;transform-origin:50% 100%;animation:ujFlicker-contact 2.2s ease-in-out infinite}
-.art-contact .ks-tulsi path{transform-box:fill-box;transform-origin:50% 100%;animation:ujFlutter-contact 4s ease-in-out infinite}
-.art-contact .ks-tulsi path:nth-child(2n){animation-duration:3.4s;animation-delay:-1s}
-.art-contact .ks-tulsi path:nth-child(3n){animation-duration:4.6s;animation-delay:-2s}
+.art-contact .ks-tulsi>g{transform-box:fill-box;transform-origin:50% 100%;animation:ujFlutter-contact 4s ease-in-out infinite}
+.art-contact .ks-tulsi>g:nth-child(2n){animation-duration:3.4s;animation-delay:-1s}
+.art-contact .ks-tulsi>g:nth-child(3n){animation-duration:4.6s;animation-delay:-2s}
 @keyframes ksBell-contact{0%,40%,100%{transform:rotate(0deg)}50%{transform:rotate(14deg)}60%{transform:rotate(-11deg)}70%{transform:rotate(7deg)}80%{transform:rotate(-4deg)}90%{transform:rotate(1.5deg)}}
 @keyframes ksWave-contact{0%,46%{opacity:0;transform:scale(.6)}56%{opacity:.9}86%,100%{opacity:0;transform:scale(1.25)}}
 @keyframes ujSun-contact{0%,100%{opacity:.8}50%{opacity:1}}
@@ -223,3 +223,10 @@
 @keyframes knWind-notfound{0%{stroke-dashoffset:200;opacity:0}15%{opacity:.8}85%{opacity:.6}100%{stroke-dashoffset:0;opacity:0}}
 @keyframes knSign-notfound{0%,100%{transform:rotate(0deg)}50%{transform:rotate(1.2deg)}}
 @keyframes knBoard-notfound{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-2.5deg)}}
+
+/* The contact bell can be rung with a click: let clicks beside the copy column reach the art. */
+@media (min-width: 961px) {
+  .ph:has(.art-contact) .ph-inner { pointer-events: none; }
+  .ph:has(.art-contact) .ph-copy { pointer-events: auto; }
+}
+.art-contact .ks-bell { cursor: pointer; }

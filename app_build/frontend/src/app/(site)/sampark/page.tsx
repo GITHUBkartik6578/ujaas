@@ -7,6 +7,7 @@ import { getSubmissionConfig } from '@/lib/submission';
 import { Arrow } from '@/components/home/Ornament';
 import { SectionHead } from '@/components/page/Blocks';
 import { GoldBand, PageHero } from '@/components/page/PageHero';
+import { TempleBell } from '@/components/page/TempleBell';
 
 export const metadata: Metadata = {
   title: 'संपर्क',
@@ -39,6 +40,7 @@ export default async function ContactPage() {
       >
         <div className="ph-ctas">
           <a className="cta-btn cta-primary" href="#ks-form">संदेश लिखें <Arrow /></a>
+          <TempleBell />
         </div>
       </PageHero>
       <GoldBand />
