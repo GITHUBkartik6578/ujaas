@@ -9,8 +9,22 @@
 <linearGradient id="ujTable" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EAD5AF"></stop><stop offset="1" stop-color="#D9BB8C"></stop></linearGradient>
 <linearGradient id="ujPage" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F7EBD2"></stop><stop offset=".8" stop-color="#FFF7E6"></stop><stop offset="1" stop-color="#E9D6B2"></stop></linearGradient>
 <linearGradient id="ujPage2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#E9D6B2"></stop><stop offset=".2" stop-color="#FFF7E6"></stop><stop offset="1" stop-color="#F4E5C8"></stop></linearGradient>
-<linearGradient id="ujLeather1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6A3A22"></stop><stop offset=".5" stop-color="#4A2616"></stop><stop offset="1" stop-color="#2E170D"></stop></linearGradient>
-<linearGradient id="ujLeather2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7A4528"></stop><stop offset=".5" stop-color="#5A2F1B"></stop><stop offset="1" stop-color="#3A1E11"></stop></linearGradient>
+<linearGradient id="ujHidec" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#140A06"></stop><stop offset=".1" stop-color="#3A2216"></stop><stop offset=".27" stop-color="#6E4630"></stop><stop offset=".48" stop-color="#3E2517"></stop><stop offset=".82" stop-color="#24140C"></stop><stop offset="1" stop-color="#0E0704"></stop></linearGradient>
+<linearGradient id="ujHideb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2A160A"></stop><stop offset=".1" stop-color="#6A3F20"></stop><stop offset=".27" stop-color="#A8723F"></stop><stop offset=".48" stop-color="#74461F"></stop><stop offset=".82" stop-color="#4A2A12"></stop><stop offset="1" stop-color="#221006"></stop></linearGradient>
+<linearGradient id="ujHidea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#260608"></stop><stop offset=".1" stop-color="#5E171C"></stop><stop offset=".27" stop-color="#97383A"></stop><stop offset=".48" stop-color="#661C21"></stop><stop offset=".82" stop-color="#3F0C11"></stop><stop offset="1" stop-color="#1A0306"></stop></linearGradient>
+<linearGradient id="ujGilt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8A6328"></stop><stop offset=".22" stop-color="#FFE7A8"></stop><stop offset=".45" stop-color="#D9AE5C"></stop><stop offset=".8" stop-color="#9C7232"></stop><stop offset="1" stop-color="#5E4219"></stop></linearGradient>
+<linearGradient id="ujBand" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000000" stop-opacity=".45"></stop><stop offset=".35" stop-color="#FFFFFF" stop-opacity=".22"></stop><stop offset=".6" stop-color="#FFFFFF" stop-opacity=".06"></stop><stop offset="1" stop-color="#000000" stop-opacity=".5"></stop></linearGradient>
+<linearGradient id="ujPagesCream" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#B89A6C"></stop><stop offset=".35" stop-color="#EBDDBE"></stop><stop offset="1" stop-color="#D9C39A"></stop></linearGradient>
+<linearGradient id="ujPagesGilt" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8A6328"></stop><stop offset=".4" stop-color="#F1CF83"></stop><stop offset="1" stop-color="#B98C42"></stop></linearGradient>
+<pattern id="ujLeaves" width="4" height="2.2" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#5A3E1E" opacity=".28"></rect></pattern>
+<linearGradient id="ujContact" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000000" stop-opacity=".6"></stop><stop offset="1" stop-color="#000000" stop-opacity="0"></stop></linearGradient>
+<radialGradient id="ujRub" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE9C8" stop-opacity=".22"></stop><stop offset="1" stop-color="#FFE9C8" stop-opacity="0"></stop></radialGradient>
+<filter id="ujSoft" x="-10%" y="-200%" width="120%" height="500%"><feGaussianBlur stdDeviation="4"></feGaussianBlur></filter>
+<filter id="ujGrain" x="0" y="0" width="1" height="1"><feTurbulence type="fractalNoise" baseFrequency="1.1 .45" numOctaves="3" seed="7"></feTurbulence><feColorMatrix type="matrix" values="0 0 0 0 .08  0 0 0 0 .04  0 0 0 0 .02  1.5 0 0 0 -.62"></feColorMatrix></filter>
+<filter id="ujCrease" x="0" y="0" width="1" height="1"><feTurbulence type="fractalNoise" baseFrequency=".05 .7" numOctaves="2" seed="3"></feTurbulence><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 .92  0 0 0 0 .8  1.6 0 0 0 -1.02"></feColorMatrix></filter>
+<clipPath id="ujSpinec"><path d="M605 386 C596 405.8 596 442.2 605 462 L992 462 L992 386Z"></path></clipPath>
+<clipPath id="ujSpineb"><path d="M619 313 C610 332.2 610 367.8 619 387 L992 387 L992 313Z"></path></clipPath>
+<clipPath id="ujSpinea"><path d="M633 246 C624 263.7 624 296.3 633 314 L992 314 L992 246Z"></path></clipPath>
 <linearGradient id="ujVelvet" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9A1F33"></stop><stop offset=".5" stop-color="#741226"></stop><stop offset="1" stop-color="#480812"></stop></linearGradient>
 <linearGradient id="ujInk" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3A2A24"></stop><stop offset=".35" stop-color="#1B1210"></stop><stop offset="1" stop-color="#0E0907"></stop></linearGradient>
 </defs>
@@ -82,23 +96,113 @@
 <g class="uj-p4" transform="translate(444 250)"><g class="uj-petal"><ellipse rx="5" ry="2.6"></ellipse></g></g>
 </g>
 
-<g>
-<rect x="612" y="244" width="360" height="66" rx="9" fill="url(#ujLeather1)"></rect>
-<rect x="612" y="250" width="16" height="54" rx="4" fill="#F0DEBB"></rect>
-<g stroke="#D3A65B" stroke-width="2.2"><line x1="652" y1="244" x2="652" y2="310"></line><line x1="660" y1="244" x2="660" y2="310"></line><line x1="868" y1="244" x2="868" y2="310"></line><line x1="876" y1="244" x2="876" y2="310"></line></g>
-<rect x="690" y="256" width="150" height="42" rx="5" fill="none" stroke="#C99A52" stroke-width="1.6"></rect>
-<g transform="translate(765 277)" fill="#D3A65B"><path d="M0 -16 Q6 -6 0 0 Q-6 -6 0 -16Z"></path><path d="M0 16 Q6 6 0 0 Q-6 6 0 16Z"></path><path d="M-22 0 Q-8 -6 0 0 Q-8 6 -22 0Z"></path><path d="M22 0 Q8 -6 0 0 Q8 6 22 0Z"></path><circle r="4" fill="#F2CE85"></circle></g>
-<g fill="#C99A52"><circle cx="702" cy="277" r="3"></circle><circle cx="828" cy="277" r="3"></circle><path d="M724 270 Q732 277 724 284" fill="none" stroke="#C99A52" stroke-width="1.5"></path><path d="M806 270 Q798 277 806 284" fill="none" stroke="#C99A52" stroke-width="1.5"></path></g>
-<rect x="596" y="312" width="380" height="72" rx="9" fill="url(#ujLeather2)"></rect>
-<rect x="596" y="318" width="16" height="60" rx="4" fill="#F2E2C2"></rect>
-<g stroke="#D3A65B" stroke-width="2.2"><line x1="640" y1="312" x2="640" y2="384"></line><line x1="648" y1="312" x2="648" y2="384"></line><line x1="880" y1="312" x2="880" y2="384"></line><line x1="888" y1="312" x2="888" y2="384"></line></g>
-<g transform="translate(764 348)" fill="none" stroke="#D3A65B" stroke-width="1.8"><path d="M0 -24 L26 0 L0 24 L-26 0Z"></path><path d="M0 -14 L15 0 L0 14 L-15 0Z"></path><circle r="4" fill="#D3A65B"></circle></g>
-<g fill="none" stroke="#C99A52" stroke-width="1.5"><path d="M672 334 Q690 348 672 362"></path><path d="M690 330 Q714 348 690 366"></path><path d="M856 334 Q838 348 856 362"></path><path d="M838 330 Q814 348 838 366"></path></g>
-<rect x="584" y="386" width="392" height="76" rx="9" fill="url(#ujLeather1)"></rect>
-<rect x="584" y="392" width="16" height="64" rx="4" fill="#EEDCB8"></rect>
-<g stroke="#D3A65B" stroke-width="2.2"><line x1="630" y1="386" x2="630" y2="462"></line><line x1="638" y1="386" x2="638" y2="462"></line><line x1="890" y1="386" x2="890" y2="462"></line></g>
-<rect x="666" y="398" width="196" height="52" rx="6" fill="none" stroke="#C99A52" stroke-width="1.6"></rect>
-<g transform="translate(764 424)" fill="#D3A65B"><circle r="12" fill="none" stroke="#D3A65B" stroke-width="1.8"></circle><path d="M0 -10 Q4 -4 0 0 Q-4 -4 0 -10Z"></path><path d="M0 10 Q4 4 0 0 Q-4 4 0 10Z"></path><path d="M-10 0 Q-4 -4 0 0 Q-4 4 -10 0Z"></path><path d="M10 0 Q4 -4 0 0 Q4 4 10 0Z"></path><circle cx="-36" cy="0" r="3"></circle><circle cx="36" cy="0" r="3"></circle><circle cx="-62" cy="0" r="2"></circle><circle cx="62" cy="0" r="2"></circle></g>
+<g class="uj-books">
+<ellipse cx="790" cy="463" rx="230" ry="6" fill="#2A1408" opacity=".55" filter="url(#ujSoft)"></ellipse>
+<rect x="584" y="386" width="26" height="76" rx="6" fill="#1E110A"></rect>
+<rect x="586" y="391" width="22" height="66" rx="2" fill="url(#ujPagesCream)"></rect>
+<rect x="586" y="391" width="22" height="66" fill="url(#ujLeaves)"></rect>
+<rect x="586" y="391" width="3" height="66" fill="#000000" opacity=".25"></rect>
+<path d="M603 392 C595 408.8 595 439.2 603 456" fill="none" stroke="#8E1F2C" stroke-width="3.2" stroke-dasharray="1.6 1.6"></path>
+<path d="M603 392 C595 408.8 595 439.2 603 456" fill="none" stroke="#E2B866" stroke-width="3.2" stroke-dasharray="1.6 1.6" stroke-dashoffset="1.6"></path>
+<path d="M605 386 C596 405.8 596 442.2 605 462 L992 462 L992 386Z" fill="url(#ujHidec)"></path>
+<g clip-path="url(#ujSpinec)"><rect x="584" y="386" width="408" height="76" filter="url(#ujGrain)" opacity=".7"></rect><rect x="584" y="386" width="408" height="76" filter="url(#ujCrease)" opacity=".35"></rect></g>
+<path d="M600 392 H992" stroke="#000000" stroke-width="1.6" opacity=".45"></path>
+<path d="M600 393.4 H992" stroke="#FFE2BC" stroke-width=".8" opacity=".18"></path>
+<path d="M600 456 H992" stroke="#000000" stroke-width="1.6" opacity=".45"></path>
+<path d="M600 454.6 H992" stroke="#FFE2BC" stroke-width=".8" opacity=".18"></path>
+<rect x="629.5" y="386" width="9" height="76" fill="url(#ujHidec)"></rect>
+<rect x="629.5" y="386" width="9" height="76" fill="url(#ujBand)"></rect>
+<rect x="625" y="387" width="1.6" height="74" fill="url(#ujGilt)"></rect>
+<rect x="641.4" y="387" width="1.6" height="74" fill="url(#ujGilt)"></rect>
+<rect x="897.5" y="386" width="9" height="76" fill="url(#ujHidec)"></rect>
+<rect x="897.5" y="386" width="9" height="76" fill="url(#ujBand)"></rect>
+<rect x="893" y="387" width="1.6" height="74" fill="url(#ujGilt)"></rect>
+<rect x="909.4" y="387" width="1.6" height="74" fill="url(#ujGilt)"></rect>
+<rect x="648" y="397" width="240" height="1.1" fill="url(#ujGilt)" opacity=".85"></rect>
+<rect x="648" y="450" width="240" height="1.1" fill="url(#ujGilt)" opacity=".85"></rect>
+<rect x="684.0" y="400.0" width="176" height="48" rx="2.5" fill="#000000" opacity=".35"></rect>
+<rect x="684.0" y="401.0" width="176" height="46" rx="2.5" fill="#6A1A22"></rect>
+<rect x="684.0" y="401.0" width="176" height="46" rx="2.5" fill="url(#ujBand)" opacity=".25"></rect>
+<rect x="687.0" y="404.0" width="170" height="40" rx="1.5" fill="none" stroke="url(#ujGilt)" stroke-width="1"></rect>
+<text x="772" y="433.6" text-anchor="middle" font-size="28.5" fill="#000000" opacity=".55" style="font-family: var(--font-display)">निबंध</text>
+<text x="772" y="434.3" text-anchor="middle" font-size="28.5" fill="url(#ujGilt)" style="font-family: var(--font-display)">निबंध</text>
+<g transform="translate(660.0 424.0) scale(1.0857142857142856)" fill="url(#ujGilt)"><path d="M0 -7 Q2.6 -2.6 0 0 Q-2.6 -2.6 0 -7Z"></path><path d="M0 7 Q2.6 2.6 0 0 Q-2.6 2.6 0 7Z"></path><path d="M-9 0 Q-3 -2.4 0 0 Q-3 2.4 -9 0Z"></path><path d="M9 0 Q3 -2.4 0 0 Q3 2.4 9 0Z"></path><circle r="1.6" fill="#FFE7A8"></circle></g>
+<g transform="translate(884.0 424.0) scale(1.0857142857142856)" fill="url(#ujGilt)"><path d="M0 -7 Q2.6 -2.6 0 0 Q-2.6 -2.6 0 -7Z"></path><path d="M0 7 Q2.6 2.6 0 0 Q-2.6 2.6 0 7Z"></path><path d="M-9 0 Q-3 -2.4 0 0 Q-3 2.4 -9 0Z"></path><path d="M9 0 Q3 -2.4 0 0 Q3 2.4 9 0Z"></path><circle r="1.6" fill="#FFE7A8"></circle></g>
+<ellipse cx="618" cy="408.8" rx="26" ry="19.8" fill="url(#ujRub)"></ellipse>
+<ellipse cx="768.0" cy="405.0" rx="120.0" ry="9.1" fill="url(#ujRub)" opacity=".7"></ellipse>
+<path d="M606 386.8 H992" stroke="#FFE2BC" stroke-width="1" opacity=".22"></path>
+<rect x="604" y="386" width="394" height="10" fill="url(#ujContact)"></rect>
+<rect x="598" y="313" width="26" height="74" rx="6" fill="#3A1F0E"></rect>
+<rect x="600" y="318" width="22" height="64" rx="2" fill="url(#ujPagesCream)"></rect>
+<rect x="600" y="318" width="22" height="64" fill="url(#ujLeaves)"></rect>
+<rect x="600" y="318" width="3" height="64" fill="#000000" opacity=".25"></rect>
+<path d="M617 319 C609 335.2 609 364.8 617 381" fill="none" stroke="#8E1F2C" stroke-width="3.2" stroke-dasharray="1.6 1.6"></path>
+<path d="M617 319 C609 335.2 609 364.8 617 381" fill="none" stroke="#E2B866" stroke-width="3.2" stroke-dasharray="1.6 1.6" stroke-dashoffset="1.6"></path>
+<path d="M619 313 C610 332.2 610 367.8 619 387 L992 387 L992 313Z" fill="url(#ujHideb)"></path>
+<g clip-path="url(#ujSpineb)"><rect x="598" y="313" width="394" height="74" filter="url(#ujGrain)" opacity=".7"></rect><rect x="598" y="313" width="394" height="74" filter="url(#ujCrease)" opacity=".35"></rect></g>
+<path d="M614 319 H992" stroke="#000000" stroke-width="1.6" opacity=".45"></path>
+<path d="M614 320.4 H992" stroke="#FFE2BC" stroke-width=".8" opacity=".18"></path>
+<path d="M614 381 H992" stroke="#000000" stroke-width="1.6" opacity=".45"></path>
+<path d="M614 379.6 H992" stroke="#FFE2BC" stroke-width=".8" opacity=".18"></path>
+<rect x="641.5" y="313" width="9" height="74" fill="url(#ujHideb)"></rect>
+<rect x="641.5" y="313" width="9" height="74" fill="url(#ujBand)"></rect>
+<rect x="637" y="314" width="1.6" height="72" fill="url(#ujGilt)"></rect>
+<rect x="653.4" y="314" width="1.6" height="72" fill="url(#ujGilt)"></rect>
+<rect x="883.5" y="313" width="9" height="74" fill="url(#ujHideb)"></rect>
+<rect x="883.5" y="313" width="9" height="74" fill="url(#ujBand)"></rect>
+<rect x="879" y="314" width="1.6" height="72" fill="url(#ujGilt)"></rect>
+<rect x="895.4" y="314" width="1.6" height="72" fill="url(#ujGilt)"></rect>
+<rect x="660" y="324" width="214" height="1.1" fill="url(#ujGilt)" opacity=".85"></rect>
+<rect x="660" y="375" width="214" height="1.1" fill="url(#ujGilt)" opacity=".85"></rect>
+<rect x="690.0" y="327.0" width="160" height="46" rx="2.5" fill="#000000" opacity=".35"></rect>
+<rect x="690.0" y="328.0" width="160" height="44" rx="2.5" fill="#1C1210"></rect>
+<rect x="690.0" y="328.0" width="160" height="44" rx="2.5" fill="url(#ujBand)" opacity=".25"></rect>
+<rect x="693.0" y="331.0" width="154" height="38" rx="1.5" fill="none" stroke="url(#ujGilt)" stroke-width="1"></rect>
+<text x="770" y="359.1" text-anchor="middle" font-size="27.3" fill="#000000" opacity=".55" style="font-family: var(--font-display)">कथा</text>
+<text x="770" y="359.8" text-anchor="middle" font-size="27.3" fill="url(#ujGilt)" style="font-family: var(--font-display)">कथा</text>
+<g transform="translate(666.0 350.0) scale(1.0571428571428572)" fill="url(#ujGilt)"><path d="M0 -7 Q2.6 -2.6 0 0 Q-2.6 -2.6 0 -7Z"></path><path d="M0 7 Q2.6 2.6 0 0 Q-2.6 2.6 0 7Z"></path><path d="M-9 0 Q-3 -2.4 0 0 Q-3 2.4 -9 0Z"></path><path d="M9 0 Q3 -2.4 0 0 Q3 2.4 9 0Z"></path><circle r="1.6" fill="#FFE7A8"></circle></g>
+<g transform="translate(874.0 350.0) scale(1.0571428571428572)" fill="url(#ujGilt)"><path d="M0 -7 Q2.6 -2.6 0 0 Q-2.6 -2.6 0 -7Z"></path><path d="M0 7 Q2.6 2.6 0 0 Q-2.6 2.6 0 7Z"></path><path d="M-9 0 Q-3 -2.4 0 0 Q-3 2.4 -9 0Z"></path><path d="M9 0 Q3 -2.4 0 0 Q3 2.4 9 0Z"></path><circle r="1.6" fill="#FFE7A8"></circle></g>
+<ellipse cx="632" cy="335.2" rx="26" ry="19.2" fill="url(#ujRub)"></ellipse>
+<ellipse cx="767.0" cy="331.5" rx="107.0" ry="8.9" fill="url(#ujRub)" opacity=".7"></ellipse>
+<path d="M620 313.8 H992" stroke="#FFE2BC" stroke-width="1" opacity=".22"></path>
+<rect x="618" y="313" width="380" height="10" fill="url(#ujContact)"></rect>
+<g transform="rotate(-0.9 768 280.0)">
+<rect x="612" y="246" width="26" height="68" rx="6" fill="#33090D"></rect>
+<rect x="614" y="251" width="22" height="58" rx="2" fill="url(#ujPagesGilt)"></rect>
+<rect x="614" y="251" width="22" height="58" fill="url(#ujLeaves)"></rect>
+<rect x="614" y="251" width="3" height="58" fill="#000000" opacity=".25"></rect>
+<path d="M631 252 C623 266.4 623 293.6 631 308" fill="none" stroke="#8E1F2C" stroke-width="3.2" stroke-dasharray="1.6 1.6"></path>
+<path d="M631 252 C623 266.4 623 293.6 631 308" fill="none" stroke="#E2B866" stroke-width="3.2" stroke-dasharray="1.6 1.6" stroke-dashoffset="1.6"></path>
+<path d="M633 246 C624 263.7 624 296.3 633 314 L992 314 L992 246Z" fill="url(#ujHidea)"></path>
+<g clip-path="url(#ujSpinea)"><rect x="612" y="246" width="380" height="68" filter="url(#ujGrain)" opacity=".7"></rect><rect x="612" y="246" width="380" height="68" filter="url(#ujCrease)" opacity=".35"></rect></g>
+<path d="M628 252 H992" stroke="#000000" stroke-width="1.6" opacity=".45"></path>
+<path d="M628 253.4 H992" stroke="#FFE2BC" stroke-width=".8" opacity=".18"></path>
+<path d="M628 308 H992" stroke="#000000" stroke-width="1.6" opacity=".45"></path>
+<path d="M628 306.6 H992" stroke="#FFE2BC" stroke-width=".8" opacity=".18"></path>
+<rect x="653.5" y="246" width="9" height="68" fill="url(#ujHidea)"></rect>
+<rect x="653.5" y="246" width="9" height="68" fill="url(#ujBand)"></rect>
+<rect x="649" y="247" width="1.6" height="66" fill="url(#ujGilt)"></rect>
+<rect x="665.4" y="247" width="1.6" height="66" fill="url(#ujGilt)"></rect>
+<rect x="869.5" y="246" width="9" height="68" fill="url(#ujHidea)"></rect>
+<rect x="869.5" y="246" width="9" height="68" fill="url(#ujBand)"></rect>
+<rect x="865" y="247" width="1.6" height="66" fill="url(#ujGilt)"></rect>
+<rect x="881.4" y="247" width="1.6" height="66" fill="url(#ujGilt)"></rect>
+<rect x="672" y="257" width="188" height="1.1" fill="url(#ujGilt)" opacity=".85"></rect>
+<rect x="672" y="302" width="188" height="1.1" fill="url(#ujGilt)" opacity=".85"></rect>
+<rect x="693.0" y="260.0" width="150" height="40" rx="2.5" fill="#000000" opacity=".35"></rect>
+<rect x="693.0" y="261.0" width="150" height="38" rx="2.5" fill="#1C1210"></rect>
+<rect x="693.0" y="261.0" width="150" height="38" rx="2.5" fill="url(#ujBand)" opacity=".25"></rect>
+<rect x="696.0" y="264.0" width="144" height="32" rx="1.5" fill="none" stroke="url(#ujGilt)" stroke-width="1"></rect>
+<text x="768" y="287.8" text-anchor="middle" font-size="23.6" fill="#000000" opacity=".55" style="font-family: var(--font-display)">काव्य</text>
+<text x="768" y="288.5" text-anchor="middle" font-size="23.6" fill="url(#ujGilt)" style="font-family: var(--font-display)">काव्य</text>
+<g transform="translate(669.0 280.0) scale(0.9714285714285714)" fill="url(#ujGilt)"><path d="M0 -7 Q2.6 -2.6 0 0 Q-2.6 -2.6 0 -7Z"></path><path d="M0 7 Q2.6 2.6 0 0 Q-2.6 2.6 0 7Z"></path><path d="M-9 0 Q-3 -2.4 0 0 Q-3 2.4 -9 0Z"></path><path d="M9 0 Q3 -2.4 0 0 Q3 2.4 9 0Z"></path><circle r="1.6" fill="#FFE7A8"></circle></g>
+<g transform="translate(867.0 280.0) scale(0.9714285714285714)" fill="url(#ujGilt)"><path d="M0 -7 Q2.6 -2.6 0 0 Q-2.6 -2.6 0 -7Z"></path><path d="M0 7 Q2.6 2.6 0 0 Q-2.6 2.6 0 7Z"></path><path d="M-9 0 Q-3 -2.4 0 0 Q-3 2.4 -9 0Z"></path><path d="M9 0 Q3 -2.4 0 0 Q3 2.4 9 0Z"></path><circle r="1.6" fill="#FFE7A8"></circle></g>
+<ellipse cx="646" cy="266.4" rx="26" ry="17.7" fill="url(#ujRub)"></ellipse>
+<ellipse cx="766.0" cy="263.0" rx="94.0" ry="8.2" fill="url(#ujRub)" opacity=".7"></ellipse>
+<path d="M634 246.8 H992" stroke="#FFE2BC" stroke-width="1" opacity=".22"></path>
+</g>
+<path d="M626 308 C622 330 630 352 620 378 C614 394 620 414 616 432 L622 426 L627 435 C630 414 626 396 630 380 C640 354 632 330 633 308Z" fill="#9E1F33"></path>
+<path d="M628 310 C626 334 633 354 624 378 C619 394 623 412 620 428" fill="none" stroke="#E8798A" stroke-width="1" opacity=".55"></path>
 </g>
 
 <path d="M744 0 C780 56 772 132 820 192 C850 228 910 244 960 250 V0Z" fill="url(#ujVelvet)"></path>
