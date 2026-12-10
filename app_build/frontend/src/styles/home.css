@@ -175,25 +175,12 @@
 .hero-ctas { display: flex; flex-wrap: wrap; justify-content: center; gap: 1.25rem; margin-top: 1.25rem; }
 
 /* the live quill layer (static layers are public/art/hero-back.svg and hero-front.svg) */
-.q-f1 { stop-color: var(--art-feather-1); }
-.q-f2 { stop-color: var(--art-feather-2); }
-.q-f3 { stop-color: var(--art-feather-3); }
-.q-f4 { stop-color: var(--art-feather-4); }
-.q-vane { fill: url(#qFeather); stroke: var(--art-feather-edge); stroke-width: 1; }
-.q-rachis { fill: none; stroke: var(--art-rachis); stroke-width: 2.6; }
-.q-barbs { fill: none; stroke: var(--art-barb); stroke-width: 1; opacity: 0.7; }
-.q-notch { stroke: var(--color-linen); stroke-width: 3; }
-.q-nib { stroke: var(--art-nib); stroke-width: 2.6; stroke-linecap: round; }
 .q-sheen { fill: none; stroke: var(--art-sheen); stroke-width: 4; stroke-linecap: round; }
 .q-reveal { fill: none; stroke: white; stroke-width: 9; }
 .q-reveal path { stroke-dasharray: 1 2; stroke-dashoffset: 0; }
 .q-ink { fill: none; stroke: var(--art-ink); stroke-width: 1.5; stroke-linecap: round; opacity: 0.8; stroke-dasharray: 16 4 9 4 22 5 12 4; }
 .q-spark { fill: var(--color-saffron-warm); }
 .q-shadow { fill: none; stroke: var(--art-shadow); stroke-width: 10; stroke-linecap: round; }
-.q-pot { fill: var(--art-pot); }
-.q-pot-lip { fill: var(--art-pot-lip); }
-.q-pot-bands { fill: none; stroke: var(--color-gold-soft); stroke-width: 1.6; }
-.q-pot-gem { fill: var(--art-pot-gold); }
 .q-ripple { fill: none; stroke: var(--color-gold-pale); stroke-width: 1.6; }
 .q-hint { fill: none; stroke: var(--art-glint); stroke-width: 2.2; opacity: 0; transition: opacity 0.2s; }
 

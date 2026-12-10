@@ -57,20 +57,9 @@
   --color-err-ink: #8c1d18;
 
   /* hero artwork: the interactive quill layer (the static layers live in public/art) */
-  --art-feather-1: #8a6238;
-  --art-feather-2: #c79a62;
-  --art-feather-3: #e8cfa2;
-  --art-feather-4: #fbf1dc;
-  --art-feather-edge: #b88e58;
-  --art-rachis: #6e4f30;
-  --art-barb: #b08455;
-  --art-nib: #1c120b;
   --art-sheen: #fff6da;
   --art-ink: #6a4a2e;
   --art-shadow: #3a2412;
-  --art-pot: #1e1513;
-  --art-pot-lip: #3a2a22;
-  --art-pot-gold: #d3a65b;
   --art-glint: #f3d08a;
 
   /* roles */
