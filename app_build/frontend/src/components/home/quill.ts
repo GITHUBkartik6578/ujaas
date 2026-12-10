@@ -14,6 +14,9 @@ type Sample = Pt & { d: number };
 
 export const NIB: Pt = { x: 547, y: 384 };
 export const REST: Pose = { x: 400, y: 446, r: 3 };
+/** The feather is drawn with its tip at 762 18, then scaled down about the nib by this much. */
+export const QUILL_SCALE = 0.65;
+export const QUILL_SCALE_ABOUT_NIB = `translate(${NIB.x} ${NIB.y}) scale(${QUILL_SCALE}) translate(${-NIB.x} ${-NIB.y})`;
 /** Quadratic handwriting lines on the right-hand page: x0 y0 cx cy x1 y1. */
 export const LINES: ReadonlyArray<readonly [number, number, number, number, number, number]> = [
   [254, 392, 340, 360, 428, 370], [254, 403, 341, 371, 430, 381], [254, 414, 342, 382, 432, 392],
@@ -316,7 +319,7 @@ export const overPot = (p: Pt) => p.x >= 455 && p.x <= 612 && p.y >= 296 && p.y 
 
 /** Hit test along the shaft while the quill stands in the pot. */
 export function nearDockedQuill(p: Pt) {
-  const ax = NIB.x, ay = NIB.y, vx = 762 - ax, vy = 18 - ay;
+  const ax = NIB.x, ay = NIB.y, vx = (762 - ax) * QUILL_SCALE, vy = (18 - ay) * QUILL_SCALE;
   const k = Math.max(0, Math.min(1, ((p.x - ax) * vx + (p.y - ay) * vy) / (vx * vx + vy * vy)));
   return Math.hypot(p.x - (ax + vx * k), p.y - (ay + vy * k)) < 28;
 }
