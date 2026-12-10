@@ -1,5 +1,7 @@
 import Link from 'next/link';
 import type { AuthorCard, IssueCard } from '@/lib/api';
+import { AuthorFace } from './AuthorFace';
+import { dev } from './page/Blocks';
 import { Picture } from './parts';
 import { DESIGN_REVIEW, isBuilt } from '@/lib/routes';
 import { getSubmissionConfig } from '@/lib/submission';
@@ -100,13 +102,12 @@ export function AuthorsRow({ authors }: { authors: AuthorCard[] }) {
           {authors.map((a) => (
             <li key={a.slug}>
               <Link className="writer" href={`/rachnakar/${a.slug}`}>
-                {a.photo ? (
-                  <span className="writer-photo"><Picture cover={a.photo} sizes="116px" /></span>
-                ) : (
-                  <span className="writer-initial" aria-hidden="true">{[...a.name][0]}</span>
-                )}
+                <AuthorFace a={a} sizes="116px" photoClass="writer-photo" initialClass="writer-initial" />
                 <span className="writer-name">{a.name}</span>
-                <span className="writer-count">{a.works_count ?? 0} रचनाएँ</span>
+                <span className="writer-rule" aria-hidden="true" />
+                {a.bio && <span className="writer-bio">{a.bio}</span>}
+                <span className="writer-count">{dev(a.works_count ?? 0)} {a.works_count === 1 ? 'रचना' : 'रचनाएँ'}</span>
+                <span className="writer-more">परिचय पढ़ें <span aria-hidden="true">→</span></span>
               </Link>
             </li>
           ))}
