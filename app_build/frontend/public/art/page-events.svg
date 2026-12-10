@@ -91,7 +91,7 @@
 </g>
 <path d="M0 378 Q480 358 960 370 V600 H0Z" fill="url(#evFloor)"></path>
 
-<circle class="ev-glow" cx="800" cy="262" r="190" fill="url(#evLamp)"></circle>
+<circle class="ev-glow" cx="856" cy="262" r="190" fill="url(#evLamp)"></circle>
 
 <g transform="translate(250 530)">
 <ellipse rx="120" ry="34" fill="#F6E3D6" opacity=".9"></ellipse>
@@ -214,7 +214,7 @@
 <ellipse cx="626.1" cy="347.8" rx="22.7" ry="1.8" fill="url(#evBRub)" opacity=".7"></ellipse>
 <path d="M594.7 344.2 H658.3" stroke="#FFE2BC" stroke-width="0.6" opacity=".22"></path>
 
-<g>
+<g transform="translate(56 0)">
 <ellipse cx="800" cy="476" rx="62" ry="10" fill="#3A2412" opacity=".25"></ellipse>
 <path d="M748 472 Q800 490 852 472 L838 450 Q800 462 762 450Z" fill="url(#evBrass)"></path>
 <ellipse cx="800" cy="450" rx="38" ry="6" fill="#E2AE4A"></ellipse>
