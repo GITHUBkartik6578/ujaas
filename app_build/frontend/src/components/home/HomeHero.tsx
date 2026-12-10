@@ -13,6 +13,8 @@ export function HomeHero({ submitOpen }: { submitOpen: boolean }) {
       <HeroArtwork
         back={<ArtSvg file="hero-back.svg" scope="hb" className="hero-layer" slice />}
         front={<ArtSvg file="hero-front.svg" scope="hf" className="hero-layer" slice />}
+        feather={<ArtSvg file="hero-quill.svg" scope="hq" />}
+        neck={<ArtSvg file="hero-inkneck.svg" scope="hn" />}
       />
       <ArtSvg file="leaves-top.svg" scope="lt" className="hero-leaves uj-leaves uj-leaves-top" />
       <ArtSvg file="leaves-low.svg" scope="ll" className="hero-leaves hero-leaves-low uj-leaves uj-leaves-low" />

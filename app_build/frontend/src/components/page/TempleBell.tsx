@@ -13,7 +13,7 @@ const SWING: Keyframe[] = [0, 18, -14, 11, -8, 5, -3, 1.5, 0].map((deg) => ({ tr
 function strike(ctx: AudioContext) {
   const now = ctx.currentTime;
   const master = ctx.createGain();
-  master.gain.value = 0.4;
+  master.gain.value = 0.7;
   master.connect(ctx.destination);
   for (const [ratio, level, decay] of PARTIALS) {
     const osc = ctx.createOscillator();
