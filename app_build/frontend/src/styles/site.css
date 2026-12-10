@@ -363,15 +363,45 @@ select.pg-in {
 @media (max-width: 760px) { .wp-about { grid-template-columns: minmax(0, 1fr); } }
 
 /* ---------- संग्रह ---------- */
+/* A collection drawn as a real hardcover: a cloth-bound front board, a rounded leather spine with raised gilt bands,
+   the page block showing along the fore-edge and tail, the back board just beyond it, and a gold-stamped leather plate. */
 .sg-book {
-  position: relative; height: 100%; display: flex; flex-direction: column; gap: 0.9rem; padding: 1.4rem 1.4rem 1.4rem 2.6rem; border-radius: 6px 18px 18px 6px;
-  background: var(--color-card); border: 1px solid color-mix(in srgb, var(--color-gold) 50%, transparent); text-decoration: none; color: var(--color-ink-warm);
-  box-shadow: 10px 12px 0 -4px var(--color-linen), 0 24px 36px -28px color-mix(in srgb, var(--color-wine-dark) 70%, transparent); transition: transform 0.3s, box-shadow 0.3s;
+  --sg-grain: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='g'><feTurbulence type='fractalNoise' baseFrequency='.85 .4' numOctaves='3' seed='7'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  .9 0 0 0 -.38'/></filter><rect width='100%' height='100%' filter='url(%23g)'/></svg>");
+  --sg-pages:
+    2px 2px 0 -1px var(--color-sheet), 3px 3px 0 -1px var(--color-field-line),
+    5px 5px 0 -2px var(--color-sheet), 6px 6px 0 -2px var(--color-field-line),
+    8px 8px 0 -3px var(--color-sheet), 9px 9px 0 -3px var(--color-field-line),
+    12px 12px 0 -3px var(--color-wine-dark);
+  position: relative; height: 100%; display: flex; flex-direction: column; gap: 0.9rem; padding: 1.4rem 1.6rem 1.4rem 3rem; border-radius: 4px 10px 10px 4px;
+  background:
+    repeating-linear-gradient(45deg, color-mix(in srgb, var(--color-gold) 7%, transparent) 0 1px, transparent 1px 4px),
+    repeating-linear-gradient(-45deg, color-mix(in srgb, var(--color-gold) 7%, transparent) 0 1px, transparent 1px 4px),
+    radial-gradient(130% 100% at 35% 15%, var(--color-card), var(--color-sheet-deep));
+  border: 1px solid color-mix(in srgb, var(--color-gold) 55%, transparent); text-decoration: none; color: var(--color-ink-warm);
+  box-shadow: var(--sg-pages), 0 26px 36px -24px color-mix(in srgb, var(--color-wine-dark) 75%, transparent); transition: transform 0.3s, box-shadow 0.3s;
 }
-a.sg-book:hover { transform: translateY(-4px) rotate(-0.6deg); box-shadow: 12px 14px 0 -4px var(--color-linen), 0 30px 40px -28px color-mix(in srgb, var(--color-wine-dark) 80%, transparent); }
-.sg-spine { position: absolute; left: 0; top: 0; bottom: 0; width: 22px; border-radius: 6px 0 0 6px; background: linear-gradient(90deg, var(--color-wine-dark), var(--color-wine)); box-shadow: inset -2px 0 0 var(--color-gold-soft); }
-.sg-cover { display: flex; flex-direction: column; gap: 0.35rem; padding: 1.4rem 1.2rem; border-radius: 10px; background: linear-gradient(160deg, var(--color-wine), var(--color-wine-dark)); outline: 1.5px solid var(--color-saffron-warm); outline-offset: -7px; text-align: center; }
-.sg-title { font-family: var(--font-display); font-size: 1.6rem; line-height: 1.35; color: var(--color-gold-light); }
+a.sg-book:hover { transform: translateY(-4px) rotate(-0.6deg); box-shadow: var(--sg-pages), 0 34px 42px -24px color-mix(in srgb, var(--color-wine-dark) 85%, transparent); }
+.sg-spine {
+  position: absolute; left: -1px; top: -1px; bottom: -1px; width: 28px; border-radius: 5px 0 0 5px;
+  background:
+    linear-gradient(90deg, color-mix(in srgb, black 50%, transparent), transparent 30%, color-mix(in srgb, white 18%, transparent) 48%, transparent 66%, color-mix(in srgb, black 45%, transparent)),
+    var(--sg-grain), linear-gradient(180deg, var(--color-wine), var(--color-wine-dark));
+  box-shadow: inset -2px 0 0 color-mix(in srgb, black 35%, transparent), 1px 0 0 color-mix(in srgb, var(--color-gold-soft) 70%, transparent);
+}
+.sg-spine::before, .sg-spine::after {
+  content: ''; position: absolute; left: 0; right: 2px; top: 12%; height: 30px;
+  background:
+    linear-gradient(180deg, var(--color-gold-soft) 0 1.5px, transparent 1.5px 4px, color-mix(in srgb, white 16%, transparent) 4px 6px, color-mix(in srgb, black 35%, transparent) 6px 10px, var(--color-gold-soft) 10px 11.5px, transparent 11.5px),
+    linear-gradient(180deg, transparent 18px, var(--color-gold-soft) 18px 19.5px, transparent 19.5px 22px, color-mix(in srgb, white 16%, transparent) 22px 24px, color-mix(in srgb, black 35%, transparent) 24px 28px, var(--color-gold-soft) 28px 29.5px, transparent 29.5px);
+}
+.sg-spine::after { top: auto; bottom: 10%; }
+.sg-cover {
+  display: flex; flex-direction: column; gap: 0.35rem; padding: 1.4rem 1.2rem; border-radius: 8px; text-align: center;
+  background: radial-gradient(130% 100% at 25% 10%, color-mix(in srgb, white 14%, transparent), transparent 55%), var(--sg-grain), linear-gradient(160deg, var(--color-wine), var(--color-wine-dark));
+  outline: 1.5px solid var(--color-saffron-warm); outline-offset: -7px;
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, black 40%, transparent), inset 0 3px 10px color-mix(in srgb, black 35%, transparent), 0 1px 0 color-mix(in srgb, white 70%, transparent), 0 -1px 0 color-mix(in srgb, var(--color-gold) 30%, transparent);
+}
+.sg-title { font-family: var(--font-display); font-size: 1.6rem; line-height: 1.35; color: var(--color-gold-light); text-shadow: 0 -1px 0 color-mix(in srgb, black 60%, transparent), 0 1px 0 color-mix(in srgb, var(--color-gold-light) 25%, transparent); }
 .sg-count { font-size: 0.9rem; font-weight: 700; color: var(--color-gold-pale); }
 .sg-desc { font-size: 1rem; line-height: 1.75; color: var(--color-muted-warm); }
 .sg-open { margin-top: auto; font-weight: 700; color: var(--color-wine); }

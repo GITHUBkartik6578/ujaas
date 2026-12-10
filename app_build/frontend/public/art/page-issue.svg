@@ -13,6 +13,25 @@
 <linearGradient id="kiGold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F3CB6A"></stop><stop offset=".5" stop-color="#C99A52"></stop><stop offset="1" stop-color="#8A5E22"></stop></linearGradient>
 <radialGradient id="kiMari" cx=".4" cy=".4" r=".6"><stop offset="0" stop-color="#FFC24A"></stop><stop offset=".7" stop-color="#F28A1C"></stop><stop offset="1" stop-color="#C9600E"></stop></radialGradient>
 <radialGradient id="kiMari2" cx=".4" cy=".4" r=".6"><stop offset="0" stop-color="#FFE07A"></stop><stop offset=".7" stop-color="#F5B323"></stop><stop offset="1" stop-color="#C98A12"></stop></radialGradient>
+<linearGradient id="kiBGilt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8A6328"></stop><stop offset=".22" stop-color="#FFE7A8"></stop><stop offset=".45" stop-color="#D9AE5C"></stop><stop offset=".8" stop-color="#9C7232"></stop><stop offset="1" stop-color="#5E4219"></stop></linearGradient>
+<linearGradient id="kiBGiltH" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7A5522"></stop><stop offset=".28" stop-color="#FFE7A8"></stop><stop offset=".55" stop-color="#D9AE5C"></stop><stop offset="1" stop-color="#6A4A1C"></stop></linearGradient>
+<linearGradient id="kiBBand" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000000" stop-opacity=".45"></stop><stop offset=".35" stop-color="#FFFFFF" stop-opacity=".22"></stop><stop offset=".6" stop-color="#FFFFFF" stop-opacity=".06"></stop><stop offset="1" stop-color="#000000" stop-opacity=".5"></stop></linearGradient>
+<linearGradient id="kiBBandV" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE9C8" stop-opacity=".16"></stop><stop offset=".45" stop-color="#000000" stop-opacity="0"></stop><stop offset="1" stop-color="#000000" stop-opacity=".55"></stop></linearGradient>
+<linearGradient id="kiBCream" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#B89A6C"></stop><stop offset=".35" stop-color="#EBDDBE"></stop><stop offset="1" stop-color="#D9C39A"></stop></linearGradient>
+<linearGradient id="kiBGiltEdge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8A6328"></stop><stop offset=".4" stop-color="#F1CF83"></stop><stop offset="1" stop-color="#B98C42"></stop></linearGradient>
+<pattern id="kiBLeaves" width="4" height="2.2" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#5A3E1E" opacity=".28"></rect></pattern>
+<pattern id="kiBLeavesV" width="2.2" height="4" patternUnits="userSpaceOnUse"><rect width="1" height="4" fill="#5A3E1E" opacity=".28"></rect></pattern>
+<pattern id="kiBEdges" width="8" height="2.4" patternUnits="userSpaceOnUse"><rect width="8" height="2.4" fill="#E6D2AA"></rect><rect y="1.5" width="8" height=".9" fill="#B39466" opacity=".7"></rect></pattern>
+<linearGradient id="kiBContact" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000000" stop-opacity=".6"></stop><stop offset="1" stop-color="#000000" stop-opacity="0"></stop></linearGradient>
+<radialGradient id="kiBRub" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE9C8" stop-opacity=".22"></stop><stop offset="1" stop-color="#FFE9C8" stop-opacity="0"></stop></radialGradient>
+<linearGradient id="kiBGutL" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5A3A1E" stop-opacity=".16"></stop><stop offset=".14" stop-color="#5A3A1E" stop-opacity="0"></stop><stop offset=".6" stop-color="#FFFFFF" stop-opacity=".2"></stop><stop offset=".8" stop-color="#5A3A1E" stop-opacity="0"></stop><stop offset=".93" stop-color="#5A3A1E" stop-opacity=".2"></stop><stop offset="1" stop-color="#3A2412" stop-opacity=".42"></stop></linearGradient>
+<linearGradient id="kiBGutR" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#5A3A1E" stop-opacity=".16"></stop><stop offset=".14" stop-color="#5A3A1E" stop-opacity="0"></stop><stop offset=".6" stop-color="#FFFFFF" stop-opacity=".2"></stop><stop offset=".8" stop-color="#5A3A1E" stop-opacity="0"></stop><stop offset=".93" stop-color="#5A3A1E" stop-opacity=".2"></stop><stop offset="1" stop-color="#3A2412" stop-opacity=".42"></stop></linearGradient>
+<filter id="kiBSoft" x="-10%" y="-200%" width="120%" height="500%"><feGaussianBlur stdDeviation="4"></feGaussianBlur></filter>
+<filter id="kiBGrain" x="0" y="0" width="1" height="1"><feTurbulence type="fractalNoise" baseFrequency="1.1 .45" numOctaves="3" seed="7"></feTurbulence><feColorMatrix type="matrix" values="0 0 0 0 .08  0 0 0 0 .04  0 0 0 0 .02  1.5 0 0 0 -.62"></feColorMatrix></filter>
+<filter id="kiBGrainV" x="0" y="0" width="1" height="1"><feTurbulence type="fractalNoise" baseFrequency=".45 1.1" numOctaves="3" seed="5"></feTurbulence><feColorMatrix type="matrix" values="0 0 0 0 .08  0 0 0 0 .04  0 0 0 0 .02  1.5 0 0 0 -.62"></feColorMatrix></filter>
+<filter id="kiBCrease" x="0" y="0" width="1" height="1"><feTurbulence type="fractalNoise" baseFrequency=".05 .7" numOctaves="2" seed="3"></feTurbulence><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 .92  0 0 0 0 .8  1.6 0 0 0 -1.02"></feColorMatrix></filter>
+<filter id="kiBCreaseV" x="0" y="0" width="1" height="1"><feTurbulence type="fractalNoise" baseFrequency=".7 .05" numOctaves="2" seed="9"></feTurbulence><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 .92  0 0 0 0 .8  1.6 0 0 0 -1.02"></feColorMatrix></filter>
+<linearGradient id="kiBHideV6E1E22" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2A0B0D"></stop><stop offset=".1" stop-color="#56171B"></stop><stop offset=".27" stop-color="#975D60"></stop><stop offset=".48" stop-color="#6E1E22"></stop><stop offset=".82" stop-color="#441315"></stop><stop offset="1" stop-color="#230A0B"></stop></linearGradient>
 </defs>
 <rect width="960" height="600" fill="url(#kiSky)"></rect>
 <circle class="uj-sunglow" cx="380" cy="190" r="300" fill="url(#kiSkyGlow)"></circle>
@@ -39,9 +58,10 @@
 
 <!-- Open issue -->
 <ellipse cx="640" cy="500" rx="250" ry="12" fill="#5A3A1E" opacity=".16"></ellipse>
-<path d="M640 410 Q520 378 400 416 L378 496 Q510 468 638 504 Q766 464 880 478 L862 390 Q750 374 640 410Z" fill="#DCC49A"></path>
-<path d="M640 402 Q530 370 406 406 L384 488 Q510 460 638 496Z" fill="url(#kiPage)" stroke="#CDB48A" stroke-width="1"></path>
-<g class="ki-page"><path d="M640 402 Q750 364 856 380 L874 470 Q766 454 638 496Z" fill="url(#kiPage2)" stroke="#CDB48A" stroke-width="1"></path>
+<path d="M640 410 Q520 378 400 416 L378 496 Q510 468 638 504 Q766 464 880 478 L862 390 Q750 374 640 410Z" transform="translate(629 445) scale(1.020 1.02) translate(-629 -439)" fill="url(#kiBHideV6E1E22)" stroke="#260A0C" stroke-width="1"></path>
+<path d="M640 410 Q520 378 400 416 L378 496 Q510 468 638 504 Q766 464 880 478 L862 390 Q750 374 640 410Z" fill="url(#kiBEdges)"></path>
+<path d="M640 402 Q530 370 406 406 L384 488 Q510 460 638 496Z" fill="url(#kiPage)" stroke="#CDB48A" stroke-width="1"></path><path d="M640 402 Q530 370 406 406 L384 488 Q510 460 638 496Z" fill="url(#kiBGutL)"></path>
+<g class="ki-page"><path d="M640 402 Q750 364 856 380 L874 470 Q766 454 638 496Z" fill="url(#kiPage2)" stroke="#CDB48A" stroke-width="1"></path><path d="M640 402 Q750 364 856 380 L874 470 Q766 454 638 496Z" fill="url(#kiBGutR)"></path>
 <g class="ki-sun"><g fill="#E7A64D"><path d="M760 398 L763 408 L757 408Z"></path><path d="M744 404 L752 410 L748 413Z"></path><path d="M776 404 L768 410 L772 413Z"></path></g><path d="M744 424 A16 16 0 0 1 776 424Z" fill="#F2B04A"></path></g>
 <g fill="none" stroke="#6A4A2E" stroke-width="1.4" stroke-linecap="round" opacity=".6" stroke-dasharray="14 4 8 4 20 5">
 <path d="M690 440 Q770 418 846 424"></path><path d="M676 452 Q770 430 848 436"></path><path d="M664 464 Q770 442 850 448"></path><path d="M660 476 Q740 458 820 462"></path>

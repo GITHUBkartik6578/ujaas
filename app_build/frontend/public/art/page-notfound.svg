@@ -12,6 +12,25 @@
 <linearGradient id="knWood" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6E4325"></stop><stop offset=".5" stop-color="#8E5C33"></stop><stop offset="1" stop-color="#5E3820"></stop></linearGradient>
 <linearGradient id="knBoard" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9A6438"></stop><stop offset="1" stop-color="#7A4A28"></stop></linearGradient>
 <linearGradient id="knGold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F3CB6A"></stop><stop offset=".5" stop-color="#C99A52"></stop><stop offset="1" stop-color="#8A5E22"></stop></linearGradient>
+<linearGradient id="knBGilt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8A6328"></stop><stop offset=".22" stop-color="#FFE7A8"></stop><stop offset=".45" stop-color="#D9AE5C"></stop><stop offset=".8" stop-color="#9C7232"></stop><stop offset="1" stop-color="#5E4219"></stop></linearGradient>
+<linearGradient id="knBGiltH" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7A5522"></stop><stop offset=".28" stop-color="#FFE7A8"></stop><stop offset=".55" stop-color="#D9AE5C"></stop><stop offset="1" stop-color="#6A4A1C"></stop></linearGradient>
+<linearGradient id="knBBand" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000000" stop-opacity=".45"></stop><stop offset=".35" stop-color="#FFFFFF" stop-opacity=".22"></stop><stop offset=".6" stop-color="#FFFFFF" stop-opacity=".06"></stop><stop offset="1" stop-color="#000000" stop-opacity=".5"></stop></linearGradient>
+<linearGradient id="knBBandV" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE9C8" stop-opacity=".16"></stop><stop offset=".45" stop-color="#000000" stop-opacity="0"></stop><stop offset="1" stop-color="#000000" stop-opacity=".55"></stop></linearGradient>
+<linearGradient id="knBCream" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#B89A6C"></stop><stop offset=".35" stop-color="#EBDDBE"></stop><stop offset="1" stop-color="#D9C39A"></stop></linearGradient>
+<linearGradient id="knBGiltEdge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8A6328"></stop><stop offset=".4" stop-color="#F1CF83"></stop><stop offset="1" stop-color="#B98C42"></stop></linearGradient>
+<pattern id="knBLeaves" width="4" height="2.2" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#5A3E1E" opacity=".28"></rect></pattern>
+<pattern id="knBLeavesV" width="2.2" height="4" patternUnits="userSpaceOnUse"><rect width="1" height="4" fill="#5A3E1E" opacity=".28"></rect></pattern>
+<pattern id="knBEdges" width="8" height="2.4" patternUnits="userSpaceOnUse"><rect width="8" height="2.4" fill="#E6D2AA"></rect><rect y="1.5" width="8" height=".9" fill="#B39466" opacity=".7"></rect></pattern>
+<linearGradient id="knBContact" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000000" stop-opacity=".6"></stop><stop offset="1" stop-color="#000000" stop-opacity="0"></stop></linearGradient>
+<radialGradient id="knBRub" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE9C8" stop-opacity=".22"></stop><stop offset="1" stop-color="#FFE9C8" stop-opacity="0"></stop></radialGradient>
+<linearGradient id="knBGutL" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5A3A1E" stop-opacity=".16"></stop><stop offset=".14" stop-color="#5A3A1E" stop-opacity="0"></stop><stop offset=".6" stop-color="#FFFFFF" stop-opacity=".2"></stop><stop offset=".8" stop-color="#5A3A1E" stop-opacity="0"></stop><stop offset=".93" stop-color="#5A3A1E" stop-opacity=".2"></stop><stop offset="1" stop-color="#3A2412" stop-opacity=".42"></stop></linearGradient>
+<linearGradient id="knBGutR" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#5A3A1E" stop-opacity=".16"></stop><stop offset=".14" stop-color="#5A3A1E" stop-opacity="0"></stop><stop offset=".6" stop-color="#FFFFFF" stop-opacity=".2"></stop><stop offset=".8" stop-color="#5A3A1E" stop-opacity="0"></stop><stop offset=".93" stop-color="#5A3A1E" stop-opacity=".2"></stop><stop offset="1" stop-color="#3A2412" stop-opacity=".42"></stop></linearGradient>
+<filter id="knBSoft" x="-10%" y="-200%" width="120%" height="500%"><feGaussianBlur stdDeviation="4"></feGaussianBlur></filter>
+<filter id="knBGrain" x="0" y="0" width="1" height="1"><feTurbulence type="fractalNoise" baseFrequency="1.1 .45" numOctaves="3" seed="7"></feTurbulence><feColorMatrix type="matrix" values="0 0 0 0 .08  0 0 0 0 .04  0 0 0 0 .02  1.5 0 0 0 -.62"></feColorMatrix></filter>
+<filter id="knBGrainV" x="0" y="0" width="1" height="1"><feTurbulence type="fractalNoise" baseFrequency=".45 1.1" numOctaves="3" seed="5"></feTurbulence><feColorMatrix type="matrix" values="0 0 0 0 .08  0 0 0 0 .04  0 0 0 0 .02  1.5 0 0 0 -.62"></feColorMatrix></filter>
+<filter id="knBCrease" x="0" y="0" width="1" height="1"><feTurbulence type="fractalNoise" baseFrequency=".05 .7" numOctaves="2" seed="3"></feTurbulence><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 .92  0 0 0 0 .8  1.6 0 0 0 -1.02"></feColorMatrix></filter>
+<filter id="knBCreaseV" x="0" y="0" width="1" height="1"><feTurbulence type="fractalNoise" baseFrequency=".7 .05" numOctaves="2" seed="9"></feTurbulence><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 .92  0 0 0 0 .8  1.6 0 0 0 -1.02"></feColorMatrix></filter>
+<linearGradient id="knBHideV8A5530" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#342012"></stop><stop offset=".1" stop-color="#6C4225"></stop><stop offset=".27" stop-color="#AB856A"></stop><stop offset=".48" stop-color="#8A5530"></stop><stop offset=".82" stop-color="#56351E"></stop><stop offset="1" stop-color="#2C1B0F"></stop></linearGradient>
 </defs>
 <rect width="960" height="600" fill="url(#knSky)"></rect>
 <circle class="uj-sunglow" cx="380" cy="190" r="300" fill="url(#knSkyGlow)"></circle>
@@ -39,9 +58,10 @@
 
 <!-- Open book with a torn page -->
 <ellipse cx="560" cy="530" rx="210" ry="14" fill="#5A3A1E" opacity=".14"></ellipse>
-<path d="M560 450 Q450 418 340 452 L320 526 Q440 500 558 534 Q676 496 780 508 L764 430 Q660 414 560 450Z" fill="#DCC49A"></path>
-<path d="M560 442 Q458 410 346 444 L326 518 Q440 492 558 526Z" fill="url(#knPage)" stroke="#CDB48A" stroke-width="1"></path>
-<path d="M560 442 Q664 404 758 420 L774 500 Q676 486 558 526Z" fill="url(#knPage2)" stroke="#CDB48A" stroke-width="1"></path>
+<path d="M560 450 Q450 418 340 452 L320 526 Q440 500 558 534 Q676 496 780 508 L764 430 Q660 414 560 450Z" transform="translate(550 480) scale(1.022 1.02) translate(-550 -474)" fill="url(#knBHideV8A5530)" stroke="#301E11" stroke-width="1"></path>
+<path d="M560 450 Q450 418 340 452 L320 526 Q440 500 558 534 Q676 496 780 508 L764 430 Q660 414 560 450Z" fill="url(#knBEdges)"></path>
+<path d="M560 442 Q458 410 346 444 L326 518 Q440 492 558 526Z" fill="url(#knPage)" stroke="#CDB48A" stroke-width="1"></path><path d="M560 442 Q458 410 346 444 L326 518 Q440 492 558 526Z" fill="url(#knBGutL)"></path>
+<path d="M560 442 Q664 404 758 420 L774 500 Q676 486 558 526Z" fill="url(#knPage2)" stroke="#CDB48A" stroke-width="1"></path><path d="M560 442 Q664 404 758 420 L774 500 Q676 486 558 526Z" fill="url(#knBGutR)"></path>
 <path d="M560 442 L558 526" stroke="#BFA172" stroke-width="2"></path>
 <g fill="none" stroke="#6A4A2E" stroke-width="1.4" stroke-linecap="round" opacity=".65" stroke-dasharray="16 4 9 4 22 5">
 <path d="M364 458 Q450 434 546 454"></path><path d="M360 470 Q450 446 546 466"></path><path d="M356 482 Q450 458 546 478"></path><path d="M352 494 Q440 472 520 488"></path>
