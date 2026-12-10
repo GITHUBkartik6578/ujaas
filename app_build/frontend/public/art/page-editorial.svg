@@ -35,6 +35,16 @@
 <linearGradient id="edBHideV6E1E22" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2A0B0D"></stop><stop offset=".1" stop-color="#56171B"></stop><stop offset=".27" stop-color="#975D60"></stop><stop offset=".48" stop-color="#6E1E22"></stop><stop offset=".82" stop-color="#441315"></stop><stop offset="1" stop-color="#230A0B"></stop></linearGradient>
 <clipPath id="edBClip1"><path d="M645.4 408 C637.9 423.1 637.9 450.9 645.4 466 L921.4 466 C926.3 450.9 926.3 423.1 921.4 408Z"></path></clipPath>
 <clipPath id="edBClip2"><path d="M663 360 C656.6 373 656.6 397 663 410 L910.3 410 C914.6 397 914.6 373 910.3 360Z"></path></clipPath>
+<linearGradient id="edDFlOuter" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF7A12" stop-opacity="0"></stop><stop offset=".22" stop-color="#FF8A1C" stop-opacity=".8"></stop><stop offset=".6" stop-color="#FFAE34"></stop><stop offset=".88" stop-color="#FFC95A"></stop><stop offset="1" stop-color="#FFB040" stop-opacity=".6"></stop></linearGradient>
+<linearGradient id="edDFlMid" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFD25A" stop-opacity=".2"></stop><stop offset=".35" stop-color="#FFE07A"></stop><stop offset="1" stop-color="#FFF4C8"></stop></linearGradient>
+<radialGradient id="edDFlCore" cx=".5" cy=".62" r=".55"><stop offset="0" stop-color="#FFFFFF"></stop><stop offset=".6" stop-color="#FFF8DA"></stop><stop offset="1" stop-color="#FFEBA0" stop-opacity="0"></stop></radialGradient>
+<radialGradient id="edDFlHalo" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFD27A" stop-opacity=".55"></stop><stop offset=".5" stop-color="#FFB850" stop-opacity=".18"></stop><stop offset="1" stop-color="#FFB850" stop-opacity="0"></stop></radialGradient>
+<filter id="edDFlBlur" x="-50%" y="-30%" width="200%" height="160%"><feGaussianBlur stdDeviation=".7"></feGaussianBlur></filter>
+<filter id="edDDShadow" x="-30%" y="-200%" width="160%" height="500%"><feGaussianBlur stdDeviation="2.2"></feGaussianBlur></filter>
+<radialGradient id="edDOil" cx=".62" cy=".4" r=".7"><stop offset="0" stop-color="#C98A2A"></stop><stop offset=".45" stop-color="#7A4A10"></stop><stop offset="1" stop-color="#3A2006"></stop></radialGradient>
+<radialGradient id="edDWarm" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE2A0" stop-opacity=".55"></stop><stop offset="1" stop-color="#FFE2A0" stop-opacity="0"></stop></radialGradient>
+<linearGradient id="edDShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000000" stop-opacity="0"></stop><stop offset=".5" stop-color="#000000" stop-opacity=".05"></stop><stop offset="1" stop-color="#000000" stop-opacity=".45"></stop></linearGradient>
+<filter id="edDClay" x="0" y="0" width="1" height="1"><feTurbulence type="fractalNoise" baseFrequency="1.6" numOctaves="2" seed="11"></feTurbulence><feColorMatrix type="matrix" values="0 0 0 0 .2  0 0 0 0 .08  0 0 0 0 .03  1.4 0 0 0 -.6"></feColorMatrix><feComposite in2="SourceGraphic" operator="in"></feComposite></filter>
 </defs>
 <rect width="960" height="600" fill="url(#edSky)"></rect>
 <circle class="uj-sunglow" cx="380" cy="190" r="300" fill="url(#edGlow)"></circle>
@@ -135,8 +145,11 @@
 <rect x="778" y="306" width="28" height="12" rx="3" fill="url(#edBrass)"></rect>
 <path d="M776 306 Q770 270 780 236 L804 236 Q814 270 808 306Z" fill="url(#edGlass)" stroke="#E7C27A" stroke-width="1.2"></path>
 <g class="ed-flame">
-<path d="M792 266 Q804 290 792 304 Q780 290 792 266Z" fill="#F0A23A"></path>
-<path d="M792 278 Q798 292 792 302 Q786 292 792 278Z" fill="#FFE6A6"></path>
+<path d="M792 264 C795.4 275.2 802.8 286.4 800.7 297.6 C799.1 305.6 784.9 305.6 783.3 297.6 C781.2 286.4 788.6 275.2 792 264Z" fill="url(#edDFlOuter)" filter="url(#edDFlBlur)"></path>
+<path d="M792 273.6 C794.5 281.9 800 290.2 798.5 298.5 C797.2 304.4 786.8 304.4 785.5 298.5 C784 290.2 789.5 281.9 792 273.6Z" fill="url(#edDFlMid)"></path>
+<path d="M792 284.8 C793.4 289.5 796.5 294.2 795.7 298.9 C795 302.3 789 302.3 788.3 298.9 C787.5 294.2 790.6 289.5 792 284.8Z" fill="url(#edDFlCore)"></path>
+<ellipse cx="792" cy="302" rx="3.4" ry="2" fill="#5A7ED0" opacity=".3"></ellipse>
+<path d="M791.7 305.6 Q792.5 301.6 792.3 299.2" stroke="#2A1A10" stroke-width="1.2" stroke-linecap="round" fill="none" opacity=".6"></path>
 </g>
 <rect x="776" y="228" width="32" height="10" rx="3" fill="url(#edBrass)"></rect>
 <path d="M784 228 Q792 214 800 228" fill="none" stroke="#C08A30" stroke-width="2.4"></path>

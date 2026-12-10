@@ -30,6 +30,18 @@
 <filter id="ctBGrainV" x="0" y="0" width="1" height="1"><feTurbulence type="fractalNoise" baseFrequency=".45 1.1" numOctaves="3" seed="5"></feTurbulence><feColorMatrix type="matrix" values="0 0 0 0 .08  0 0 0 0 .04  0 0 0 0 .02  1.5 0 0 0 -.62"></feColorMatrix></filter>
 <filter id="ctBCrease" x="0" y="0" width="1" height="1"><feTurbulence type="fractalNoise" baseFrequency=".05 .7" numOctaves="2" seed="3"></feTurbulence><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 .92  0 0 0 0 .8  1.6 0 0 0 -1.02"></feColorMatrix></filter>
 <filter id="ctBCreaseV" x="0" y="0" width="1" height="1"><feTurbulence type="fractalNoise" baseFrequency=".7 .05" numOctaves="2" seed="9"></feTurbulence><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 .92  0 0 0 0 .8  1.6 0 0 0 -1.02"></feColorMatrix></filter>
+<linearGradient id="ctDFlOuter" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF7A12" stop-opacity="0"></stop><stop offset=".22" stop-color="#FF8A1C" stop-opacity=".8"></stop><stop offset=".6" stop-color="#FFAE34"></stop><stop offset=".88" stop-color="#FFC95A"></stop><stop offset="1" stop-color="#FFB040" stop-opacity=".6"></stop></linearGradient>
+<linearGradient id="ctDFlMid" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFD25A" stop-opacity=".2"></stop><stop offset=".35" stop-color="#FFE07A"></stop><stop offset="1" stop-color="#FFF4C8"></stop></linearGradient>
+<radialGradient id="ctDFlCore" cx=".5" cy=".62" r=".55"><stop offset="0" stop-color="#FFFFFF"></stop><stop offset=".6" stop-color="#FFF8DA"></stop><stop offset="1" stop-color="#FFEBA0" stop-opacity="0"></stop></radialGradient>
+<radialGradient id="ctDFlHalo" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFD27A" stop-opacity=".55"></stop><stop offset=".5" stop-color="#FFB850" stop-opacity=".18"></stop><stop offset="1" stop-color="#FFB850" stop-opacity="0"></stop></radialGradient>
+<filter id="ctDFlBlur" x="-50%" y="-30%" width="200%" height="160%"><feGaussianBlur stdDeviation=".7"></feGaussianBlur></filter>
+<filter id="ctDDShadow" x="-30%" y="-200%" width="160%" height="500%"><feGaussianBlur stdDeviation="2.2"></feGaussianBlur></filter>
+<radialGradient id="ctDOil" cx=".62" cy=".4" r=".7"><stop offset="0" stop-color="#C98A2A"></stop><stop offset=".45" stop-color="#7A4A10"></stop><stop offset="1" stop-color="#3A2006"></stop></radialGradient>
+<radialGradient id="ctDWarm" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE2A0" stop-opacity=".55"></stop><stop offset="1" stop-color="#FFE2A0" stop-opacity="0"></stop></radialGradient>
+<linearGradient id="ctDShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000000" stop-opacity="0"></stop><stop offset=".5" stop-color="#000000" stop-opacity=".05"></stop><stop offset="1" stop-color="#000000" stop-opacity=".45"></stop></linearGradient>
+<filter id="ctDClay" x="0" y="0" width="1" height="1"><feTurbulence type="fractalNoise" baseFrequency="1.6" numOctaves="2" seed="11"></feTurbulence><feColorMatrix type="matrix" values="0 0 0 0 .2  0 0 0 0 .08  0 0 0 0 .03  1.4 0 0 0 -.6"></feColorMatrix><feComposite in2="SourceGraphic" operator="in"></feComposite></filter>
+<linearGradient id="ctDBodyclay" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4A1808"></stop><stop offset=".16" stop-color="#8A361A"></stop><stop offset=".36" stop-color="#D27445"></stop><stop offset=".5" stop-color="#B0502A"></stop><stop offset=".78" stop-color="#7A2E14"></stop><stop offset="1" stop-color="#3E1406"></stop></linearGradient>
+<linearGradient id="ctDInnerclay" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E89458"></stop><stop offset=".55" stop-color="#9A4420"></stop><stop offset="1" stop-color="#4A1808"></stop></linearGradient>
 </defs>
 <rect width="960" height="600" fill="#F3E0BF"></rect>
 
@@ -72,10 +84,36 @@
 <path d="M694 436 Q697 450 693 462 L698 459 L701 464 Q704 450 700 436Z" fill="#A3283C"></path>
 
 <circle cx="850" cy="404" r="62" fill="url(#ctDiyaGlow)"></circle>
-<path d="M826 430 Q850 448 874 430Z" fill="url(#ctBrass)"></path>
-<ellipse cx="850" cy="430" rx="24" ry="4.5" fill="#E2AE4A"></ellipse>
-<path d="M872 428 Q882 422 886 414 Q881 431 874 433Z" fill="url(#ctBrass)"></path>
-<g class="ct-diya"><path d="M884 390 Q895 408 884 420 Q873 408 884 390Z" fill="#F0A23A"></path><path d="M884 401 Q889 411 884 418 Q879 411 884 401Z" fill="#FFE6A6"></path></g>
+<ellipse cx="851.6" cy="441.4" rx="25.2" ry="2.4" fill="#2A1408" opacity=".45" filter="url(#ctDDShadow)"></ellipse>
+<path d="M839.8 438.6 L838.4 441 Q848 442.9 857.6 441 L856.2 438.6Z" fill="#6A2610"></path>
+<path d="M838.4 441 Q848 442.9 857.6 441" fill="none" stroke="#B0502A" stroke-width="0.7" opacity=".6"></path>
+<path d="M824 428 C824 438.9 839.6 439.5 850.4 439.5 C866 439.5 875.6 434.9 886.9 419.4 C879.7 422.5 868.4 433.2 855.2 434 C840.8 435.2 824 434.3 824 428Z" fill="url(#ctDBodyclay)"></path>
+<path d="M824 428 C824 438.9 839.6 439.5 850.4 439.5 C866 439.5 875.6 434.9 886.9 419.4 C879.7 422.5 868.4 433.2 855.2 434 C840.8 435.2 824 434.3 824 428Z" fill="url(#ctDShade)"></path>
+<path d="M824 428 C824 438.9 839.6 439.5 850.4 439.5 C866 439.5 875.6 434.9 886.9 419.4 C879.7 422.5 868.4 433.2 855.2 434 C840.8 435.2 824 434.3 824 428Z" fill="#000000" filter="url(#ctDClay)" opacity=".5"></path>
+<circle cx="831.8" cy="437.4" r="0.8" fill="#F6E3B8" opacity=".9"></circle>
+<circle cx="837.8" cy="438" r="0.8" fill="#F6E3B8" opacity=".9"></circle>
+<circle cx="843.8" cy="438.4" r="0.8" fill="#F6E3B8" opacity=".9"></circle>
+<circle cx="849.8" cy="438.5" r="0.8" fill="#F6E3B8" opacity=".9"></circle>
+<circle cx="855.8" cy="438.4" r="0.8" fill="#F6E3B8" opacity=".9"></circle>
+<circle cx="861.8" cy="437.6" r="0.8" fill="#F6E3B8" opacity=".9"></circle>
+<circle cx="867.8" cy="435.4" r="0.8" fill="#F6E3B8" opacity=".9"></circle>
+<path d="M826.4 434.9 Q848 438.1 873.2 431.2" fill="none" stroke="#E9B23E" stroke-width="0.7" opacity=".85"></path>
+<path d="M824 428 C824 421.7 840.8 420.8 854 422 C868.4 422.5 878.5 418.8 886.9 419.4 C879.7 422.5 868.4 433.2 855.2 434 C840.8 435.2 824 434.3 824 428Z" fill="url(#ctDInnerclay)"></path>
+<path d="M824 428 C824 421.7 840.8 420.8 854 422 C868.4 422.5 878.5 418.8 886.9 419.4" fill="none" stroke="#5A200C" stroke-width="0.8" opacity=".7"></path>
+<ellipse cx="850.9" cy="429.2" rx="17.8" ry="3.6" fill="url(#ctDOil)"></ellipse>
+<ellipse cx="858.6" cy="428.1" rx="4.8" ry="0.8" fill="#FFF0C0" opacity=".6"></ellipse>
+<path d="M856.9 429.4 Q876.1 422.2 885.4 418.9" fill="none" stroke="#E2D0AA" stroke-width="1.3" stroke-linecap="round"></path>
+<circle cx="885.4" cy="418.9" r="1.1" fill="#2A1A10"></circle>
+<path d="M886.9 419.4 C879.7 422.5 868.4 433.2 855.2 434 C840.8 435.2 824 434.3 824 428" fill="none" stroke="#F0A878" stroke-width="1.1" stroke-linecap="round" opacity=".9"></path>
+<ellipse cx="880.9" cy="420.5" rx="10.8" ry="6" fill="url(#ctDWarm)"></ellipse>
+<ellipse cx="885.4" cy="406" rx="17.4" ry="21.8" fill="url(#ctDFlHalo)"></ellipse>
+<g class="ct-diya">
+<path d="M885.4 390.6 C887.8 398.5 893 406.3 891.6 414.1 C890.4 419.7 880.5 419.7 879.3 414.1 C877.9 406.3 883.1 398.5 885.4 390.6Z" fill="url(#ctDFlOuter)" filter="url(#ctDFlBlur)"></path>
+<path d="M885.4 397.3 C887.2 403.1 891 408.9 890 414.7 C889.1 418.9 881.8 418.9 880.9 414.7 C879.9 408.9 883.7 403.1 885.4 397.3Z" fill="url(#ctDFlMid)"></path>
+<path d="M885.4 405.2 C886.4 408.5 888.6 411.8 888 415 C887.5 417.4 883.4 417.4 882.9 415 C882.3 411.8 884.5 408.5 885.4 405.2Z" fill="url(#ctDFlCore)"></path>
+<ellipse cx="885.4" cy="417.2" rx="2.4" ry="1.4" fill="#5A7ED0" opacity=".3"></ellipse>
+<path d="M885.2 419.7 Q885.8 416.9 885.7 415.3" stroke="#2A1A10" stroke-width="0.8" stroke-linecap="round" fill="none" opacity=".6"></path>
+</g>
 
 <g class="ct-garland">
 <path d="M500 456 Q600 480 700 458 Q800 480 900 456" fill="none" stroke="#7C8A4A" stroke-width="1.4"></path>

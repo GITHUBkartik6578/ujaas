@@ -33,6 +33,16 @@
 <linearGradient id="rkBHideV5E1220" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#24070C"></stop><stop offset=".1" stop-color="#490E19"></stop><stop offset=".27" stop-color="#8B545E"></stop><stop offset=".48" stop-color="#5E1220"></stop><stop offset=".82" stop-color="#3A0B14"></stop><stop offset="1" stop-color="#1E060A"></stop></linearGradient>
 <clipPath id="rkBClip1"><path d="M5.4 -16 C3.1 -11.3 3.1 -2.7 5.4 2 L107.9 2 C109.5 -2.7 109.5 -11.3 107.9 -16Z"></path></clipPath>
 <clipPath id="rkBClip2"><path d="M10.8 -32 C8.7 -27.8 8.7 -20.2 10.8 -16 L102.2 -16 C103.5 -20.2 103.5 -27.8 102.2 -32Z"></path></clipPath>
+<linearGradient id="rkDFlOuter" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF7A12" stop-opacity="0"></stop><stop offset=".22" stop-color="#FF8A1C" stop-opacity=".8"></stop><stop offset=".6" stop-color="#FFAE34"></stop><stop offset=".88" stop-color="#FFC95A"></stop><stop offset="1" stop-color="#FFB040" stop-opacity=".6"></stop></linearGradient>
+<linearGradient id="rkDFlMid" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFD25A" stop-opacity=".2"></stop><stop offset=".35" stop-color="#FFE07A"></stop><stop offset="1" stop-color="#FFF4C8"></stop></linearGradient>
+<radialGradient id="rkDFlCore" cx=".5" cy=".62" r=".55"><stop offset="0" stop-color="#FFFFFF"></stop><stop offset=".6" stop-color="#FFF8DA"></stop><stop offset="1" stop-color="#FFEBA0" stop-opacity="0"></stop></radialGradient>
+<radialGradient id="rkDFlHalo" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFD27A" stop-opacity=".55"></stop><stop offset=".5" stop-color="#FFB850" stop-opacity=".18"></stop><stop offset="1" stop-color="#FFB850" stop-opacity="0"></stop></radialGradient>
+<filter id="rkDFlBlur" x="-50%" y="-30%" width="200%" height="160%"><feGaussianBlur stdDeviation=".7"></feGaussianBlur></filter>
+<filter id="rkDDShadow" x="-30%" y="-200%" width="160%" height="500%"><feGaussianBlur stdDeviation="2.2"></feGaussianBlur></filter>
+<radialGradient id="rkDOil" cx=".62" cy=".4" r=".7"><stop offset="0" stop-color="#C98A2A"></stop><stop offset=".45" stop-color="#7A4A10"></stop><stop offset="1" stop-color="#3A2006"></stop></radialGradient>
+<radialGradient id="rkDWarm" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE2A0" stop-opacity=".55"></stop><stop offset="1" stop-color="#FFE2A0" stop-opacity="0"></stop></radialGradient>
+<linearGradient id="rkDShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000000" stop-opacity="0"></stop><stop offset=".5" stop-color="#000000" stop-opacity=".05"></stop><stop offset="1" stop-color="#000000" stop-opacity=".45"></stop></linearGradient>
+<filter id="rkDClay" x="0" y="0" width="1" height="1"><feTurbulence type="fractalNoise" baseFrequency="1.6" numOctaves="2" seed="11"></feTurbulence><feColorMatrix type="matrix" values="0 0 0 0 .2  0 0 0 0 .08  0 0 0 0 .03  1.4 0 0 0 -.6"></feColorMatrix><feComposite in2="SourceGraphic" operator="in"></feComposite></filter>
 </defs>
 <rect width="960" height="600" fill="url(#rkSky)"></rect>
 <circle class="uj-sunglow" cx="420" cy="230" r="300" fill="url(#rkSkyGlow)"></circle>
@@ -75,7 +85,13 @@
 <path d="M592 242 L616 242 L612 236 L596 236Z" fill="url(#rkBrass)"></path>
 <path d="M588 244 Q604 240 620 244 L616 290 Q604 294 592 290Z" fill="#FFF3D6" opacity=".55" stroke="#C08A30" stroke-width="2"></path>
 <g stroke="#C08A30" stroke-width="1.6"><line x1="596" y1="244" x2="594" y2="290"></line><line x1="612" y1="244" x2="614" y2="290"></line></g>
-<path class="rk-lflame" d="M604 256 Q612 270 604 280 Q596 270 604 256Z" fill="#F0A23A"></path>
+<g class="rk-lflame">
+<path d="M604 255 C606.2 262.3 611 269.6 609.7 276.8 C608.6 282 599.4 282 598.3 276.8 C597 269.6 601.8 262.3 604 255Z" fill="url(#rkDFlOuter)" filter="url(#rkDFlBlur)"></path>
+<path d="M604 261.2 C605.6 266.6 609.2 272 608.2 277.4 C607.4 281.2 600.6 281.2 599.8 277.4 C598.8 272 602.4 266.6 604 261.2Z" fill="url(#rkDFlMid)"></path>
+<path d="M604 268.5 C604.9 271.6 606.9 274.6 606.4 277.7 C605.9 279.9 602.1 279.9 601.6 277.7 C601.1 274.6 603.1 271.6 604 268.5Z" fill="url(#rkDFlCore)"></path>
+<ellipse cx="604" cy="279.7" rx="2.2" ry="1.3" fill="#5A7ED0" opacity=".3"></ellipse>
+<path d="M603.8 282 Q604.3 279.4 604.2 277.9" stroke="#2A1A10" stroke-width="0.8" stroke-linecap="round" fill="none" opacity=".6"></path>
+</g>
 <path d="M588 290 L620 290 L614 298 L594 298Z" fill="url(#rkBrass)"></path>
 </g>
 
