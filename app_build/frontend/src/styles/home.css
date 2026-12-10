@@ -116,7 +116,21 @@
   border: 1px solid color-mix(in srgb, var(--color-gold) 40%, transparent); border-radius: 10px;
 }
 
-@media (min-width: 1301px) { .mobile-menu { display: none; } }
+.search-label { display: none; }
+@media (min-width: 1301px) {
+  .mobile-menu { display: none; }
+  /* the menu takes all the room between the logo and the search pill, so no wide empty gaps are left beside it */
+  .main-nav { flex: 1; min-width: 0; margin-inline: clamp(0.5rem, 3vw, 3rem); }
+  .main-nav .nav-list { flex: 1; justify-content: space-between; }
+  .header-tools { border: 0; padding: 0; }
+  .search-btn {
+    flex: 0 0 auto; width: auto; height: 2.75rem; display: flex; align-items: center; gap: 0.5rem; padding: 0 1.15rem; border-radius: 999px;
+    font: inherit; font-size: 1rem; line-height: 1.5; color: var(--color-wine); background: var(--color-paper);
+    box-shadow: inset 0 0 0 1.5px color-mix(in srgb, var(--color-gold) 70%, transparent);
+  }
+  .search-btn svg { width: 20px; height: 20px; }
+  .search-label { display: inline; }
+}
 @media (max-width: 1300px) {
   .main-nav { display: none; }
   .menu-btn { display: grid; }

@@ -77,8 +77,9 @@ export function HeaderNav({ items }: { items: NavItem[] }) {
       </nav>
 
       <div className="header-tools">
-        <button type="button" className="icon-btn" aria-label="खोजें" aria-expanded={search} aria-controls={`${ids}-search`} onClick={() => setSearch(!search)}>
+        <button type="button" className="icon-btn search-btn" aria-label="खोजें" aria-expanded={search} aria-controls={`${ids}-search`} onClick={() => setSearch(!search)}>
           <SearchIcon />
+          <span className="search-label" aria-hidden="true">खोजें</span>
         </button>
         <button
           type="button"
