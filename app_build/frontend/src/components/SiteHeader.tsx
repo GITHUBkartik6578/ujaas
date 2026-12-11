@@ -11,7 +11,6 @@ const NAV: NavItem[] = [
   { label: 'हमारे बारे में', href: '/hamare-bare-mein' },
   { label: 'ई-पत्रिका', href: '/e-patrika' },
   { label: 'साहित्य', href: '/sahitya', children: GENRES.map((g) => ({ label: g.label, href: g.href })) },
-  { label: 'विचार', href: '/sahitya/vichar' },
   { label: 'रचनाकार', href: '/rachnakar' },
   { label: 'गतिविधियाँ', href: '/gatividhiyan' },
   { label: 'अपनी रचना भेजें', href: '/rachna-bhejein' },

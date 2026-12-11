@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { api, apiOrNull, type Card, type CategoryRow, type Paged } from '@/lib/api';
 import { formatDate, TYPE_LABEL, typeLabel } from '@/lib/format';
-import { absUrl } from '@/lib/site';
+import { absUrl, HIDDEN_CATEGORIES } from '@/lib/site';
 import { getSubmissionConfig } from '@/lib/submission';
 import { ABOUT } from '@/content/pages';
 import { AuthorLinks, Pagination } from '@/components/parts';
@@ -20,6 +20,7 @@ const PAGE_SIZE = 12;
  * so every genre in the genre bar opens a page of its own. Anything else is a real 404.
  */
 async function resolve(slug: string): Promise<{ kind: 'category' | 'genre'; c: Cat } | null> {
+  if (HIDDEN_CATEGORIES.has(slug)) return null;
   const cat = await apiOrNull<Cat>(`/categories/${encodeURIComponent(slug)}`);
   if (cat) return { kind: 'category', c: cat };
   const name = TYPE_LABEL[slug];
@@ -78,7 +79,7 @@ export default async function CategoryPage({
       <section className="ct-switch" aria-labelledby="ct-switch-h">
         <div className="pg-wrap pg-chips">
           <h2 id="ct-switch-h" className="pg-chips-label">श्रेणियाँ:</h2>
-          {cats.items.map((k) => (
+          {cats.items.filter((k) => !HIDDEN_CATEGORIES.has(k.slug)).map((k) => (
             <Link key={k.slug} className="pg-chip" href={`/sahitya/${k.slug}`} aria-current={k.slug === c.slug ? 'page' : undefined}>
               {k.name} <small>({dev(k.works_count)})</small>
             </Link>

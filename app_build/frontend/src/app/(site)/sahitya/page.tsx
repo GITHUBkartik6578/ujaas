@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { api, type CategoryRow, type Card, type Paged } from '@/lib/api';
 import { TYPE_LABEL } from '@/lib/format';
-import { absUrl } from '@/lib/site';
+import { absUrl, HIDDEN_CATEGORIES } from '@/lib/site';
 import { getSubmissionConfig } from '@/lib/submission';
 import { CardGrid, Pagination } from '@/components/parts';
 import { LiteraryCategories } from '@/components/home/LiteraryCategories';
@@ -12,7 +12,7 @@ import { PageHero } from '@/components/page/PageHero';
 
 export const metadata: Metadata = {
   title: 'साहित्य',
-  description: 'शब्दलोक पर प्रकाशित कविता, कहानी, ग़ज़ल, विचार और अन्य रचनाएँ।',
+  description: 'शब्दलोक पर प्रकाशित कविता, कहानी, ग़ज़ल और अन्य रचनाएँ।',
   alternates: { canonical: absUrl('/sahitya') },
 };
 
@@ -34,7 +34,7 @@ export default async function LiteraturePage({ searchParams }: { searchParams: P
       <PageHero
         art="literature" id="sh-h1" title="साहित्य" eyebrow="रचनाओं का संसार" tagline="कविता से निबंध तक"
         crumbs={[{ label: 'मुख्य पृष्ठ', href: '/' }, { label: 'साहित्य' }]}
-        lead="शब्दलोक पर प्रकाशित कविता, ग़ज़ल, गीत, कहानी, विचार और अन्य रचनाएँ — विधा चुनिए और पढ़ना शुरू कीजिए।"
+        lead="शब्दलोक पर प्रकाशित कविता, ग़ज़ल, गीत, कहानी और अन्य रचनाएँ — विधा चुनिए और पढ़ना शुरू कीजिए।"
       />
       <LiteraryCategories current={type ? `/sahitya/${type}` : undefined} title="विधा के अनुसार चुनें" />
 
@@ -48,7 +48,7 @@ export default async function LiteraturePage({ searchParams }: { searchParams: P
             <nav className="pg-chips" aria-label="श्रेणियाँ">
               <span className="pg-chips-label">श्रेणियाँ:</span>
               {type && <Link className="pg-chip" href="/sahitya">सभी</Link>}
-              {cats.items.map((c) => (
+              {cats.items.filter((c) => !HIDDEN_CATEGORIES.has(c.slug)).map((c) => (
                 <Link key={c.slug} className="pg-chip" href={`/sahitya/${c.slug}`}>{c.name} <small>({dev(c.works_count)})</small></Link>
               ))}
             </nav>

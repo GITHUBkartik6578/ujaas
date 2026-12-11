@@ -798,8 +798,8 @@ a.sg-book:hover { transform: translateY(-4px) rotate(-0.6deg); box-shadow: var(-
   .pg-head { margin-bottom: 2rem; }
   .pg-head h2, .pg-h2, .section-head h2 { font-size: clamp(1.75rem, 2.5vw, 2.25rem); }
   .section-head { margin-bottom: 2rem; }
-  .latest, .works, .writers, .discourse, .submit { padding-block: clamp(3rem, 4.8vw, 4.25rem); }
-  .latest-text h2, .discourse h2, .submit h2, .ab-lead h2 { font-size: clamp(1.75rem, 2.6vw, 2.25rem); }
+  .latest, .works, .writers, .submit { padding-block: clamp(3rem, 4.8vw, 4.25rem); }
+  .latest-text h2, .submit h2, .ab-lead h2 { font-size: clamp(1.75rem, 2.6vw, 2.25rem); }
   .ed-sheet h2 { font-size: clamp(1.75rem, 2.6vw, 2.25rem); }
   .site-footer { padding-block: 2.75rem 1.25rem; }
 }

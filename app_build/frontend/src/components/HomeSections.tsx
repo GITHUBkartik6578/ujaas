@@ -7,7 +7,7 @@ import { DESIGN_REVIEW, isBuilt } from '@/lib/routes';
 import { getSubmissionConfig } from '@/lib/submission';
 import { SafeLink } from './SafeLink';
 import { ShabdlokLogo } from './ShabdlokLogo';
-import { Arrow, BookIcon, LotusRule, Mandala, PenIcon } from './home/Ornament';
+import { Arrow, BookIcon, LotusRule, PenIcon } from './home/Ornament';
 
 export type IssueSummary = IssueCard & { editorial_intro: string | null };
 
@@ -113,22 +113,6 @@ export function AuthorsRow({ authors }: { authors: AuthorCard[] }) {
           ))}
         </ul>
         <p className="section-more"><SafeLink href="/rachnakar">सभी रचनाकार <Arrow /></SafeLink></p>
-      </div>
-    </section>
-  );
-}
-
-/** Dark band that leads into the विचार category. */
-export function DiscourseBand() {
-  if (!isBuilt('/sahitya/vichar') && !DESIGN_REVIEW) return null;
-  return (
-    <section className="discourse" aria-labelledby="discourse-h">
-      <Mandala className="discourse-mandala" />
-      <div className="frame discourse-inner">
-        <p className="section-kicker">विचार</p>
-        <h2 id="discourse-h">विचार और साहित्यिक विमर्श</h2>
-        <p>विचारशील निबंध, सांस्कृतिक चर्चाएँ और साहित्यिक दृष्टिकोण — गंभीर संवाद के लिए शब्दलोक का खुला मंच।</p>
-        <SafeLink className="cta-btn cta-gold" href="/sahitya/vichar">विमर्श पढ़ें <Arrow /></SafeLink>
       </div>
     </section>
   );
