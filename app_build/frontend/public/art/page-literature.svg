@@ -800,7 +800,7 @@
 
 
 
-<g>
+<g transform="translate(784 466) scale(1.12) translate(-180 -477)">
 <ellipse cx="180" cy="474" rx="80" ry="4" fill="#2A1408" opacity="0.5" filter="url(#shBSoft)"></ellipse>
 <rect x="247.3" y="448" width="6.7" height="26" rx="2.2" fill="#1C050A"></rect>
 <rect x="104" y="448" width="9.7" height="26" rx="2.2" fill="#1C050A"></rect>
