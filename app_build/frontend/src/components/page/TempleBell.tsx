@@ -31,13 +31,15 @@ function strike(ctx: AudioContext) {
 const WAVE: Keyframe[] = [
   { opacity: 0, transform: 'scale(.6)' }, { opacity: 0.9, offset: 0.25 }, { opacity: 0, transform: 'scale(1.25)' },
 ];
+/** Sent on `window` by anything else that should ring this bell, such as the contact form. */
+export const RING_EVENT = 'temple-bell:ring';
 /** How long the door stays open after the last ring. */
 const OPEN_MS = 7000;
 
 /**
- * Rings the bell drawn in the contact page's hero: the button, or a click on the bell itself, swings it, plays a
- * synthesised bell and opens the door, which shuts again a few seconds after the last ring. Sound only ever
- * follows a click.
+ * Rings the bell drawn in the contact page's hero: the button, a click on the bell itself, or sending the contact
+ * form swings it, plays a synthesised bell and opens the door, which shuts again a few seconds after the last ring.
+ * Sound only ever follows a click or a key press.
  */
 export function TempleBell() {
   const audio = useRef<AudioContext | null>(null);
@@ -65,8 +67,10 @@ export function TempleBell() {
   useEffect(() => {
     const bell = document.querySelector('.art-contact .ks-bell');
     bell?.addEventListener('click', ring);
+    window.addEventListener(RING_EVENT, ring);
     return () => {
       bell?.removeEventListener('click', ring);
+      window.removeEventListener(RING_EVENT, ring);
       window.clearTimeout(shut.current);
       document.querySelector('.art-contact')?.classList.remove('ks-open');
       void audio.current?.close();
