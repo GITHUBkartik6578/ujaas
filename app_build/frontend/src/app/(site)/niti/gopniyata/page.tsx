@@ -6,7 +6,7 @@ import { PolicyPage } from '@/components/page/PolicyPage';
 
 export const metadata: Metadata = {
   title: 'गोपनीयता नीति',
-  description: 'शब्दलोक पर आप जो भी जानकारी साझा करते हैं — रचना, परिचय या संदेश — उसे हम पूरे सम्मान और सावधानी से सुरक्षित रखते हैं।',
+  description: 'आपकी निजता हमारे लिए महत्त्वपूर्ण है। शब्दलोक आपकी व्यक्तिगत जानकारी के जिम्मेदार उपयोग एवं संरक्षण के प्रति प्रतिबद्ध है।',
   alternates: { canonical: absUrl('/niti/gopniyata') },
 };
 
@@ -14,10 +14,10 @@ export default async function PrivacyPage() {
   const { open } = await getSubmissionConfig();
   return (
     <PolicyPage
-      policy="privacy" prefix="pv" noun="नीति" readTime="लगभग ६ मिनट" submitOpen={open}
+      policy="privacy" prefix="pv" noun="नीति" submitOpen={open}
       eyebrow="आपकी जानकारी, हमारी ज़िम्मेदारी"
-      lead="शब्दलोक पर आप जो भी जानकारी साझा करते हैं — रचना, परिचय या संदेश — उसे हम पूरे सम्मान और सावधानी से सुरक्षित रखते हैं।"
-      sections={PRIVACY.sections}
+      lead="आपकी निजता हमारे लिए महत्त्वपूर्ण है। शब्दलोक आपकी व्यक्तिगत जानकारी के जिम्मेदार उपयोग एवं संरक्षण के प्रति प्रतिबद्ध है।"
+      paragraphs={PRIVACY.paragraphs} closing={PRIVACY.closing}
     />
   );
 }

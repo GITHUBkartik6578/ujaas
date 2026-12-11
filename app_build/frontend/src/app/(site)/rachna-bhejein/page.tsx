@@ -88,7 +88,7 @@ export default async function SubmitPage() {
                   </ul>
                 </div>
                 <p className="pg-note kr-policy">
-                  <span><strong>विस्तृत नीति:</strong> रचना के अधिकार और प्रकाशन की शर्तें <Link href="/niti/copyright-aur-rachna-niti">कॉपीराइट और रचना नीति</Link> में, और आपकी जानकारी का उपयोग <Link href="/niti/gopniyata">गोपनीयता नीति</Link> में।</span>
+                  <span><strong>विस्तृत नीति:</strong> रचना के अधिकार और प्रकाशन की शर्तें <Link href="/niti/copyright-aur-rachna-niti">कॉपीराइट एवं प्रकाशन नीति</Link> में, और आपकी जानकारी का उपयोग <Link href="/niti/gopniyata">गोपनीयता नीति</Link> में।</span>
                 </p>
               </aside>
             </div>
