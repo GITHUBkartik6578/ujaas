@@ -28,20 +28,37 @@ function strike(ctx: AudioContext) {
   }
 }
 
+const WAVE: Keyframe[] = [
+  { opacity: 0, transform: 'scale(.6)' }, { opacity: 0.9, offset: 0.25 }, { opacity: 0, transform: 'scale(1.25)' },
+];
+/** How long the door stays open after the last ring. */
+const OPEN_MS = 7000;
+
 /**
- * Rings the bell drawn in the contact page's hero: the button, or a click on the bell itself, swings it and plays
- * a synthesised bell. Sound only ever follows a click.
+ * Rings the bell drawn in the contact page's hero: the button, or a click on the bell itself, swings it, plays a
+ * synthesised bell and opens the door, which shuts again a few seconds after the last ring. Sound only ever
+ * follows a click.
  */
 export function TempleBell() {
   const audio = useRef<AudioContext | null>(null);
+  const shut = useRef<number | undefined>(undefined);
 
   const ring = useCallback(() => {
     audio.current ??= new AudioContext();
     void audio.current.resume();
     strike(audio.current);
+
+    const scene = document.querySelector('.art-contact');
+    scene?.classList.add('ks-open');
+    window.clearTimeout(shut.current);
+    shut.current = window.setTimeout(() => scene?.classList.remove('ks-open'), OPEN_MS);
+
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     document.querySelectorAll('.art-contact .ks-bell, .art-contact .ks-clap').forEach((part, i) => {
       part.animate(SWING, { duration: 2200, delay: i * 90, easing: 'ease-in-out' });
+    });
+    document.querySelectorAll('.art-contact .ks-wave path').forEach((part, i) => {
+      part.animate(WAVE, { duration: 1100, delay: i * 150, iterations: 2, easing: 'ease-out' });
     });
   }, []);
 
@@ -50,6 +67,8 @@ export function TempleBell() {
     bell?.addEventListener('click', ring);
     return () => {
       bell?.removeEventListener('click', ring);
+      window.clearTimeout(shut.current);
+      document.querySelector('.art-contact')?.classList.remove('ks-open');
       void audio.current?.close();
       audio.current = null;
     };

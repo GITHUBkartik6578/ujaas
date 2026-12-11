@@ -184,27 +184,24 @@
 @keyframes ujFlap-receipt{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.4)}}
 
 /* Contact */
-.art-contact .ks-bell{transform-box:view-box;transform-origin:836px 228px;animation:ksBell-contact 3.6s ease-in-out infinite}
-.art-contact .ks-clap{transform-box:view-box;transform-origin:836px 266px;animation:ksBell-contact 3.6s ease-in-out -.12s infinite}
-.art-contact .ks-wave path{opacity:0;transform-box:fill-box;transform-origin:0 50%;animation:ksWave-contact 3.6s ease-out infinite}
-.art-contact .ks-wave path:nth-child(2){animation-delay:.15s}
-.art-contact .ks-wave path:nth-child(3){animation-delay:.3s}
+/* The bell is still and the door is shut until someone rings: TempleBell swings the bell and sets .ks-open for a while. */
+.art-contact .ks-bell{transform-box:view-box;transform-origin:836px 228px}
+.art-contact .ks-clap{transform-box:view-box;transform-origin:836px 266px}
+.art-contact .ks-wave path{opacity:0;transform-box:fill-box;transform-origin:0 50%}
 .art-contact .ks-light{animation:ujSun-contact 5s ease-in-out infinite}
-.art-contact .ks-leaf-l{transform-box:view-box;transform-origin:606px 340px;transform:scaleX(.14) skewY(-4deg);animation:ksOpenL-contact 2.6s cubic-bezier(.5,.05,.2,1) .6s both}
-.art-contact .ks-leaf-r{transform-box:view-box;transform-origin:754px 340px;transform:scaleX(.14) skewY(4deg);animation:ksOpenR-contact 2.6s cubic-bezier(.5,.05,.2,1) .6s both}
-.art-contact .ks-leaf-shade{opacity:.4;animation:ksShade-contact 2.6s ease-in .6s both}
-.art-contact .ks-spill{opacity:1;animation:ksSpill-contact 2.6s ease-in .6s both}
+.art-contact .ks-leaf-l{transform-box:view-box;transform-origin:606px 340px;transition:transform 1.8s cubic-bezier(.5,.05,.2,1)}
+.art-contact .ks-leaf-r{transform-box:view-box;transform-origin:754px 340px;transition:transform 1.8s cubic-bezier(.5,.05,.2,1)}
+.art-contact .ks-leaf-shade{opacity:0;transition:opacity 1.8s ease-in}
+.art-contact .ks-spill{opacity:0;transition:opacity 1.8s ease-in}
+.art-contact.ks-open .ks-leaf-l{transform:scaleX(.14) skewY(-4deg);transition-delay:.4s}
+.art-contact.ks-open .ks-leaf-r{transform:scaleX(.14) skewY(4deg);transition-delay:.4s}
+.art-contact.ks-open .ks-leaf-shade{opacity:.4;transition-delay:.4s}
+.art-contact.ks-open .ks-spill{opacity:1;transition-delay:.4s}
 .art-contact .ks-flame{transform-box:fill-box;transform-origin:50% 100%;animation:ujFlicker-contact 2.2s ease-in-out infinite}
 .art-contact .ks-tulsi>g{transform-box:fill-box;transform-origin:50% 100%;animation:ujFlutter-contact 4s ease-in-out infinite}
 .art-contact .ks-tulsi>g:nth-child(2n){animation-duration:3.4s;animation-delay:-1s}
 .art-contact .ks-tulsi>g:nth-child(3n){animation-duration:4.6s;animation-delay:-2s}
-@keyframes ksBell-contact{0%,40%,100%{transform:rotate(0deg)}50%{transform:rotate(14deg)}60%{transform:rotate(-11deg)}70%{transform:rotate(7deg)}80%{transform:rotate(-4deg)}90%{transform:rotate(1.5deg)}}
-@keyframes ksWave-contact{0%,46%{opacity:0;transform:scale(.6)}56%{opacity:.9}86%,100%{opacity:0;transform:scale(1.25)}}
 @keyframes ujSun-contact{0%,100%{opacity:.8}50%{opacity:1}}
-@keyframes ksOpenL-contact{from{transform:scaleX(1) skewY(0deg)}to{transform:scaleX(.14) skewY(-4deg)}}
-@keyframes ksOpenR-contact{from{transform:scaleX(1) skewY(0deg)}to{transform:scaleX(.14) skewY(4deg)}}
-@keyframes ksShade-contact{from{opacity:0}to{opacity:.4}}
-@keyframes ksSpill-contact{from{opacity:0}to{opacity:1}}
 @keyframes ujFlicker-contact{0%,100%{transform:scale(1,1) skewX(0deg)}18%{transform:scale(.95,1.08) skewX(-2.5deg)}40%{transform:scale(1.04,.94) skewX(1.5deg)}62%{transform:scale(.97,1.05) skewX(-1deg)}82%{transform:scale(1.02,.98) skewX(1deg)}}
 @keyframes ujFlutter-contact{0%,100%{transform:rotate(0deg)}25%{transform:rotate(4deg)}55%{transform:rotate(-3deg)}80%{transform:rotate(1.5deg)}}
 
