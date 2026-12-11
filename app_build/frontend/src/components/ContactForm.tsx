@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
+import { RING_EVENT } from './page/TempleBell';
 
 interface FieldErr { field: string; code: string; message_hi?: string }
 const BLANK = { name: '', email: '', subject: '', message: '' };
@@ -34,6 +35,9 @@ export function ContactForm() {
       className="pg-form"
       onSubmit={async (e) => {
         e.preventDefault();
+        // Only reached once the required fields pass the browser's check. Dispatched before any await, so the
+        // click still counts and the browser lets the bell sound.
+        window.dispatchEvent(new Event(RING_EVENT));
         setBusy(true); setErrors({}); setBanner('');
         try {
           const res = await fetch('/api/v1/contact', {
