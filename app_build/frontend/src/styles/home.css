@@ -364,18 +364,6 @@
 .writer-more { margin-top: auto; font-weight: 700; font-size: var(--text-sm); color: var(--color-wine); }
 .writer:hover .writer-more { text-decoration: underline; }
 
-/* ---------- discourse band ---------- */
-.discourse {
-  position: relative; overflow: hidden; padding-block: clamp(4rem, 8vw, 7rem); text-align: center; color: var(--color-ivory);
-  background: linear-gradient(160deg, var(--color-wine-deep) 0%, var(--color-wine-dark) 60%, var(--color-wine-night) 100%);
-  border-top: 3px solid var(--color-gold);
-}
-.discourse-mandala { position: absolute; right: -120px; top: -120px; width: 420px; height: 420px; color: var(--color-saffron-warm); opacity: 0.14; pointer-events: none; }
-.discourse-inner { position: relative; display: flex; flex-direction: column; align-items: center; gap: 0.5rem; }
-.discourse .section-kicker { color: var(--color-saffron-warm); }
-.discourse h2 { margin: 0; font-size: clamp(2rem, 3.4vw, 2.875rem); color: var(--color-paper); }
-.discourse-inner > p:not(.section-kicker) { margin: 0.5rem 0 1.5rem; max-width: 36em; line-height: 1.9; color: var(--color-linen); }
-
 /* ---------- submission invitation ---------- */
 .submit { padding-block: clamp(4rem, 7vw, 6.5rem); background: var(--color-ivory); }
 .submit-card {

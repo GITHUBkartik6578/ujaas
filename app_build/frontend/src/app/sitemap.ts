@@ -1,5 +1,5 @@
 import type { MetadataRoute } from 'next';
-import { absUrl } from '@/lib/site';
+import { absUrl, HIDDEN_CATEGORIES } from '@/lib/site';
 
 export const dynamic = 'force-dynamic'; // an unpublished item must leave the sitemap at once
 
@@ -17,7 +17,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     const res = await fetch(`${API_URL}/api/v1/sitemap-data`, { cache: 'no-store' });
     if (!res.ok) return fixed;
     const data = (await res.json()) as { urls: Array<{ path: string; lastmod: string | null }> };
-    return [...fixed, ...data.urls.map((u) => ({ url: absUrl(u.path), ...(u.lastmod ? { lastModified: u.lastmod } : {}) }))];
+    return [...fixed, ...data.urls.filter((u) => !HIDDEN_CATEGORIES.has(u.path.replace('/sahitya/', ''))).map((u) => ({ url: absUrl(u.path), ...(u.lastmod ? { lastModified: u.lastmod } : {}) }))];
   } catch {
     return fixed;
   }

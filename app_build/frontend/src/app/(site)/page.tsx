@@ -1,6 +1,6 @@
 import { HomeHero } from '@/components/home/HomeHero';
 import { LiteraryCategories } from '@/components/home/LiteraryCategories';
-import { AuthorsRow, DiscourseBand, FeaturedWorks, IssueShowcase, SubmitCta } from '@/components/HomeSections';
+import { AuthorsRow, FeaturedWorks, IssueShowcase, SubmitCta } from '@/components/HomeSections';
 import { api, type HomeBlocks } from '@/lib/api';
 import { typeLabel } from '@/lib/format';
 import { getSubmissionConfig } from '@/lib/submission';
@@ -22,7 +22,6 @@ export default async function HomePage() {
       {blocks.issue && <IssueShowcase issue={blocks.issue} />}
       {works.length > 0 && <FeaturedWorks works={works} heading={blocks.picks ? 'चयनित रचनाएँ' : 'नवीनतम रचनाएँ'} />}
       {blocks.authors && blocks.authors.length > 0 && <AuthorsRow authors={blocks.authors} />}
-      <DiscourseBand />
       <SubmitCta />
     </>
   );

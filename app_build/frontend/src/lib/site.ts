@@ -3,6 +3,9 @@ export const SITE_URL = (process.env.SITE_URL ?? 'http://localhost:3000').replac
 /** Indexing is off everywhere except production with an explicit flag (staging stays noindex). */
 export const ALLOW_INDEXING = process.env.ALLOW_INDEXING === '1';
 
+/** Category pages the client does not want on the site: no menu entry, chip, sitemap line or page (404). */
+export const HIDDEN_CATEGORIES: ReadonlySet<string> = new Set(['vichar']);
+
 export const absUrl = (path: string) => `${SITE_URL}${path}`;
 
 const BACKSLASH = String.fromCharCode(92);
