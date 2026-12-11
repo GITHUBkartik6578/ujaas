@@ -166,7 +166,7 @@ const FOOTER_LINKS: Array<{ label: string; href: string }> = [
 const POLICY_LINKS: Array<{ label: string; href: string }> = [
   { label: 'गोपनीयता नीति', href: '/niti/gopniyata' },
   { label: 'उपयोग की शर्तें', href: '/niti/upyog-ki-sharten' },
-  { label: 'कॉपीराइट और रचना नीति', href: '/niti/copyright-aur-rachna-niti' },
+  { label: 'कॉपीराइट एवं प्रकाशन नीति', href: '/niti/copyright-aur-rachna-niti' },
 ];
 
 const FOOTER_GENRES: Array<{ label: string; type: string }> = [
@@ -176,7 +176,7 @@ const FOOTER_GENRES: Array<{ label: string; type: string }> = [
 
 /**
  * Wine close. Contact details, social links and policy pages appear only once the owner supplies or approves
- * them (public_site_build, content_safety); the copyright year is left out until the owner sets it.
+ * them (public_site_build, content_safety); the copyright line carries no year until the owner sets one.
  */
 export function SiteFooter() {
   return (
@@ -186,7 +186,7 @@ export function SiteFooter() {
           <Link className="footer-logo" href="/" aria-label="शब्दलोक — मुख्य पृष्ठ">
             <ShabdlokLogo tone="light" scope="ftr" />
           </Link>
-          <p>हिंदी साहित्य, रचनात्मक अभिव्यक्ति, संस्कृति और सार्थक संवाद का एक विचारशील डिजिटल घर।</p>
+          <p>हिंदी साहित्य की समकालीन डिजिटल पत्रिका</p>
         </div>
         <nav aria-label="त्वरित लिंक">
           <h2 className="footer-h">त्वरित लिंक</h2>
@@ -209,6 +209,7 @@ export function SiteFooter() {
         <nav className="footer-policy" aria-label="नीतियाँ">
           {POLICY_LINKS.filter((l) => isBuilt(l.href)).map((l) => <Link key={l.href} href={l.href}>{l.label}</Link>)}
         </nav>
+        <p>© शब्दलोक | सर्वाधिकार सुरक्षित</p>
       </div>
     </footer>
   );

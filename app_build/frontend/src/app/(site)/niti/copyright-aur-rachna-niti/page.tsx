@@ -5,8 +5,8 @@ import { getSubmissionConfig } from '@/lib/submission';
 import { PolicyPage } from '@/components/page/PolicyPage';
 
 export const metadata: Metadata = {
-  title: 'कॉपीराइट और रचना नीति',
-  description: 'रचना भेजने से पहले जानिए — आपकी रचना का अधिकार किसके पास रहता है, शब्दलोक उसे कैसे प्रकाशित करता है और मौलिकता क्यों सबसे ज़रूरी है।',
+  title: 'कॉपीराइट एवं प्रकाशन नीति',
+  description: 'मौलिक सृजन का सम्मान, रचनाकारों के अधिकारों का संरक्षण और उत्तरदायी प्रकाशन शब्दलोक की साहित्यिक प्रतिबद्धता के आधार हैं।',
   alternates: { canonical: absUrl('/niti/copyright-aur-rachna-niti') },
 };
 
@@ -14,10 +14,10 @@ export default async function CopyrightPage() {
   const { open } = await getSubmissionConfig();
   return (
     <PolicyPage
-      policy="copyright" prefix="cp" noun="नीति" readTime="लगभग ८ मिनट" submitOpen={open}
+      policy="copyright" prefix="cp" noun="नीति" submitOpen={open}
       eyebrow="आपकी रचना, आपका अधिकार"
-      lead="रचना भेजने से पहले जानिए — आपकी रचना का अधिकार किसके पास रहता है, शब्दलोक उसे कैसे प्रकाशित करता है और मौलिकता क्यों सबसे ज़रूरी है।"
-      sections={COPYRIGHT.sections} checks={COPYRIGHT.checks}
+      lead="मौलिक सृजन का सम्मान, रचनाकारों के अधिकारों का संरक्षण और उत्तरदायी प्रकाशन शब्दलोक की साहित्यिक प्रतिबद्धता के आधार हैं।"
+      paragraphs={COPYRIGHT.paragraphs} closing={COPYRIGHT.closing}
     />
   );
 }
