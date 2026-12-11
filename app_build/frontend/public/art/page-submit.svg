@@ -66,7 +66,7 @@
 <path d="M500 302 L540 330 L580 302" fill="none" stroke="#CDB48A" stroke-width="1.2"></path>
 <path d="M500 352 L530 326 M580 352 L550 326" stroke="#E2D0AE" stroke-width="1"></path>
 <circle cx="540" cy="330" r="8" fill="#7A1424"></circle>
-<text x="540" y="334" text-anchor="middle" font-family="Yatra One, serif" font-size="10" fill="#F3D9A8">उ</text>
+<text x="540" y="334" text-anchor="middle" font-family="Yatra One, serif" font-size="10" fill="#F3D9A8">श</text>
 </g>
 
 <!-- Bundle of letters -->
