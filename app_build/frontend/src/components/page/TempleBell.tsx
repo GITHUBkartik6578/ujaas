@@ -37,9 +37,10 @@ export const RING_EVENT = 'temple-bell:ring';
 const OPEN_MS = 7000;
 
 /**
- * Rings the bell drawn in the contact page's hero: the button, a click on the bell itself, or sending the contact
- * form swings it, plays a synthesised bell and opens the door, which shuts again a few seconds after the last ring.
+ * Rings the bell drawn in the contact page's hero: a click on the bell itself, or sending the contact
+ * form, swings it, plays a synthesised bell and opens the door, which shuts again a few seconds after the last ring.
  * Sound only ever follows a click or a key press.
+ * Renders nothing: it only wires up the drawing.
  */
 export function TempleBell() {
   const audio = useRef<AudioContext | null>(null);
@@ -78,9 +79,5 @@ export function TempleBell() {
     };
   }, [ring]);
 
-  return (
-    <button type="button" className="cta-btn cta-outline" onClick={ring}>
-      घंटी बजाएँ
-    </button>
-  );
+  return null;
 }
