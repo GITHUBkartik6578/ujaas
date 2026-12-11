@@ -14,6 +14,8 @@ import { PageHero } from '@/components/page/PageHero';
 
 interface Cat { slug: string; name: string; description: string | null; works_count: number }
 const PAGE_SIZE = 12;
+/** Genres with a hero scene of their own (public/art/page-genre-<slug>.svg); every other page uses the shared one. */
+const GENRE_SCENES = new Set(['kavita', 'ghazal', 'geet', 'kahani', 'laghukatha', 'sansmaran', 'nibandh']);
 
 /**
  * `/sahitya/<slug>` is a category when one has that slug, otherwise a genre (content type) such as गीत or लघुकथा,
@@ -65,7 +67,7 @@ export default async function CategoryPage({
   return (
     <>
       <PageHero
-        art="category" id="ct-h1" size="md" title={c.name} eyebrow={`साहित्यिक ${word}`} tagline={note}
+        art={GENRE_SCENES.has(c.slug) ? `genre-${c.slug}` : 'category'} id="ct-h1" size="md" title={c.name} eyebrow={`साहित्यिक ${word}`} tagline={note}
         crumbs={[{ label: 'मुख्य पृष्ठ', href: '/' }, { label: 'साहित्य', href: '/sahitya' }, { label: c.name }]}
         lead={c.description ?? `शब्दलोक पर प्रकाशित ${c.name} ${word} की रचनाएँ।`}
       >
